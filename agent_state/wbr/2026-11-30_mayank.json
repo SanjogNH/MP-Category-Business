@@ -40,7 +40,30 @@
     "platform_ad_spend_as_pct_of_sales": "27.0%",
     "why_flagged": "over ad plan, high spend for the sales"
    },
-   "text": "Shampoo on Instamart hit ₹4.9 L against a ₹3.2 L target (152.7%), but ad spend was ₹2.3 L versus a ₹1.3 L plan, which is 46.5% of sales against the platform's 27.0%, and ROAS slipped from 1.82 to 1.68. What is driving the higher spend, and how are you thinking about pulling that share of sales back toward the platform norm?"
+   "text": "Shampoo on Instamart hit ₹4.9 L against a ₹3.2 L target (152.7%), but ad spend was ₹2.3 L versus a ₹1.3 L plan, which is 46.5% of sales against the platform's 27.0%, and ROAS slipped from 1.82 to 1.68. What is driving the higher spend, and how are you thinking about pulling that share of sales back toward the platform norm?",
+   "review_period_facts": {
+    "week": "21 Nov – 26 Nov",
+    "week_revenue": "₹4.2 L",
+    "week_target": "₹2.8 L",
+    "attainment": "152.5%",
+    "gap": "₹1.4 L",
+    "vs_previous_week": "+24.1%",
+    "ad_spend": "₹2.1 L",
+    "roas": "1.73",
+    "roas_previous_week": "1.67",
+    "discount": "5.6%",
+    "guideline": "8.5%",
+    "discount_vs_guideline": "−2.9 pp",
+    "sku_drivers": "Neem Beracyl Dandruff Shampoo 250ml - QC (₹25,606); Trileaf Rosemary Shampoo - QC (₹54,890)",
+    "ad_plan_for_the_days": "₹1.1 L",
+    "spend_vs_ad_plan": "192%",
+    "ad_spend_as_pct_of_sales": "49.2%",
+    "platform_ad_spend_as_pct_of_sales": "27.9%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Spend dips into a ₹2.5 L plan buffer to grow the SH-NB and SH-TR SKUs, and there is no need to pull it back because building dandruff saliency is expensive.",
+   "why": "The reason is plausible, since the driver SKUs are Neem Beracyl and Trileaf Rosemary. But spend is 192% of ad plan (₹2.1 L vs ₹1.1 L), 49.2% of sales vs 27.9% for the platform, and ROAS is only 1.73. No cap, timeline or ROAS threshold was given.",
+   "ask": "What ROAS or share-of-voice outcome on SH-NB and SH-TR justifies spending 49.2% of sales, and by when do you cap it?"
   },
   {
    "id": "Q2",
@@ -67,7 +90,30 @@
     "platform_ad_spend_as_pct_of_sales": "27.0%",
     "why_flagged": "over ad plan, high spend for the sales, ROAS falling"
    },
-   "text": "Malai Lotion on Instamart is at ₹1.6 L against a ₹1.1 L target (144.5%), yet ad spend was ₹1.0 L versus a ₹52,500 plan (63.0% of sales vs 27.0% for the platform), ROAS fell from 1.67 to 1.23, and discount is 13.2% against a 5.8% guideline. Could you walk me through what is behind the spend and the deeper discounting, and whether both are needed to hold this revenue?"
+   "text": "Malai Lotion on Instamart is at ₹1.6 L against a ₹1.1 L target (144.5%), yet ad spend was ₹1.0 L versus a ₹52,500 plan (63.0% of sales vs 27.0% for the platform), ROAS fell from 1.67 to 1.23, and discount is 13.2% against a 5.8% guideline. Could you walk me through what is behind the spend and the deeper discounting, and whether both are needed to hold this revenue?",
+   "review_period_facts": {
+    "week": "21 Nov – 26 Nov",
+    "week_revenue": "₹1.2 L",
+    "week_target": "₹97,540",
+    "attainment": "127.5%",
+    "gap": "₹26,790",
+    "vs_previous_week": "−12.6%",
+    "ad_spend": "₹98,704",
+    "roas": "1.16",
+    "roas_previous_week": "1.53",
+    "discount": "13.1%",
+    "guideline": "5.8%",
+    "discount_vs_guideline": "+7.3 pp",
+    "sku_drivers": "Double Cocoa Intense Dermacare - QC (−₹9,773); Fig Rose PrimaLight - QC (−₹6,716)",
+    "ad_plan_for_the_days": "₹45,000",
+    "spend_vs_ad_plan": "219%",
+    "ad_spend_as_pct_of_sales": "79.4%",
+    "platform_ad_spend_as_pct_of_sales": "27.9%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Buffer spend was allocated to build visibility in Malai Lotion, but winter-driven CPM spikes meant ROAS fell short of plan.",
+   "why": "The ROAS miss is admitted and fits the data (1.16 vs 1.53 prior week). But spend is 219% of plan at 79.4% of sales, revenue is down 12.6%, and discount is 13.1% vs 5.8% guideline. The reply gives no action and ignores the discount.",
+   "ask": "Spend is 79.4% of sales with ROAS 1.16 and revenue falling. What are you cutting this week, and why is discount 7.3 pp over guideline?"
   },
   {
    "id": "Q3",
@@ -94,7 +140,30 @@
     "platform_ad_spend_as_pct_of_sales": "27.0%",
     "why_flagged": "over ad plan, ROAS falling"
    },
-   "text": "Lepa on Instamart did ₹2.2 L against a ₹1.1 L target (190.1%), with ad spend of ₹52,603 versus a ₹28,000 plan. The share of sales is 24.1%, below the platform's 27.0%, but ROAS dropped from 2.80 to 1.85. What do you think is behind the ROAS decline, and is the extra spend still working at this level?"
+   "text": "Lepa on Instamart did ₹2.2 L against a ₹1.1 L target (190.1%), with ad spend of ₹52,603 versus a ₹28,000 plan. The share of sales is 24.1%, below the platform's 27.0%, but ROAS dropped from 2.80 to 1.85. What do you think is behind the ROAS decline, and is the extra spend still working at this level?",
+   "review_period_facts": {
+    "week": "21 Nov – 26 Nov",
+    "week_revenue": "₹2.0 L",
+    "week_target": "₹98,380",
+    "attainment": "202.5%",
+    "gap": "₹1.0 L",
+    "vs_previous_week": "+19.7%",
+    "ad_spend": "₹46,603",
+    "roas": "1.96",
+    "roas_previous_week": "2.16",
+    "discount": "4.6%",
+    "guideline": "3.3%",
+    "discount_vs_guideline": "+1.3 pp",
+    "sku_drivers": "Tamarind Kasturi - QC (₹9,234); Chandan Nagakesar - QC (₹91,638)",
+    "ad_plan_for_the_days": "₹24,000",
+    "spend_vs_ad_plan": "194%",
+    "ad_spend_as_pct_of_sales": "23.4%",
+    "platform_ad_spend_as_pct_of_sales": "27.9%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Extra spend is to pull KL-TK as KL-CN grows disproportionately; ROAS is lower because KL-TK converts worse than KL-CN.",
+   "why": "This is a plausible mix explanation. KL-CN drives ₹91,638 and KL-TK only ₹9,234, and ROAS is 1.96 vs 2.16. But spend is 194% of plan, and no conversion fix, bid change or timeline was given. Share of sales is 23.4%, below the platform's 27.9%.",
+   "ask": "What KL-TK conversion or ROAS target are you committing to, and what happens to its spend if it isn't hit in two weeks?"
   },
   {
    "id": "Q4",
@@ -120,7 +189,30 @@
     "ad_spend_as_pct_of_sales": "31.4%",
     "platform_ad_spend_as_pct_of_sales": "27.0%"
    },
-   "text": "Soap on Instamart is at ₹3.1 L against a ₹2.9 L target (107.2%), but discount is 11.8% against a 4.7% guideline (+7.0 pp), while ad spend of ₹96,687 is under the ₹1.3 L plan. What is behind the deeper discounting, and is it needed to hold the revenue?"
+   "text": "Soap on Instamart is at ₹3.1 L against a ₹2.9 L target (107.2%), but discount is 11.8% against a 4.7% guideline (+7.0 pp), while ad spend of ₹96,687 is under the ₹1.3 L plan. What is behind the deeper discounting, and is it needed to hold the revenue?",
+   "review_period_facts": {
+    "week": "21 Nov – 26 Nov",
+    "week_revenue": "₹2.5 L",
+    "week_target": "₹2.5 L",
+    "attainment": "102.9%",
+    "gap": "₹7,168",
+    "vs_previous_week": "−2.8%",
+    "ad_spend": "₹81,512",
+    "roas": "2.24",
+    "roas_previous_week": "2.17",
+    "discount": "11.4%",
+    "guideline": "4.7%",
+    "discount_vs_guideline": "+6.6 pp",
+    "sku_drivers": "Lavender 75g - Pack of 3 - QC (−₹10,291); Soothing Sandalwood - QC (−₹1,135)",
+    "ad_plan_for_the_days": "₹1.1 L",
+    "spend_vs_ad_plan": "72%",
+    "ad_spend_as_pct_of_sales": "32.1%",
+    "platform_ad_spend_as_pct_of_sales": "27.9%"
+   },
+   "verdict": "Not aligned",
+   "answer": "Denies deeper discounting, saying more than half the Soaps assortment is on NLC.",
+   "why": "Discount is 11.4% vs a 4.7% guideline (+6.6 pp), and revenue is only 102.9% of target (₹2.5 L vs ₹2.5 L). Denying it contradicts the data, and no action on pricing or coupons was offered.",
+   "ask": "Discount is 6.6 pp over guideline for only 102.9% attainment. What exactly is NLC, and which SKUs are you pulling back and when?"
   },
   {
    "id": "Q5",
@@ -146,7 +238,30 @@
     "ad_spend_as_pct_of_sales": "13.5%",
     "platform_ad_spend_as_pct_of_sales": "27.0%"
    },
-   "text": "Dasabuti Hair Oil on Instamart reached ₹1.5 L against a ₹1.3 L target (116.2%), but discount is 18.7% against a 6.7% guideline (+12.0 pp), and revenue fell 19.6% week on week. Ad spend was only ₹20,865 against a ₹45,500 plan, with ROAS down from 6.07 to 3.30. What is driving the heavy discounting, and why was spend held well below plan?"
+   "text": "Dasabuti Hair Oil on Instamart reached ₹1.5 L against a ₹1.3 L target (116.2%), but discount is 18.7% against a 6.7% guideline (+12.0 pp), and revenue fell 19.6% week on week. Ad spend was only ₹20,865 against a ₹45,500 plan, with ROAS down from 6.07 to 3.30. What is driving the heavy discounting, and why was spend held well below plan?",
+   "review_period_facts": {
+    "week": "21 Nov – 26 Nov",
+    "week_revenue": "₹1.4 L",
+    "week_target": "₹1.1 L",
+    "attainment": "128.7%",
+    "gap": "₹31,111",
+    "vs_previous_week": "−12.2%",
+    "ad_spend": "₹18,367",
+    "roas": "3.35",
+    "roas_previous_week": "5.33",
+    "discount": "19.2%",
+    "guideline": "6.7%",
+    "discount_vs_guideline": "+12.5 pp",
+    "sku_drivers": "Hibiscus Amla Summer Hair Oil - 100 ml - QC (₹429); Castor Coconut 50ml - QC (₹12,153)",
+    "ad_plan_for_the_days": "₹39,000",
+    "spend_vs_ad_plan": "47%",
+    "ad_spend_as_pct_of_sales": "13.2%",
+    "platform_ad_spend_as_pct_of_sales": "27.9%"
+   },
+   "verdict": "Not aligned",
+   "answer": "Denies heavy discounting, saying AHO-CC is on NLC = 0BFD.",
+   "why": "Discount is 19.2% vs a 6.7% guideline (+12.5 pp), revenue is down 12.2%, and ROAS fell from 5.33 to 3.35. The spend under-plan question (₹18,367 vs ₹39,000) was ignored, and no action was given.",
+   "ask": "Discount is 12.5 pp over guideline and revenue is falling. Why was spend held at 47% of plan, and what is the fix?"
   },
   {
    "id": "Q6",
@@ -157,7 +272,11 @@
     "item": "Fig Rose PrimaLight - QC",
     "note": "raised 2+ times in the daily brief without improving"
    },
-   "text": "Fig Rose PrimaLight - QC on Instamart has been raised two or more times in the daily brief without improving. What do you think has been holding it back, and what is different in the plan this time?"
+   "text": "Fig Rose PrimaLight - QC on Instamart has been raised two or more times in the daily brief without improving. What do you think has been holding it back, and what is different in the plan this time?",
+   "verdict": "Partly aligned",
+   "answer": "Fig Rose PrimaLight is underperforming due to a cancelled sale event; the plan is to give it more visibility.",
+   "why": "The cause is plausible, but the remedy is vague. Fig Rose is already a negative SKU driver in Malai Lotion (−₹6,716), where spend is 219% of plan with ROAS 1.16, so more visibility spend may add waste. No timeline or measure was given.",
+   "ask": "What specific visibility lever, budget and target will you apply to Fig Rose, and by when will you judge it?"
   }
  ],
  "own_ids": [
@@ -180,5 +299,13 @@
   }
  ],
  "reminder_sent": "2026-11-27T16:01:05.481673+05:30",
- "pack_sent": false
+ "pack_sent": "2026-11-30T10:01:17.542358+05:30",
+ "replies": [
+  {
+   "from": "mayank.gangwani@nathabit.in",
+   "date": "Fri, 27 Nov 2026 16:29:41 +0530",
+   "text": "Hi Sanjog,\n\nWBR 30th November\n\n\n\n1.     Overall plan had a buffer for spends by 2.5L. We are now diving into\nthat buffer to maintain A2S spends. The additional spends on shampoo is\nintended to grow SH-NB and SH-TR and there is no need to pull these spends\nback as building saliency in Dandruff is expensive.\n\n2.     Some of the buffer spends was allocated to malai lotions to build\nvisibility. As winter spiked the CPMs roas achievement was not up to the\nmark we planned.\n\n3.     The extra spends is to pull KL-TK as KL-CN is growing\ndisproportionately, ROAS is lower as CVR of KL-TK is lower than that of\nKL-CN.\n\n4.     No deeper discounting – more than half of the assortment in Soaps is\non NLC.\n\n5.     No heavy discounting – AHO-CC is on NLC = 0BFD\n\n6.     Figrose primalight is not performing up to the mark due to the\ncancellation of the sale event. To push it still we are giving it more\nvisibilities.\n\n\n\n\n\n*Instamart*\n\n*Target*\n\n*Estimated achievement*\n\n*Primary* (₹ L)\n\n 150 Lakhs\n\n150 Lakhs\n\n*Secondary* (₹ L)\n\n 108 Lakhs\n\n 111 Lakhs\n\n*Discounting %* (%)\n\n 6.94%\n\n6.95%\n\n*Spend* (₹ L)\n\n 24L\n\n24L\n\n*Availability* (%)\n\n 73%\n\n70%",
+   "full": "Hi Sanjog, \n WBR 30 th November\n 1. \r\n Overall plan had a buffer for spends by 2.5L. We\r\nare now diving into that buffer to maintain A2S spends. The additional spends on\r\nshampoo is intended to grow SH-NB and SH-TR and there is no need to pull these\r\nspends back as building saliency in Dandruff is expensive.\n 2. \r\n Some of the buffer spends was allocated to malai\r\nlotions to build visibility. As winter spiked the CPMs roas achievement was not\r\nup to the mark we planned.\n 3. \r\n The extra spends is to pull KL-TK as KL-CN is growing\r\ndisproportionately, ROAS is lower as CVR of KL-TK is lower than that of KL-CN.\n 4. \r\n No deeper discounting – more than half of the\r\nassortment in Soaps is on NLC.\n 5. \r\n No heavy discounting – AHO-CC is on NLC = 0BFD\n 6. \r\n Figrose primalight is not performing up to the\r\nmark due to the cancellation of the sale event. To push it still we are giving\r\nit more visibilities.\n Instamart \n | \r\n Target \n | \r\n Estimated\r\n achievement \n | \r\n Primary (₹ L) \n | \r\n 150\r\n Lakhs \n | \r\n 150\r\n Lakhs \n | \r\n Secondary (₹ L) \n | \r\n 108\r\n Lakhs \n | \r\n 111\r\n Lakhs \n | \r\n Discounting\r\n % (%) \n | \r\n 6.94% \n | \r\n 6.95% \n | \r\n Spend (₹ L) \n | \r\n 24L \n | \r\n 24L \n | \r\n Availability (%) \n | \r\n 73% \n | \r\n 70% \n | \r\n On Fri, 27 Nov 2026 at 16:01, Sanjog < sanjog@nathabit.in > wrote:\n Hi Mayank,\n A quick reminder on the WBR questions below, ahead of Mon 30 Nov at 5 pm. A short reply by Fri 27 Nov, 6 pm would really help me prepare.\n Thanks,\nSanjog\n -- \n Best regards, Mayank Gangwani\n Nat Habit"
+  }
+ ]
 }

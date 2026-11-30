@@ -47,7 +47,30 @@
     "ad_spend_as_pct_of_sales": "16.1%",
     "platform_ad_spend_as_pct_of_sales": "4.5%"
    },
-   "text": "Garima, Lepa on Blinkit did ₹3.7 L against a ₹4.8 L target (75.7%, −36.4% vs last week), with Tamarind Kasturi (−₹59,749) and Chandan Nagakesar (−₹49,391) driving most of the gap. Ad spend was ₹59,047 against a ₹1.1 L plan, yet it was 16.1% of sales versus the platform's 4.5%, and ROAS rose from 5.04 to 12.71. What do you think is behind the drop on those two SKUs, and is the lower sales base inflating the spend share?"
+   "text": "Garima, Lepa on Blinkit did ₹3.7 L against a ₹4.8 L target (75.7%, −36.4% vs last week), with Tamarind Kasturi (−₹59,749) and Chandan Nagakesar (−₹49,391) driving most of the gap. Ad spend was ₹59,047 against a ₹1.1 L plan, yet it was 16.1% of sales versus the platform's 4.5%, and ROAS rose from 5.04 to 12.71. What do you think is behind the drop on those two SKUs, and is the lower sales base inflating the spend share?",
+   "review_period_facts": {
+    "week": "20 Nov – 25 Nov",
+    "week_revenue": "₹2.4 L",
+    "week_target": "₹3.6 L",
+    "attainment": "66.5%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "−37.6%",
+    "ad_spend": "₹31,128",
+    "roas": "18.47",
+    "roas_previous_week": "5.70",
+    "discount": "4.2%",
+    "guideline": "3.7%",
+    "discount_vs_guideline": "+0.5 pp",
+    "sku_drivers": "Tamarind Kasturi - QC (−₹59,468); Chandan Nagakesar - QC (−₹52,044)",
+    "ad_plan_for_the_days": "₹83,000",
+    "spend_vs_ad_plan": "38%",
+    "ad_spend_as_pct_of_sales": "12.9%",
+    "platform_ad_spend_as_pct_of_sales": "3.3%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "No reply was received, and the gap persists: 66.5% attainment (₹2.4 L vs ₹3.6 L, −37.6% WoW) with Tamarind Kasturi (−₹59,468) and Chandan Nagakesar (−₹52,044) still the drivers, discount +0.5 pp over guideline.",
+   "ask": "Why did Tamarind Kasturi and Chandan Nagakesar drop on Blinkit: stock, buy-box or visibility? What is the recovery plan and by when?"
   },
   {
    "id": "Q2",
@@ -73,7 +96,30 @@
     "ad_spend_as_pct_of_sales": "17.2%",
     "platform_ad_spend_as_pct_of_sales": "4.5%"
    },
-   "text": "Soap on Blinkit reached ₹1.8 L against a ₹2.9 L target (64.1%), even though it is up 365.3% on last week, and Himalayan Lavender Pack of 2 (−₹68,475) is the biggest gap driver. Ad spend was ₹31,561 against a ₹16,000 plan, which is 17.2% of sales versus the platform's 4.5%, and ROAS fell from 30.55 to 22.03. What drove spend to nearly double the plan, and what did it deliver for these SKUs?"
+   "text": "Soap on Blinkit reached ₹1.8 L against a ₹2.9 L target (64.1%), even though it is up 365.3% on last week, and Himalayan Lavender Pack of 2 (−₹68,475) is the biggest gap driver. Ad spend was ₹31,561 against a ₹16,000 plan, which is 17.2% of sales versus the platform's 4.5%, and ROAS fell from 30.55 to 22.03. What drove spend to nearly double the plan, and what did it deliver for these SKUs?",
+   "review_period_facts": {
+    "week": "20 Nov – 25 Nov",
+    "week_revenue": "₹1.8 L",
+    "week_target": "₹2.1 L",
+    "attainment": "84.4%",
+    "gap": "−₹33,505",
+    "vs_previous_week": "+252.4%",
+    "ad_spend": "₹27,359",
+    "roas": "20.07",
+    "roas_previous_week": "27.90",
+    "discount": "7.1%",
+    "guideline": "17.5%",
+    "discount_vs_guideline": "−10.3 pp",
+    "sku_drivers": "Himalayan Lavender 125g - Pack of 2 - QC (−₹31,680); Tomato Basil Soap 125g Pack of 2 - QC (−₹16,495)",
+    "ad_plan_for_the_days": "₹12,000",
+    "spend_vs_ad_plan": "228%",
+    "ad_spend_as_pct_of_sales": "15.1%",
+    "platform_ad_spend_as_pct_of_sales": "3.3%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "No reply was received; spend is 228% of plan (₹27,359 vs ₹12,000), 15.1% of sales vs the platform's 3.3%, and ROAS fell from 27.90 to 20.07, though attainment improved to 84.4%.",
+   "ask": "Why was spend more than double plan, which campaigns drove it, and what will you cap it at for Himalayan Lavender Pack of 2?"
   },
   {
    "id": "Q3",
@@ -100,7 +146,30 @@
     "platform_ad_spend_as_pct_of_sales": "32.2%",
     "why_flagged": "high spend for the sales"
    },
-   "text": "Soap on Zepto is ahead of target at ₹1.8 L against ₹1.6 L (113.8%), but ad spend of ₹1.5 L (against a ₹1.9 L plan) is 82.8% of sales versus the platform's 32.2%. ROAS is 1.05, up from 0.76 last week. What is driving such a high spend share even though you are under plan, and where could it be trimmed without hurting sales?"
+   "text": "Soap on Zepto is ahead of target at ₹1.8 L against ₹1.6 L (113.8%), but ad spend of ₹1.5 L (against a ₹1.9 L plan) is 82.8% of sales versus the platform's 32.2%. ROAS is 1.05, up from 0.76 last week. What is driving such a high spend share even though you are under plan, and where could it be trimmed without hurting sales?",
+   "review_period_facts": {
+    "week": "21 Nov – 26 Nov",
+    "week_revenue": "₹1.6 L",
+    "week_target": "₹1.4 L",
+    "attainment": "117.0%",
+    "gap": "₹23,456",
+    "vs_previous_week": "+7.8%",
+    "ad_spend": "₹1.3 L",
+    "roas": "1.05",
+    "roas_previous_week": "0.77",
+    "discount": "4.5%",
+    "guideline": "10.8%",
+    "discount_vs_guideline": "−6.3 pp",
+    "sku_drivers": "Soothing Sandalwood - QC (−₹230); Himalayan Lavender Soap 125g - QC (₹4,346)",
+    "ad_plan_for_the_days": "₹1.7 L",
+    "spend_vs_ad_plan": "79%",
+    "ad_spend_as_pct_of_sales": "81.6%",
+    "platform_ad_spend_as_pct_of_sales": "33.0%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "No reply was received; spend is 81.6% of sales vs the platform's 33.0% with ROAS only 1.05, even though attainment is 117.0%.",
+   "ask": "Which Zepto Soap keywords and campaigns can you cut this week, and what spend share will you target?"
   },
   {
    "id": "Q4",
@@ -127,7 +196,30 @@
     "platform_ad_spend_as_pct_of_sales": "32.2%",
     "why_flagged": "high spend for the sales"
    },
-   "text": "Lepa on Zepto did ₹50,590 against a ₹77,144 target (65.6%), and ad spend of ₹78,456 (against a ₹1.2 L plan) is 155.1% of sales versus the platform's 32.2%. ROAS is 0.69, barely changed from 0.66 last week. Spend is below plan but still not paying back, so what is your view on how to bring it in line, and what is holding back Chandan Nagakesar (−₹18,376)?"
+   "text": "Lepa on Zepto did ₹50,590 against a ₹77,144 target (65.6%), and ad spend of ₹78,456 (against a ₹1.2 L plan) is 155.1% of sales versus the platform's 32.2%. ROAS is 0.69, barely changed from 0.66 last week. Spend is below plan but still not paying back, so what is your view on how to bring it in line, and what is holding back Chandan Nagakesar (−₹18,376)?",
+   "review_period_facts": {
+    "week": "21 Nov – 26 Nov",
+    "week_revenue": "₹48,511",
+    "week_target": "₹66,123",
+    "attainment": "73.4%",
+    "gap": "−₹17,612",
+    "vs_previous_week": "+19.0%",
+    "ad_spend": "₹69,802",
+    "roas": "0.73",
+    "roas_previous_week": "0.61",
+    "discount": "2.4%",
+    "guideline": "3.4%",
+    "discount_vs_guideline": "−1.0 pp",
+    "sku_drivers": "Chandan Nagakesar - QC (−₹12,706); Tamarind Kasturi - QC (−₹4,906)",
+    "ad_plan_for_the_days": "₹1.0 L",
+    "spend_vs_ad_plan": "68%",
+    "ad_spend_as_pct_of_sales": "143.9%",
+    "platform_ad_spend_as_pct_of_sales": "33.0%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "No reply was received; spend is 143.9% of sales (₹69,802 vs ₹48,511 revenue) against the platform's 33.0%, ROAS is 0.73, and attainment is 73.4%.",
+   "ask": "Spend is almost 1.5x revenue at ROAS 0.73. What will you pause or cut, and what is blocking Chandan Nagakesar (−₹12,706)?"
   },
   {
    "id": "Q5",
@@ -153,7 +245,30 @@
     "ad_spend_as_pct_of_sales": "3.9%",
     "platform_ad_spend_as_pct_of_sales": "4.5%"
    },
-   "text": "Indigo Powder on Blinkit hit its target (₹6.6 L, 100.0%), but the discount was 11.9% against a 2.3% guideline (+9.6 pp). ROAS also slipped from 12.40 to 8.82 on ad spend of ₹25,813 (plan ₹26,667). What was the reason for the deeper discount, and was it needed to hold the revenue?"
+   "text": "Indigo Powder on Blinkit hit its target (₹6.6 L, 100.0%), but the discount was 11.9% against a 2.3% guideline (+9.6 pp). ROAS also slipped from 12.40 to 8.82 on ad spend of ₹25,813 (plan ₹26,667). What was the reason for the deeper discount, and was it needed to hold the revenue?",
+   "review_period_facts": {
+    "week": "20 Nov – 25 Nov",
+    "week_revenue": "₹5.2 L",
+    "week_target": "₹4.9 L",
+    "attainment": "104.5%",
+    "gap": "₹22,265",
+    "vs_previous_week": "+4.5%",
+    "ad_spend": "₹16,340",
+    "roas": "9.75",
+    "roas_previous_week": "8.78",
+    "discount": "11.5%",
+    "guideline": "2.3%",
+    "discount_vs_guideline": "+9.2 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g - QC (₹22,265)",
+    "ad_plan_for_the_days": "₹20,000",
+    "spend_vs_ad_plan": "82%",
+    "ad_spend_as_pct_of_sales": "3.2%",
+    "platform_ad_spend_as_pct_of_sales": "3.3%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "No reply was received; discount is 11.5% vs a 2.3% guideline (+9.2 pp), though revenue is 104.5% of target (₹5.2 L vs ₹4.9 L) and ROAS improved to 9.75.",
+   "ask": "Who approved an 11.5% discount against a 2.3% guideline, and what happens to volume if you pull it back?"
   },
   {
    "id": "Q6",
@@ -179,7 +294,30 @@
     "ad_spend_as_pct_of_sales": "7.6%",
     "platform_ad_spend_as_pct_of_sales": "4.5%"
    },
-   "text": "Loofah on Blinkit did ₹4.4 L against a ₹4.7 L target (94.4%, +31.0% vs last week), but the discount was 14.5% against a 4.9% guideline (+9.6 pp). Sun Dried Loofah Pack of 2 is still short by ₹26,450 despite the discount. Could you share what the discount was meant to achieve here, and whether it is working?"
+   "text": "Loofah on Blinkit did ₹4.4 L against a ₹4.7 L target (94.4%, +31.0% vs last week), but the discount was 14.5% against a 4.9% guideline (+9.6 pp). Sun Dried Loofah Pack of 2 is still short by ₹26,450 despite the discount. Could you share what the discount was meant to achieve here, and whether it is working?",
+   "review_period_facts": {
+    "week": "20 Nov – 25 Nov",
+    "week_revenue": "₹3.4 L",
+    "week_target": "₹3.5 L",
+    "attainment": "96.9%",
+    "gap": "−₹11,060",
+    "vs_previous_week": "+16.3%",
+    "ad_spend": "₹23,349",
+    "roas": "5.81",
+    "roas_previous_week": "4.36",
+    "discount": "14.2%",
+    "guideline": "4.9%",
+    "discount_vs_guideline": "+9.3 pp",
+    "sku_drivers": "Sun Dried Loofah - Pack of 2 - QC (−₹11,060)",
+    "ad_plan_for_the_days": "₹30,000",
+    "spend_vs_ad_plan": "78%",
+    "ad_spend_as_pct_of_sales": "6.8%",
+    "platform_ad_spend_as_pct_of_sales": "3.3%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "No reply was received; discount is 14.2% vs a 4.9% guideline (+9.3 pp) and attainment is still 96.9% (₹3.4 L vs ₹3.5 L), with Sun Dried Loofah Pack of 2 short by ₹11,060.",
+   "ask": "What did the 14.2% discount achieve for Loofah, and when will you step it down toward 4.9%?"
   }
  ],
  "own_ids": [
@@ -228,5 +366,6 @@
   }
  ],
  "reminder_sent": "2026-11-27T16:01:05.481673+05:30",
- "pack_sent": false
+ "pack_sent": "2026-11-30T10:01:17.542358+05:30",
+ "replies": []
 }
