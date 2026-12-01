@@ -87,7 +87,30 @@
     "ad_spend_as_pct_of_sales": "0.4%",
     "platform_ad_spend_as_pct_of_sales": "0.4%"
    },
-   "text": "Soap on Meesho closed at ₹3.8 L against a ₹7.1 L target (53.2%, −₹3.3 L), even though it grew +15.5% on the previous week, and Tomato Basil Soap 125g - Pack of 2 alone accounts for −₹2.3 L of the gap. What is holding that pack back, and what is the plan to close it?"
+   "text": "Soap on Meesho closed at ₹3.8 L against a ₹7.1 L target (53.2%, −₹3.3 L), even though it grew +15.5% on the previous week, and Tomato Basil Soap 125g - Pack of 2 alone accounts for −₹2.3 L of the gap. What is holding that pack back, and what is the plan to close it?",
+   "review_period_facts": {
+    "week": "20 Nov – 26 Nov",
+    "week_revenue": "₹3.8 L",
+    "week_target": "₹7.1 L",
+    "attainment": "53.2%",
+    "gap": "−₹3.3 L",
+    "vs_previous_week": "+15.5%",
+    "ad_spend": "₹1,457",
+    "roas": "1.91",
+    "roas_previous_week": "–",
+    "discount": "21.8%",
+    "guideline": "18.1%",
+    "discount_vs_guideline": "+3.8 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹2.3 L); Tomato Basil 125g - Pack of 3 (−₹77,614)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.4%",
+    "platform_ad_spend_as_pct_of_sales": "0.4%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Soap influencer/Meta spend has been shut and the season is fading, so no recovery is expected this month; the plan is to sustain current sales, and the above-guideline discount is put down to Meesho reporting on payout.",
+   "why": "The reason fits the gap (53.2% of the ₹7.1 L target, Pack of 2 at −₹2.3 L, 123 units/day against 302 in October), but 'sustain current sales' leaves the −₹3.3 L gap open and gives no date, and the +3.8 pp discount (21.8% vs 18.1%) is waved off as a reporting artefact.",
+   "ask": "If no recovery is expected, will you re-plan the Soap target, and what is the date and cost for restarting influencer/Meta on Pack of 2?"
   },
   {
    "id": "Q2",
@@ -113,7 +136,30 @@
     "ad_spend_as_pct_of_sales": "5.0%",
     "platform_ad_spend_as_pct_of_sales": "4.1%"
    },
-   "text": "Soap on Flipkart reached ₹2.8 L against a ₹6.1 L target (45.3%), with Tomato Basil Soap 125g - Pack of 2 the main drag at −₹2.7 L. Ad spend was only ₹13,840 against a plan of ₹47,669, yet it is 5.0% of sales versus the platform's 4.1%, so could you tell me how much of the shortfall comes from holding back spend and how much from the pack itself?"
+   "text": "Soap on Flipkart reached ₹2.8 L against a ₹6.1 L target (45.3%), with Tomato Basil Soap 125g - Pack of 2 the main drag at −₹2.7 L. Ad spend was only ₹13,840 against a plan of ₹47,669, yet it is 5.0% of sales versus the platform's 4.1%, so could you tell me how much of the shortfall comes from holding back spend and how much from the pack itself?",
+   "review_period_facts": {
+    "week": "20 Nov – 25 Nov",
+    "week_revenue": "₹2.3 L",
+    "week_target": "₹5.2 L",
+    "attainment": "43.7%",
+    "gap": "−₹2.9 L",
+    "vs_previous_week": "−7.0%",
+    "ad_spend": "₹11,645",
+    "roas": "4.08",
+    "roas_previous_week": "3.13",
+    "discount": "13.6%",
+    "guideline": "18.6%",
+    "discount_vs_guideline": "−5.0 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹2.4 L); Tomato Basil Soap 125g - Pack of 4 (−₹34,702)",
+    "ad_plan_for_the_days": "₹40,859",
+    "spend_vs_ad_plan": "28%",
+    "ad_spend_as_pct_of_sales": "5.1%",
+    "platform_ad_spend_as_pct_of_sales": "3.6%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Held-back spend explains only about ₹0.7 L (6%) of the gap because Pack of 2 had no ad plan or spend; the real cause is the influencer/Meta gap and fading season (91 units/day vs 191 in October), and the plan is to sustain sales until influencer campaigns restart.",
+   "why": "She answers the split directly and Pack of 2 is −₹2.7 L of the ₹3.3 L gap at 45.3% attainment, but 'sustain until reactivated' has no date and no ad cover on Pack of 2, even though spend is only 29% of plan, ROAS is 3.89 and discount is −4.9 pp below guideline.",
+   "ask": "Pack of 2 has had no ad plan despite ROAS of 3.89 and discount below guideline, so when will you add ad cover and a restart date?"
   },
   {
    "id": "Q3",
@@ -139,7 +185,30 @@
     "ad_spend_as_pct_of_sales": "27.4%",
     "platform_ad_spend_as_pct_of_sales": "4.1%"
    },
-   "text": "Shampoo Combo on Flipkart reached ₹2.6 L against a ₹4.1 L target (64.7%), while ad spend was ₹72,018 against a plan of ₹48,011. That is 27.4% of sales versus the platform's 4.1%, and ROAS fell from 3.81 to 2.07. What drove the extra spend, and why did it not convert into more revenue?"
+   "text": "Shampoo Combo on Flipkart reached ₹2.6 L against a ₹4.1 L target (64.7%), while ad spend was ₹72,018 against a plan of ₹48,011. That is 27.4% of sales versus the platform's 4.1%, and ROAS fell from 3.81 to 2.07. What drove the extra spend, and why did it not convert into more revenue?",
+   "review_period_facts": {
+    "week": "20 Nov – 25 Nov",
+    "week_revenue": "₹2.3 L",
+    "week_target": "₹3.5 L",
+    "attainment": "65.2%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "+56.9%",
+    "ad_spend": "₹64,774",
+    "roas": "2.15",
+    "roas_previous_week": "1.69",
+    "discount": "19.6%",
+    "guideline": "21.4%",
+    "discount_vs_guideline": "−1.8 pp",
+    "sku_drivers": "Hibiscus All Season Hair Oil + Shampoo + Conditioner - Flipkart (−₹69,857); Trileaf All Season Hair Oil + Shampoo + Conditioner - Flipkart (−₹41,778)",
+    "ad_plan_for_the_days": "₹41,152",
+    "spend_vs_ad_plan": "157%",
+    "ad_spend_as_pct_of_sales": "28.5%",
+    "platform_ad_spend_as_pct_of_sales": "3.6%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Products with the 300ml shampoo SKU were marked out of stock for about 2 weeks (now fixed) and spend was raised to cover the gap, but it converted poorly: ROAS 2.11 vs 6.62 in October, about half the spend on the 250g pack at ROAS 1.38, and 300ml combos at 1.4% conversion vs 5.7%.",
+   "why": "The diagnosis fits the data (spend 150% of plan, 27.4% of sales vs 4.1% for the platform, ROAS 3.81 to 2.07, attainment 64.7%) and the stock fix addresses the cause, but she names no cut to the ROAS 1.38 campaign or any bid change, and review-period spend is still 157% of plan.",
+   "ask": "What have you cut or re-bid on the 250g pack at ROAS 1.38, and when does spend return to the ₹48,011 plan?"
   },
   {
    "id": "Q4",
@@ -166,7 +235,30 @@
     "platform_ad_spend_as_pct_of_sales": "4.1%",
     "why_flagged": "over ad plan"
    },
-   "text": "Face Wash on Flipkart is well ahead at ₹34.2 L against a ₹25.9 L target (132.2%), but ad spend was ₹1.4 L against a plan of ₹33,982. Spend is in line with the platform at 4.0% of sales versus 4.1%, and ROAS improved from 2.11 to 2.80, so was the higher spend a deliberate call, and should we raise the plan to reflect it?"
+   "text": "Face Wash on Flipkart is well ahead at ₹34.2 L against a ₹25.9 L target (132.2%), but ad spend was ₹1.4 L against a plan of ₹33,982. Spend is in line with the platform at 4.0% of sales versus 4.1%, and ROAS improved from 2.11 to 2.80, so was the higher spend a deliberate call, and should we raise the plan to reflect it?",
+   "review_period_facts": {
+    "week": "20 Nov – 25 Nov",
+    "week_revenue": "₹29.4 L",
+    "week_target": "₹22.2 L",
+    "attainment": "132.7%",
+    "gap": "₹7.3 L",
+    "vs_previous_week": "+10.8%",
+    "ad_spend": "₹1.1 L",
+    "roas": "2.85",
+    "roas_previous_week": "2.20",
+    "discount": "7.6%",
+    "guideline": "12.3%",
+    "discount_vs_guideline": "−4.6 pp",
+    "sku_drivers": "Ubtan Face Wash - 150g (−₹3.7 L); Ubtan Face Wash 150g - Pack of 2 (−₹2.7 L)",
+    "ad_plan_for_the_days": "₹29,127",
+    "spend_vs_ad_plan": "377%",
+    "ad_spend_as_pct_of_sales": "3.7%",
+    "platform_ad_spend_as_pct_of_sales": "3.6%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "The brand is rebuilding influencer/Meta on Face Wash and ads were switched on to capture demand; a catch-up campaign burned money over 21–22 Nov and has now been paused.",
+   "why": "Pausing the campaign addresses the overspend (₹1.4 L vs ₹33,982 plan, 402%), but 'catch up on revenue' contradicts 132.2% attainment, no burn amount or ROAS is given, and the plan is not revised, even though ROAS rose from 2.11 to 2.80.",
+   "ask": "How much did the campaign burn and at what ROAS, and who approved it when Face Wash was already at 132.2% of target?"
   },
   {
    "id": "Q5",
@@ -192,7 +284,30 @@
     "ad_spend_as_pct_of_sales": "0.1%",
     "platform_ad_spend_as_pct_of_sales": "0.4%"
    },
-   "text": "Face Wash on Meesho is at ₹61.4 L against a ₹30.4 L target (201.6%), but the discount is 22.3% against a 15.3% guideline (+7.0 pp). How much of the revenue beat comes from the deeper discount, and can we bring it back toward guideline without losing the momentum?"
+   "text": "Face Wash on Meesho is at ₹61.4 L against a ₹30.4 L target (201.6%), but the discount is 22.3% against a 15.3% guideline (+7.0 pp). How much of the revenue beat comes from the deeper discount, and can we bring it back toward guideline without losing the momentum?",
+   "review_period_facts": {
+    "week": "20 Nov – 26 Nov",
+    "week_revenue": "₹61.4 L",
+    "week_target": "₹30.4 L",
+    "attainment": "201.6%",
+    "gap": "₹30.9 L",
+    "vs_previous_week": "+48.1%",
+    "ad_spend": "₹7,066",
+    "roas": "29.60",
+    "roas_previous_week": "–",
+    "discount": "22.3%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "+7.0 pp",
+    "sku_drivers": "Bitter Neem Tikta Gel Face Wash (−₹51,183); Bitter Neem Gel Face Wash - Pack of 2 (−₹13,040)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.1%",
+    "platform_ad_spend_as_pct_of_sales": "0.4%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "The beat is volume, not discount (2,011 units/day vs 1,895 in October; about 3,370/day last week vs 2,300), driven by reactivated Meta/influencer campaigns, and the discount is always above guideline because Meesho is reported on payout.",
+   "why": "Volume explains the +48.1% week-on-week growth and the 201.6% attainment, but the +7.0 pp discount (22.3% vs 15.3% guideline) is dismissed with no action, and the Meesho discount target of 33.1% differs from the guideline.",
+   "ask": "What is the payout-basis equivalent of the 15.3% guideline, and why is the Meesho discount target set at 33.1%?"
   },
   {
    "id": "Q6",
@@ -218,7 +333,30 @@
     "ad_spend_as_pct_of_sales": "4.1%",
     "platform_ad_spend_as_pct_of_sales": "5.1%"
    },
-   "text": "Face Wash on Myntra is at ₹6.2 L against a ₹3.6 L target (170.0%), but the discount is 24.3% against a 15.4% guideline (+9.0 pp). Is this discount our own call or part of a platform event, and what is the plan to bring it back toward guideline?"
+   "text": "Face Wash on Myntra is at ₹6.2 L against a ₹3.6 L target (170.0%), but the discount is 24.3% against a 15.4% guideline (+9.0 pp). Is this discount our own call or part of a platform event, and what is the plan to bring it back toward guideline?",
+   "review_period_facts": {
+    "week": "20 Nov – 25 Nov",
+    "week_revenue": "₹5.6 L",
+    "week_target": "₹3.1 L",
+    "attainment": "181.0%",
+    "gap": "₹2.5 L",
+    "vs_previous_week": "+49.8%",
+    "ad_spend": "₹21,633",
+    "roas": "3.14",
+    "roas_previous_week": "3.06",
+    "discount": "25.1%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "+9.7 pp",
+    "sku_drivers": "Bitter Milk Tikta Cream Face Wash (−₹5,252); Moringa Vit-C Tikta Cream Face Wash (−₹3,744)",
+    "ad_plan_for_the_days": "₹12,597",
+    "spend_vs_ad_plan": "172%",
+    "ad_spend_as_pct_of_sales": "3.9%",
+    "platform_ad_spend_as_pct_of_sales": "4.9%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "The discount is event-led: the 22 Nov B2G1 drove a large volume spike on low-DRR SKUs and pushed the actual discount up, and she will keep monitoring SKU-level discount mix against plan.",
+   "why": "The event story fits the data (discount 24.3% vs 15.4% guideline, +9.0 pp; 25.1% in the review period; attainment 181.0%), but B2G1 was our own call, 'continue monitoring' gives no corrective step or date, and her Myntra discount target of 19.4% is already above the 15.4% guideline.",
+   "ask": "Who approved B2G1, what was its margin impact, and what guardrails stop the next event pushing discount above guideline?"
   }
  ],
  "own_ids": [
@@ -302,5 +440,13 @@
   }
  ],
  "reminder_sent": "2026-11-28T01:25:41.900445+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-01T10:01:09.366524+05:30",
+ "replies": [
+  {
+   "from": "anika@nathabit.in",
+   "date": "Mon, 30 Nov 2026 17:55:42 +0530",
+   "text": "Hi Sanjog,\n\nPlease find below:\n\nQ1. Meesho Soap is ₹14.2 L against ₹26.5 L (54%) month to date. Pack of 2\nis ₹8.0 L against ₹16.5 L, a gap of −₹8.5 L. Units per day are 123 against\n302 in October. The reason is the influencer/Meta gap: soap influencer/Meta\nspend has been shut down and the season is fading, so we do not expect a\nrecovery this month. The plan is to sustain current sales. Regarding the\ndiscount, Meesho is reported on payout, not SP of product, so discount will\nalways be above guideline.\n\nQ2. Flipkart Soap is ₹10.5 L against ₹21.8 L (48%) month to date. Pack of 2\nis ₹6.3 L against ₹15.5 L, a gap of −₹9.2 L, which is 82% of the category\ngap. Held-back spend explains only about ₹0.7 L (6%), as Pack of 2 had no\nad plan and no ad spend. The reason is the influencer/Meta gap and the\nfading season: Pack of 2 is at 91 units per day against 191 in October. The\nplan is to sustain current sales till influencer campaigns are reactivated.\n\nQ3. Shampoo Combo is ₹6.0 L against ₹14.5 L (41%) month to date. Products\ncontaining the 300ml shampoo SKU were marked as OOS for ~2 weeks (this has\nbeen fixed), and spends on those campaigns were adjusted to cover the gap.\nIt did not convert well: ROAS is 2.11 against 6.62 in October, about half\nthe spend went on the 250g Shampoo + Conditioner pack at ROAS 1.38, and the\n300ml combos convert lower (Hibiscus Oil + Shampoo + Conditioner at 1.4%\nagainst 5.7%).\n\nQ4. The brand is rebuilding influencer/Meta on Face Wash and ads were\nswitched on to capture that demand. To catch up on the revenue for the\ncategory, a campaign was turned on which burned money over the 21st-22nd\nweekend; it has been paused now\n\nQ5. Meesho Face Wash is ₹134.3 L against ₹113.1 L (119%) month to date. The\nbeat is volume, not discount: units per day are 2,011 against 1,895 in\nOctober, and the last week ran at about 3,370 a day against 2,300 the week\nbefore. The spike came from the reactivation of meta/influencers campaigns\nfor the product. Regarding the discount, Meesho is reported on payout, not\nSP of product, so discount will always be above guideline.\n\n*Q6.* The higher discount is primarily event-led. On 22nd November, we ran\nB2G1, which drove a significant spike in Face Wash volumes across multiple\nSKUs, well above their regular daily run rates. For instance,\nFC-FW-MVGL-100 recorded 226 units against a regular DRR of ~5 units, while\nFC-FW-RCGL-100 recorded 161 units against a DRR of ~1 unit. Similarly, BUPA\nrecorded 1,024 units against a regular DRR of ~105 units. This resulted in\na disproportionately high share of sales coming from B2G1 transactions,\nwhich consequently pushed up the actual discount. The impact is also\nvisible in the discount mix, with B2G1 contributing 46% of discounting for\nRCGL, 38.6% for MVGL, 34% for KMPA and 26% for BUPA. Such an unusual\nconcentration of volumes on a single event day, particularly for SKUs with\nrelatively low baseline DRRs, was not something that could have been\nfactored into the original discount plan. Going forward, we will continue\nmonitoring the SKU-level discount mix and planned-versus-actual discounts\naround promotional events.\n\nFlipkart Target Estimated achievement\nPrimary (₹ L) 15,174,125 15,793,470\nSecondary (₹ L) 24,085,912 25,069,000\nDiscounting % 23.20% 12.20%\nSpend (₹ L) 1,492,716 867,000\nSLA (%) NA 4.5\nFlipkart Minutes Target Estimated achievement\nPrimary (₹ L) NA 494,778\nSecondary (₹ L) NA 646,414\nDiscounting % NA 3.40%\nSpend (₹ L) NA 414,400\nAvailability (%) NA NA\nMeesho Target Estimated achievement\nPrimary (₹ L) 20,982,131 24,549,000\nSecondary (₹ L) 20,982,131 24,549,000\nDiscounting % 33.10% 23.10%\nSpend (₹ L) 200,000 195,000\nSLA (%) NA NA\nMyntra Target Estimated achievement\nPrimary (₹ L) 4,052,528 4,636,000\nSecondary (₹ L) 5,332,274 6,100,000\nDiscounting % 19,4% 19,8%\nSpend (₹ L) 350,000 285,000\nSLA (%) NA 3.3\nOthers Target Estimated achievement\nPrimary (₹ L) 1,100,000 11,56,727\nSecondary (₹ L) 1,100,000 11,56,727\nDiscounting % - -\nSpend (₹ L) - -\nSLA (%) - -",
+   "full": "Hi Sanjog, \nPlease find below: \n Q1. Meesho Soap is ₹14.2 L against ₹26.5 L (54%) month to date. Pack of 2 is ₹8.0 L against ₹16.5 L, a gap of −₹8.5 L. Units per day are 123 against 302 in October. The reason is the influencer/Meta gap: soap influencer/Meta spend has been shut down and the season is fading, so we do not expect a recovery this month. The plan is to sustain current sales. Regarding the discount, Meesho is reported on payout, not SP of product, so discount will always be above guideline. \n Q2. Flipkart Soap is ₹10.5 L against ₹21.8 L (48%) month to date. Pack of 2 is ₹6.3 L against ₹15.5 L, a gap of −₹9.2 L, which is 82% of the category gap. Held-back spend explains only about ₹0.7 L (6%), as Pack of 2 had no ad plan and no ad spend. The reason is the influencer/Meta gap and the fading season: Pack of 2 is at 91 units per day against 191 in October. The plan is to sustain current sales till influencer campaigns are reactivated. \n Q3. Shampoo Combo is ₹6.0 L against ₹14.5 L (41%) month to date. Products containing the 300ml shampoo SKU were marked as OOS for ~2 weeks (this has been fixed), and spends on those campaigns were adjusted to cover the gap. It did not convert well: ROAS is 2.11 against 6.62 in October, about half the spend went on the 250g Shampoo + Conditioner pack at ROAS 1.38, and the 300ml combos convert lower (Hibiscus Oil + Shampoo + Conditioner at 1.4% against 5.7%). \n Q4. The brand is rebuilding influencer/Meta on Face Wash and ads were switched on to capture that demand. To catch up on the revenue for the category, a campaign was turned on which burned money over the 21st-22nd weekend; it has been paused now \n Q5. Meesho Face Wash is ₹134.3 L against ₹113.1 L (119%) month to date. The beat is volume, not discount: units per day are 2,011 against 1,895 in October, and the last week ran at about 3,370 a day against 2,300 the week before. The spike came from the reactivation of meta/influencers campaigns for the product. Regarding the discount, Meesho is reported on payout, not SP of product, so discount will always be above guideline. \n Q6. The higher discount is primarily event-led. On 22nd November, we ran B2G1, which drove a significant spike in Face Wash volumes across multiple SKUs, well above their regular daily run rates. For instance, FC-FW-MVGL-100 recorded 226 units against a regular DRR of ~5 units, while FC-FW-RCGL-100 recorded 161 units against a DRR of ~1 unit. Similarly, BUPA recorded 1,024 units against a regular DRR of ~105 units. This resulted in a disproportionately high share of sales coming from B2G1 transactions, which consequently pushed up the actual discount. The impact is also visible in the discount mix, with B2G1 contributing 46% of discounting for RCGL, 38.6% for MVGL, 34% for KMPA and 26% for BUPA. Such an unusual concentration of volumes on a single event day, particularly for SKUs with relatively low baseline DRRs, was not something that could have been factored into the original discount plan. Going forward, we will continue monitoring the SKU-level discount mix and planned-versus-actual discounts around promotional events. \n Flipkart | Target | Estimated achievement | \n Primary (₹ L) | 15,174,125 | 15,793,470 | \n Secondary (₹ L) | 24,085,912 | 25,069,000 | \n Discounting % | 23.20% | 12.20% | \n Spend (₹ L) | 1,492,716 | 867,000 | \n SLA (%) | NA | 4.5 | \n | | | \n Flipkart Minutes | Target | Estimated achievement | \n Primary (₹ L) | NA | 494,778 | \n Secondary (₹ L) | NA | 646,414 | \n Discounting % | NA | 3.40% | \n Spend (₹ L) | NA | 414,400 | \n Availability (%) | NA | NA | \n | | | \n Meesho | Target | Estimated achievement | \n Primary (₹ L) | 20,982,131 | 24,549,000 | \n Secondary (₹ L) | 20,982,131 | 24,549,000 | \n Discounting % | 33.10% | 23.10% | \n Spend (₹ L) | 200,000 | 195,000 | \n SLA (%) | NA | NA | \n | | | \n Myntra | Target | Estimated achievement | \n Primary (₹ L) | 4,052,528 | 4,636,000 | \n Secondary (₹ L) | 5,332,274 | 6,100,000 | \n Discounting % | 19,4% | 19,8% | \n Spend (₹ L) | 350,000 | 285,000 | \n SLA (%) | NA | 3.3 | \n | | | \n Others | Target | Estimated achievement | \n Primary (₹ L) | 1,100,000 | 11,56,727 | \n Secondary (₹ L) | 1,100,000 | 11,56,727 | \n Discounting % | - | - | \n Spend (₹ L) | - | - | \n SLA (%) | - | - | \n On Fri, 27 Nov 2026 at 11:01, Sanjog < sanjog@nathabit.in > wrote:\n Hi Anika,\n Ahead of our WBR on Tue 1 Dec at 12:15 pm , I’d like your view on the points below. Please reply to this email by Mon 30 Nov, 6 pm .\n 📅 Figures below are for the latest 7 days of data available for each channel: Meesho 20 Nov – 26 Nov · Flipkart, Myntra 19 Nov – 25 Nov .\n For each question, please cover: (1) the reason , (2) the action you have taken or will take , and (3) when you expect it to show in the numbers . Short answers are fine; just keep the Q numbers. Please also fill in the business snapshot table at the end.\n Q1 | Soap on Meesho closed at ₹3.8 L against a ₹7.1 L target (53.2%, −₹3.3 L), even though it grew +15.5% on the previous week, and Tomato Basil Soap 125g - Pack of 2 alone accounts for −₹2.3 L of the gap. What is holding that pack back, and what is the plan to close it? | \n Q2 | Soap on Flipkart reached ₹2.8 L against a ₹6.1 L target (45.3%), with Tomato Basil Soap 125g - Pack of 2 the main drag at −₹2.7 L. Ad spend was only ₹13,840 against a plan of ₹47,669, yet it is 5.0% of sales versus the platform's 4.1%, so could you tell me how much of the shortfall comes from holding back spend and how much from the pack itself? | \n Q3 | Shampoo Combo on Flipkart reached ₹2.6 L against a ₹4.1 L target (64.7%), while ad spend was ₹72,018 against a plan of ₹48,011. That is 27.4% of sales versus the platform's 4.1%, and ROAS fell from 3.81 to 2.07. What drove the extra spend, and why did it not convert into more revenue? | \n Q4 | Face Wash on Flipkart is well ahead at ₹34.2 L against a ₹25.9 L target (132.2%), but ad spend was ₹1.4 L against a plan of ₹33,982. Spend is in line with the platform at 4.0% of sales versus 4.1%, and ROAS improved from 2.11 to 2.80, so was the higher spend a deliberate call, and should we raise the plan to reflect it? | \n Q5 | Face Wash on Meesho is at ₹61.4 L against a ₹30.4 L target (201.6%), but the discount is 22.3% against a 15.3% guideline (+7.0 pp). How much of the revenue beat comes from the deeper discount, and can we bring it back toward guideline without losing the momentum? | \n Q6 | Face Wash on Myntra is at ₹6.2 L against a ₹3.6 L target (170.0%), but the discount is 24.3% against a 15.4% guideline (+9.0 pp). Is this discount our own call or part of a platform event, and what is the plan to bring it back toward guideline? | \n Business snapshot · December 2026\n Please fill in the tables below for December 2026 and include them in your reply (copy into your reply, or type into the quoted table). ₹ values in lakh.\n Flipkart | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n SLA (%) | | | \n Flipkart Minutes | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n Availability (%) | | | \n Meesho | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n SLA (%) | | | \n Myntra | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n SLA (%) | | | \n Other accounts (Amala Earth, Jio Mart, Kindlife, Maccaron, Pharmeasy, Pop Club, Purplle, Snapdeal, Tata 1mg, Tata Cliq) | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n SLA (%) | | | \n Source: Category Intelligence dashboard. Sales targets are the plan for these days, phased by day; ad targets are the sheet’s targets for the same days.\n Thanks,\nSanjog\n Prepared automatically from the dashboard on Sanjog’s behalf. Your reply goes to Sanjog.\n -- \n Best,\nAnika\nGrowth Manager, E-Commerce"
+  }
+ ]
 }

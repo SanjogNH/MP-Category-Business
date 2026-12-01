@@ -39,7 +39,30 @@
     "ad_spend_as_pct_of_sales": "9.6%",
     "platform_ad_spend_as_pct_of_sales": "15.1%"
    },
-   "text": "Soap on Amazon reached ₹5.0 L against a ₹9.6 L target (52.3%, −₹4.6 L), and the shortfall is concentrated in Tomato Basil Soap 125g - Pack of 2 (−₹1.6 L) and the Single Pack (−₹48,664). Discount ran at 23.3% against an 18.0% guideline, so what is holding sales back on Tomato Basil despite the deeper discount?"
+   "text": "Soap on Amazon reached ₹5.0 L against a ₹9.6 L target (52.3%, −₹4.6 L), and the shortfall is concentrated in Tomato Basil Soap 125g - Pack of 2 (−₹1.6 L) and the Single Pack (−₹48,664). Discount ran at 23.3% against an 18.0% guideline, so what is holding sales back on Tomato Basil despite the deeper discount?",
+   "review_period_facts": {
+    "week": "19 Nov – 23 Nov",
+    "week_revenue": "₹3.4 L",
+    "week_target": "₹6.8 L",
+    "attainment": "49.0%",
+    "gap": "−₹3.5 L",
+    "vs_previous_week": "−12.2%",
+    "ad_spend": "₹32,260",
+    "roas": "3.78",
+    "roas_previous_week": "4.06",
+    "discount": "22.8%",
+    "guideline": "18.0%",
+    "discount_vs_guideline": "+4.8 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹1.2 L); Tomato Basil Soap - Single Pack (−₹34,813)",
+    "ad_plan_for_the_days": "₹46,181",
+    "spend_vs_ad_plan": "70%",
+    "ad_spend_as_pct_of_sales": "9.6%",
+    "platform_ad_spend_as_pct_of_sales": "14.5%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Amazon Soap category traffic is about 50% below early November and flat this week; the team's glance-view share rose from 1.08% to 1.93% but did not convert.",
+   "why": "Traffic is a plausible cause of the 52.3% attainment (−₹4.6 L). But the manager says traffic converted poorly while discount is already +5.3 pp over guideline (23.3% vs 18.0%), spend is only 74% of plan, and no action or date is given.",
+   "ask": "Share rose to 1.93% yet didn't convert at a 23.3% discount. What do you check on the Tomato Basil pages (price, stock, buy box, content), and by when?"
   },
   {
    "id": "Q2",
@@ -65,7 +88,30 @@
     "ad_spend_as_pct_of_sales": "215.8%",
     "platform_ad_spend_as_pct_of_sales": "15.1%"
    },
-   "text": "Flora Jal on Amazon did only ₹12,575 against a ₹2.8 L target (4.4%), with almost all of the gap in Pure Gulab Jal - Single Pack (−₹2.5 L). Ad spend was ₹27,137 against a plan of ₹26,098, which is 215.8% of sales versus 15.1% for the platform, and ROAS is just 2.33. What is happening with the Single Pack (listing, stock or buy box), and is this spend worth continuing?"
+   "text": "Flora Jal on Amazon did only ₹12,575 against a ₹2.8 L target (4.4%), with almost all of the gap in Pure Gulab Jal - Single Pack (−₹2.5 L). Ad spend was ₹27,137 against a plan of ₹26,098, which is 215.8% of sales versus 15.1% for the platform, and ROAS is just 2.33. What is happening with the Single Pack (listing, stock or buy box), and is this spend worth continuing?",
+   "review_period_facts": {
+    "week": "19 Nov – 23 Nov",
+    "week_revenue": "₹7,417",
+    "week_target": "₹69,490",
+    "attainment": "10.7%",
+    "gap": "−₹62,073",
+    "vs_previous_week": "−17.9%",
+    "ad_spend": "₹18,899",
+    "roas": "1.99",
+    "roas_previous_week": "2.59",
+    "discount": "15.4%",
+    "guideline": "15.4%",
+    "discount_vs_guideline": "+0.1 pp",
+    "sku_drivers": "Pure Gulab Jal - Single Pack (−₹54,748); Pure Gulab Jal - Pack of 2 (−₹3,625)",
+    "ad_plan_for_the_days": "₹18,642",
+    "spend_vs_ad_plan": "101%",
+    "ad_spend_as_pct_of_sales": "254.8%",
+    "platform_ad_spend_as_pct_of_sales": "14.5%"
+   },
+   "verdict": "No answer",
+   "answer": "Says Vendor Central gives no data for this SKU; no reason or action offered.",
+   "why": "The reply does not address the 4.4% attainment (₹12,575 vs ₹2.8 L), ROAS of 2.33, or spend of ₹27,137 at 215.8% of sales vs 15.1% for the platform.",
+   "ask": "You are spending ₹27,137 to earn ₹12,575. Will you pause or cut these campaigns now, and who checks the Single Pack's stock, listing and buy box this week?"
   },
   {
    "id": "Q3",
@@ -91,7 +137,30 @@
     "ad_spend_as_pct_of_sales": "12.7%",
     "platform_ad_spend_as_pct_of_sales": "15.1%"
    },
-   "text": "Face Wash on Amazon came in at ₹8.8 L against ₹10.9 L (81.1%, −₹2.1 L), mainly from Ubtan Tikta Face Wash (−₹1.4 L). Ad spend of ₹1.1 L is on plan (₹1.1 L) and efficient, with ROAS up to 4.92 from 4.24, so what is limiting Ubtan Tikta volume, and is it something other than advertising?"
+   "text": "Face Wash on Amazon came in at ₹8.8 L against ₹10.9 L (81.1%, −₹2.1 L), mainly from Ubtan Tikta Face Wash (−₹1.4 L). Ad spend of ₹1.1 L is on plan (₹1.1 L) and efficient, with ROAS up to 4.92 from 4.24, so what is limiting Ubtan Tikta volume, and is it something other than advertising?",
+   "review_period_facts": {
+    "week": "19 Nov – 23 Nov",
+    "week_revenue": "₹6.1 L",
+    "week_target": "₹7.8 L",
+    "attainment": "78.5%",
+    "gap": "−₹1.7 L",
+    "vs_previous_week": "−14.9%",
+    "ad_spend": "₹76,893",
+    "roas": "5.04",
+    "roas_previous_week": "4.41",
+    "discount": "17.1%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+1.9 pp",
+    "sku_drivers": "Ubtan Tikta Face Wash (−₹1.1 L); Brightening Ubtan Face Wash - Pack of 2 (−₹31,208)",
+    "ad_plan_for_the_days": "₹79,718",
+    "spend_vs_ad_plan": "96%",
+    "ad_spend_as_pct_of_sales": "12.6%",
+    "platform_ad_spend_as_pct_of_sales": "14.5%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Ads are working but reach is the limit. Category traffic grew 14% while our page views fell 8%, and share slipped from 1.26% to 1.15%. Ubtan Tikta page views are down about 23% vs October.",
+   "why": "The reason fits the data: spend is on plan (101%) with ROAS up to 4.92 from 4.24, and the gap is mostly Ubtan Tikta (−₹1.4 L). No action is given to recover reach, and the claim that the target needs more traffic than we are getting is not tested.",
+   "ask": "Spend is 12.7% of sales vs 15.1% for the platform and ROAS is 4.92. Will you add budget or coverage on Ubtan Tikta to win back page views, and from when?"
   },
   {
    "id": "Q4",
@@ -118,7 +187,30 @@
     "platform_ad_spend_as_pct_of_sales": "15.1%",
     "why_flagged": "high spend for the sales"
    },
-   "text": "CP Hair Oil on Amazon beat target at ₹4.1 L against ₹3.9 L (103.4%), but ad spend of ₹1.4 L (plan ₹1.4 L) is 34.4% of sales against 15.1% for the platform. ROAS improved to 1.73 from 1.31, yet it is still low. What is driving the high spend for this revenue, and where can you tighten it?"
+   "text": "CP Hair Oil on Amazon beat target at ₹4.1 L against ₹3.9 L (103.4%), but ad spend of ₹1.4 L (plan ₹1.4 L) is 34.4% of sales against 15.1% for the platform. ROAS improved to 1.73 from 1.31, yet it is still low. What is driving the high spend for this revenue, and where can you tighten it?",
+   "review_period_facts": {
+    "week": "19 Nov – 23 Nov",
+    "week_revenue": "₹2.9 L",
+    "week_target": "₹2.8 L",
+    "attainment": "103.7%",
+    "gap": "₹10,525",
+    "vs_previous_week": "+1.0%",
+    "ad_spend": "₹87,651",
+    "roas": "1.92",
+    "roas_previous_week": "1.38",
+    "discount": "18.9%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+3.7 pp",
+    "sku_drivers": "Neem Oil - 200 ml (−₹7,388); Castor Oil - 200 ml (−₹6,499)",
+    "ad_plan_for_the_days": "₹1.0 L",
+    "spend_vs_ad_plan": "85%",
+    "ad_spend_as_pct_of_sales": "30.0%",
+    "platform_ad_spend_as_pct_of_sales": "14.5%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "92% of spend goes to generic searches at ₹42 a click. Castor Oil searches took ₹58K and return only ₹1.20–1.39 per ₹1 spent. Action: cut Castor bids to ₹35.",
+   "why": "The diagnosis fits the data (spend 34.4% of sales vs 15.1%, ROAS 1.73). The cut to ₹35 is modest and covers only Castor, with no date and no treatment of the rest of the generic spend.",
+   "ask": "A cut from ₹42 to ₹35 still leaves Castor under ₹1.40 return. What is your target ROAS, and which other generic terms do you pause, by when?"
   },
   {
    "id": "Q5",
@@ -145,7 +237,30 @@
     "platform_ad_spend_as_pct_of_sales": "15.1%",
     "why_flagged": "over ad plan, high spend for the sales"
    },
-   "text": "Shampoo Combo on Amazon is ahead of target at ₹5.2 L against ₹4.5 L (114.6%), but ad spend was ₹1.3 L against a plan of ₹1.1 L (123%), which is 25.6% of sales versus 15.1% for the platform. ROAS also slipped to 3.78 from 4.04. Why did spend run above plan, and was the extra needed to deliver this revenue?"
+   "text": "Shampoo Combo on Amazon is ahead of target at ₹5.2 L against ₹4.5 L (114.6%), but ad spend was ₹1.3 L against a plan of ₹1.1 L (123%), which is 25.6% of sales versus 15.1% for the platform. ROAS also slipped to 3.78 from 4.04. Why did spend run above plan, and was the extra needed to deliver this revenue?",
+   "review_period_facts": {
+    "week": "19 Nov – 23 Nov",
+    "week_revenue": "₹3.8 L",
+    "week_target": "₹3.2 L",
+    "attainment": "117.7%",
+    "gap": "₹57,242",
+    "vs_previous_week": "+3.1%",
+    "ad_spend": "₹94,578",
+    "roas": "3.91",
+    "roas_previous_week": "3.76",
+    "discount": "17.1%",
+    "guideline": "20.4%",
+    "discount_vs_guideline": "−3.3 pp",
+    "sku_drivers": "Neem Beracyl Shampoo + Neem Green Tea Conditioner (−₹7,061); Castor Blackseed Shampoo - 250g + Castor Black Seed Conditioner - 150g (−₹2,021)",
+    "ad_plan_for_the_days": "₹76,758",
+    "spend_vs_ad_plan": "123%",
+    "ad_spend_as_pct_of_sales": "24.9%",
+    "platform_ad_spend_as_pct_of_sales": "14.5%"
+   },
+   "verdict": "Aligned",
+   "answer": "Spend ran over because brand-search bids pulled in more clicks (₹82K to ₹95K). The extra was not needed, since ad sales fell 5% and conversion dropped from 18% to 14%. Action: bring brand CPC back to last week's level and pause generic and competitor ads (₹11.6K earning under ₹1 per ₹1).",
+   "why": "This matches the figures: spend was 123% of plan (₹1.3 L vs ₹1.1 L), ROAS slipped to 3.78 from 4.04, and attainment is still 114.6%. The actions target the cause, though no date is given.",
+   "ask": "When does the brand CPC reset and the pause go live? And what is behind conversion falling from 18% to 14%?"
   },
   {
    "id": "Q6",
@@ -171,7 +286,30 @@
     "ad_spend_as_pct_of_sales": "7.0%",
     "platform_ad_spend_as_pct_of_sales": "15.1%"
    },
-   "text": "Baby Scalp Oil on Amazon reached ₹2.3 L against ₹3.8 L (62.3%, −₹1.4 L), even with discount at 33.0% versus a 15.2% guideline (+17.8 pp). The gap sits in Brahmi Summer (−₹84,238) and Brahmi Winter (−₹57,852). What is behind the deep discount, and why is it not converting into sales on these two SKUs?"
+   "text": "Baby Scalp Oil on Amazon reached ₹2.3 L against ₹3.8 L (62.3%, −₹1.4 L), even with discount at 33.0% versus a 15.2% guideline (+17.8 pp). The gap sits in Brahmi Summer (−₹84,238) and Brahmi Winter (−₹57,852). What is behind the deep discount, and why is it not converting into sales on these two SKUs?",
+   "review_period_facts": {
+    "week": "19 Nov – 23 Nov",
+    "week_revenue": "₹1.6 L",
+    "week_target": "₹2.7 L",
+    "attainment": "60.8%",
+    "gap": "−₹1.1 L",
+    "vs_previous_week": "−3.8%",
+    "ad_spend": "₹10,569",
+    "roas": "7.00",
+    "roas_previous_week": "5.94",
+    "discount": "33.0%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+17.8 pp",
+    "sku_drivers": "Brahmi Summer Baby Scalp Oil - 110 ml (−₹60,611); Brahmi Winter Baby Scalp Oil - 110 ml (−₹44,921)",
+    "ad_plan_for_the_days": "₹19,502",
+    "spend_vs_ad_plan": "54%",
+    "ad_spend_as_pct_of_sales": "6.5%",
+    "platform_ad_spend_as_pct_of_sales": "14.5%"
+   },
+   "verdict": "Partly aligned",
+   "answer": "Says the discount isn't the problem. Baby Hair Oil page-view share has halved (38% to 18%), and Brahmi Summer is out of season with page views down about 69% vs October.",
+   "why": "Seasonality and lost share are plausible for the 62.3% attainment (−₹1.4 L). But the discount is +17.8 pp over guideline (33.0% vs 15.2%) and gets no pricing action, and ad spend is only 60% of plan despite ROAS of 6.60. No action is given.",
+   "ask": "Why keep a 33.0% discount, 17.8 pp over guideline, if it isn't driving volume? And why is ad spend at 60% of plan with ROAS 6.60?"
   }
  ],
  "own_ids": [
@@ -194,5 +332,13 @@
   }
  ],
  "reminder_sent": "2026-11-28T01:25:41.900445+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-01T10:01:09.366524+05:30",
+ "replies": [
+  {
+   "from": "poushali@nathabit.in",
+   "date": "Mon, 30 Nov 2026 23:09:56 +0530",
+   "text": "Hi,\n\nQ1. Soap – Tomato Basil\nReason: Soap category traffic on Amazon is still ~50% below early-November\nlevels and was flat this week (−3%), which is the main reason for the\nshortfall vs target. Our share of category glance views rose from 1.08% to\n1.93%, but the extra traffic didn't convert.\n\nQ2. Flora Jal\nWe don't get data on Vendor Central for this SKU.\n\nQ3. Face Wash – Ubtan Tikta\nReason: Ads are working; the limit is reach on Amazon. Face Wash category\ntraffic grew 14% this week but our page views fell 8%, so our share slipped\nfrom 1.26% to 1.15%. Ubtan Tikta is selling at last month's pace (10,156\nunits MTD vs 9,883 in October) and converting better, but its page views\nare down ~23% vs October, so the target needs more traffic than we're\ngetting.\n\nQ4. CP Hair Oil\nReason: 92% of spend goes on generic searches at ₹42 a click. Castor Oil\nsearches alone took ₹58K and earn only ₹1.20–1.39 for every ₹1 spent.\nAction: Cut Castor bids to ₹35\n\nQ5. Shampoo Combo\nReason: Spend ran over because brand-search bids pulled in more clicks –\nbrand-search spend rose from ₹82K to ₹95K. The extra wasn't needed: ad\nsales actually fell 5% (₹4.65L → ₹4.40L) as conversion dropped from 18% to\n14%. Revenue would have stayed ahead of target at plan spend.\nAction: Bring brand-search CPC back to last week's level, and pause generic\nand competitor ads (₹11.6K earning under ₹1 per ₹1).\n\nQ6. Baby Scalp Oil\nReason: The discount isn't the problem; fewer shoppers are reaching us. Our\nshare of Baby Hair Oil page views on Amazon has halved since early November\n(38% → 18%). Brahmi Summer is also out of season, with page views down\nabout 69% vs October",
+   "full": "Hi,\nQ1. Soap – Tomato Basil\nReason: Soap category traffic on Amazon is still ~50% below early-November levels and was flat this week (−3%), which is the main reason for the shortfall vs target. Our share of category glance views rose from 1.08% to 1.93%, but the extra traffic didn't convert.\nQ2. Flora Jal \nWe don't get data on Vendor Central for this SKU.\nQ3. Face Wash – Ubtan Tikta\nReason: Ads are working; the limit is reach on Amazon. Face Wash category traffic grew 14% this week but our page views fell 8%, so our share slipped from 1.26% to 1.15%. Ubtan Tikta is selling at last month's pace (10,156 units MTD vs 9,883 in October) and converting better, but its page views are down ~23% vs October, so the target needs more traffic than we're getting.\nQ4. CP Hair Oil\nReason: 92% of spend goes on generic searches at ₹42 a click. Castor Oil searches alone took ₹58K and earn only ₹1.20–1.39 for every ₹1 spent.\nAction: Cut Castor bids to ₹35\nQ5. Shampoo Combo\nReason: Spend ran over because brand-search bids pulled in more clicks – brand-search spend rose from ₹82K to ₹95K. The extra wasn't needed: ad sales actually fell 5% (₹4.65L → ₹4.40L) as conversion dropped from 18% to 14%. Revenue would have stayed ahead of target at plan spend.\nAction: Bring brand-search CPC back to last week's level, and pause generic and competitor ads (₹11.6K earning under ₹1 per ₹1).\nQ6. Baby Scalp Oil\nReason: The discount isn't the problem; fewer shoppers are reaching us. Our share of Baby Hair Oil page views on Amazon has halved since early November (38% → 18%). Brahmi Summer is also out of season, with page views down about 69% vs October\n On Fri, 27 Nov 2026 at 11:01, Sanjog < sanjog@nathabit.in > wrote:\n Hi Ketan,\n Ahead of our WBR on Tue 1 Dec at 3 pm , I’d like your view on the points below. Please reply to this email by Mon 30 Nov, 6 pm .\n 📅 Figures below are for 17 Nov – 23 Nov , the latest 7 days of data available for Amazon.\n For each question, please cover: (1) the reason , (2) the action you have taken or will take , and (3) when you expect it to show in the numbers . Short answers are fine; just keep the Q numbers. Please also fill in the business snapshot table at the end.\n Q1 | Soap on Amazon reached ₹5.0 L against a ₹9.6 L target (52.3%, −₹4.6 L), and the shortfall is concentrated in Tomato Basil Soap 125g - Pack of 2 (−₹1.6 L) and the Single Pack (−₹48,664). Discount ran at 23.3% against an 18.0% guideline, so what is holding sales back on Tomato Basil despite the deeper discount? | \n Q2 | Flora Jal on Amazon did only ₹12,575 against a ₹2.8 L target (4.4%), with almost all of the gap in Pure Gulab Jal - Single Pack (−₹2.5 L). Ad spend was ₹27,137 against a plan of ₹26,098, which is 215.8% of sales versus 15.1% for the platform, and ROAS is just 2.33. What is happening with the Single Pack (listing, stock or buy box), and is this spend worth continuing? | \n Q3 | Face Wash on Amazon came in at ₹8.8 L against ₹10.9 L (81.1%, −₹2.1 L), mainly from Ubtan Tikta Face Wash (−₹1.4 L). Ad spend of ₹1.1 L is on plan (₹1.1 L) and efficient, with ROAS up to 4.92 from 4.24, so what is limiting Ubtan Tikta volume, and is it something other than advertising? | \n Q4 | CP Hair Oil on Amazon beat target at ₹4.1 L against ₹3.9 L (103.4%), but ad spend of ₹1.4 L (plan ₹1.4 L) is 34.4% of sales against 15.1% for the platform. ROAS improved to 1.73 from 1.31, yet it is still low. What is driving the high spend for this revenue, and where can you tighten it? | \n Q5 | Shampoo Combo on Amazon is ahead of target at ₹5.2 L against ₹4.5 L (114.6%), but ad spend was ₹1.3 L against a plan of ₹1.1 L (123%), which is 25.6% of sales versus 15.1% for the platform. ROAS also slipped to 3.78 from 4.04. Why did spend run above plan, and was the extra needed to deliver this revenue? | \n Q6 | Baby Scalp Oil on Amazon reached ₹2.3 L against ₹3.8 L (62.3%, −₹1.4 L), even with discount at 33.0% versus a 15.2% guideline (+17.8 pp). The gap sits in Brahmi Summer (−₹84,238) and Brahmi Winter (−₹57,852). What is behind the deep discount, and why is it not converting into sales on these two SKUs? | \n Business snapshot · December 2026\n Please fill in the table below for December 2026 and include it in your reply (copy into your reply, or type into the quoted table). ₹ values in lakh.\n Amazon | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n SLA (%) | | | \n Source: Category Intelligence dashboard. Sales targets are the plan for these days, phased by day; ad targets are the sheet’s targets for the same days.\n Thanks,\nSanjog\n Prepared automatically from the dashboard on Sanjog’s behalf. Your reply goes to Sanjog."
+  }
+ ]
 }
