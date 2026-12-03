@@ -1,0 +1,198 @@
+{
+ "wbr": "2026-12-07",
+ "manager": "mayank",
+ "sent_at": "2026-12-03T11:01:43.337648+05:30",
+ "message_id": "<179627594215.2489.16853019900560688754@nathabit.in>",
+ "subject": "WBR prep · Mon 7 Dec 5 pm · Mayank [WBR-20261207-mayank]",
+ "query_window": [
+  "2026-11-25",
+  "2026-12-01"
+ ],
+ "query_windows": {
+  "Instamart": [
+   "2026-11-25",
+   "2026-12-01"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Instamart",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹5.3 L",
+    "week_target": "₹5.8 L",
+    "attainment": "91.1%",
+    "gap": "−₹52,146",
+    "vs_previous_week": "+2.4%",
+    "ad_spend": "₹35,962",
+    "roas": "1.86",
+    "roas_previous_week": "2.18",
+    "discount": "5.4%",
+    "guideline": "3.5%",
+    "discount_vs_guideline": "+1.9 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 - QC (−₹52,146)",
+    "ad_plan_for_the_days": "₹25,307",
+    "spend_vs_ad_plan": "142%",
+    "ad_spend_as_pct_of_sales": "6.8%",
+    "platform_ad_spend_as_pct_of_sales": "32.0%"
+   },
+   "text": "Henna on Instamart closed at ₹5.3 L against a ₹5.8 L target (91.1%, −₹52,146), and the whole gap sits in Henna Paste - Pack of 2 - QC. ROAS also slipped to 1.86 from 2.18 the week before, with spend at ₹35,962 against a ₹25,307 plan. What happened on that SKU, and is the softer ROAS connected?"
+  },
+  {
+   "id": "Q2",
+   "kind": "spend",
+   "category": "Malai Lotion",
+   "platform": "Instamart",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹1.2 L",
+    "week_target": "₹1.2 L",
+    "attainment": "104.5%",
+    "gap": "₹5,240",
+    "vs_previous_week": "−26.4%",
+    "ad_spend": "₹1.7 L",
+    "roas": "0.80",
+    "roas_previous_week": "1.32",
+    "discount": "14.0%",
+    "guideline": "5.8%",
+    "discount_vs_guideline": "+8.2 pp",
+    "sku_drivers": "Fig Rose PrimaLight - QC (−₹8,353); Double Cocoa Intense Dermacare - QC (−₹6,024)",
+    "ad_plan_for_the_days": "₹50,488",
+    "spend_vs_ad_plan": "334%",
+    "ad_spend_as_pct_of_sales": "139.5%",
+    "platform_ad_spend_as_pct_of_sales": "32.0%",
+    "why_flagged": "over ad plan, high spend for the sales, ROAS falling"
+   },
+   "text": "Malai Lotion on Instamart hit 104.5% of target, but ad spend was ₹1.7 L against a ₹50,488 plan (334%), which is 139.5% of sales versus the platform's 32.0%. ROAS also fell to 0.80 from 1.32, and discount ran at 14.0% against a 5.8% guideline. What is driving this spend, and what are you doing to bring it back in line?"
+  },
+  {
+   "id": "Q3",
+   "kind": "spend",
+   "category": "Shampoo",
+   "platform": "Instamart",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹4.3 L",
+    "week_target": "₹3.4 L",
+    "attainment": "129.2%",
+    "gap": "₹97,902",
+    "vs_previous_week": "−9.3%",
+    "ad_spend": "₹2.3 L",
+    "roas": "1.38",
+    "roas_previous_week": "1.68",
+    "discount": "5.8%",
+    "guideline": "8.3%",
+    "discount_vs_guideline": "−2.5 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - QC (₹26,750); Trileaf Rosemary Shampoo - QC (₹35,454)",
+    "ad_plan_for_the_days": "₹1.3 L",
+    "spend_vs_ad_plan": "187%",
+    "ad_spend_as_pct_of_sales": "53.9%",
+    "platform_ad_spend_as_pct_of_sales": "32.0%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Shampoo on Instamart beat target at ₹4.3 L against ₹3.4 L (129.2%), but ad spend was ₹2.3 L against a ₹1.3 L plan, which is 53.9% of sales versus the platform's 32.0%. ROAS also eased to 1.38 from 1.68. Was the extra spend a deliberate push, and is it earning its keep?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Face Wash",
+   "platform": "Instamart",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹2.1 L",
+    "week_target": "₹1.8 L",
+    "attainment": "117.4%",
+    "gap": "₹30,835",
+    "vs_previous_week": "−0.5%",
+    "ad_spend": "₹1.0 L",
+    "roas": "0.88",
+    "roas_previous_week": "1.24",
+    "discount": "6.6%",
+    "guideline": "4.9%",
+    "discount_vs_guideline": "+1.6 pp",
+    "sku_drivers": "Bitter Neem Gel Face Wash - QC (₹3,357); Kali Mitti Face Wash - 100g - QC (₹9,797)",
+    "ad_plan_for_the_days": "₹63,687",
+    "spend_vs_ad_plan": "165%",
+    "ad_spend_as_pct_of_sales": "50.5%",
+    "platform_ad_spend_as_pct_of_sales": "32.0%",
+    "why_flagged": "over ad plan, high spend for the sales, ROAS falling"
+   },
+   "text": "Face Wash on Instamart reached 117.4% of target, but ad spend was ₹1.0 L against a ₹63,687 plan (165%), which is 50.5% of sales versus the platform's 32.0%. ROAS dropped to 0.88 from 1.24. Where is the spend going, and what would you change to improve efficiency?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Soap",
+   "platform": "Instamart",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹2.8 L",
+    "week_target": "₹2.9 L",
+    "attainment": "97.3%",
+    "gap": "−₹7,648",
+    "vs_previous_week": "−10.7%",
+    "ad_spend": "₹83,471",
+    "roas": "1.72",
+    "roas_previous_week": "2.25",
+    "discount": "11.7%",
+    "guideline": "4.7%",
+    "discount_vs_guideline": "+7.0 pp",
+    "sku_drivers": "Lavender 75g - Pack of 3 - QC (−₹6,486); Soothing Sandalwood - QC (−₹3,182)",
+    "ad_plan_for_the_days": "₹1.2 L",
+    "spend_vs_ad_plan": "67%",
+    "ad_spend_as_pct_of_sales": "30.0%",
+    "platform_ad_spend_as_pct_of_sales": "32.0%"
+   },
+   "text": "Soap on Instamart is at 97.3% of target (₹2.8 L vs ₹2.9 L, −₹7,648), with revenue down 10.7% on the previous week. Discount was 11.7% against a 4.7% guideline, which is 7.0 pp over. What drove the deeper discount, and did it help sales, particularly on Lavender 75g - Pack of 3?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Dasabuti Hair Oil",
+   "platform": "Instamart",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹1.5 L",
+    "week_target": "₹1.6 L",
+    "attainment": "95.2%",
+    "gap": "−₹7,588",
+    "vs_previous_week": "−2.9%",
+    "ad_spend": "₹38,220",
+    "roas": "1.86",
+    "roas_previous_week": "3.43",
+    "discount": "16.9%",
+    "guideline": "6.8%",
+    "discount_vs_guideline": "+10.0 pp",
+    "sku_drivers": "Hibiscus Amla Summer Hair Oil - 100 ml - QC (−₹12,372); Castor Coconut 50ml - QC (−₹3,524)",
+    "ad_plan_for_the_days": "₹41,287",
+    "spend_vs_ad_plan": "93%",
+    "ad_spend_as_pct_of_sales": "25.5%",
+    "platform_ad_spend_as_pct_of_sales": "32.0%"
+   },
+   "text": "Dasabuti Hair Oil on Instamart finished at 95.2% of target (₹1.5 L vs ₹1.6 L), with discount at 16.9% against a 6.8% guideline. ROAS also fell sharply to 1.86 from 3.43 despite spend of ₹38,220 staying within the ₹41,287 plan. What is behind the heavy discounting, and why do you think ROAS dropped so much?"
+  }
+ ],
+ "own_ids": [
+  "<179627594215.2489.16853019900560688754@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Instamart",
+   "plats": [
+    "Instamart"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

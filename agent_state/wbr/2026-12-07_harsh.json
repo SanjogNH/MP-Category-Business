@@ -1,0 +1,186 @@
+{
+ "wbr": "2026-12-07",
+ "manager": "harsh",
+ "sent_at": "2026-12-03T11:01:43.337648+05:30",
+ "message_id": "<179627591584.2489.10932923112537971107@nathabit.in>",
+ "subject": "WBR prep · Mon 7 Dec 12:30 pm · Harsh [WBR-20261207-harsh]",
+ "query_window": [
+  "2026-11-26",
+  "2026-12-02"
+ ],
+ "query_windows": {
+  "Cred": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "First Cry": [
+   "2026-11-26",
+   "2026-12-02"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Baby Pure Oils",
+   "platform": "First Cry",
+   "facts": {
+    "week": "26 Nov – 2 Dec",
+    "week_revenue": "₹8,991",
+    "week_target": "₹99,080",
+    "attainment": "9.1%",
+    "gap": "−₹90,089",
+    "vs_previous_week": "+28.6%",
+    "ad_spend": "₹12,971",
+    "roas": "0.74",
+    "roas_previous_week": "1.26",
+    "discount": "20.0%",
+    "guideline": "20.0%",
+    "discount_vs_guideline": "0.0 pp",
+    "sku_drivers": "Pure Almond Baby Oil - 100 ml (−₹31,499); Pure Virgin Coconut Baby Oil - 200 ml (−₹23,635)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "144.3%",
+    "platform_ad_spend_as_pct_of_sales": "15.4%"
+   },
+   "text": "Harsh, Baby Pure Oils on First Cry did ₹8,991 against a ₹99,080 target (9.1% attainment, −₹90,089), led by Pure Almond Baby Oil 100 ml (−₹31,499). Ad spend was ₹12,971 with no ad plan, which is 144.3% of sales against the platform's 15.4%, and ROAS fell to 0.74 from 1.26. What is driving the shortfall, and why is spend so far out of line with sales here?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Shampoo",
+   "platform": "First Cry",
+   "facts": {
+    "week": "26 Nov – 2 Dec",
+    "week_revenue": "₹1.1 L",
+    "week_target": "₹1.9 L",
+    "attainment": "58.1%",
+    "gap": "−₹79,885",
+    "vs_previous_week": "+15.3%",
+    "ad_spend": "₹18,619",
+    "roas": "4.23",
+    "roas_previous_week": "2.97",
+    "discount": "15.8%",
+    "guideline": "16.5%",
+    "discount_vs_guideline": "−0.7 pp",
+    "sku_drivers": "Neem Beracyl Dandruff Shampoo - 250g (−₹48,195); Trileaf Rosemary Shampoo - 250g (−₹36,516)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "16.8%",
+    "platform_ad_spend_as_pct_of_sales": "15.4%"
+   },
+   "text": "Harsh, Shampoo on First Cry reached ₹1.1 L against a ₹1.9 L target (58.1%, −₹79,885), even though revenue is up 15.3% on last week. Most of the gap sits in Neem Beracyl Dandruff Shampoo 250g (−₹48,195) and Trileaf Rosemary Shampoo 250g (−₹36,516). What is holding these two SKUs back, and what would close the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Baby Scalp Oil",
+   "platform": "First Cry",
+   "facts": {
+    "week": "26 Nov – 2 Dec",
+    "week_revenue": "₹59,352",
+    "week_target": "₹1.2 L",
+    "attainment": "50.2%",
+    "gap": "−₹58,952",
+    "vs_previous_week": "+36.7%",
+    "ad_spend": "₹22,704",
+    "roas": "1.86",
+    "roas_previous_week": "2.21",
+    "discount": "16.8%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+1.6 pp",
+    "sku_drivers": "Brahmi Summer Baby Scalp Oil - 110 ml (−₹49,705); Brahmi Winter Baby Scalp Oil - 110 ml (−₹9,248)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "38.3%",
+    "platform_ad_spend_as_pct_of_sales": "15.4%"
+   },
+   "text": "Harsh, Baby Scalp Oil on First Cry did ₹59,352 against a ₹1.2 L target (50.2%), with Brahmi Summer Baby Scalp Oil 110 ml accounting for −₹49,705 of the gap. Ad spend of ₹22,704 (no ad plan) is 38.3% of sales versus the platform's 15.4%, ROAS slipped to 1.86 from 2.21, and the discount is 16.8% against a 15.2% guideline. What is going on with this SKU, and is the current spend and discount mix working?"
+  },
+  {
+   "id": "Q4",
+   "kind": "discount",
+   "category": "Dasabuti Hair Oil",
+   "platform": "Cred",
+   "facts": {
+    "week": "26 Nov – 2 Dec",
+    "week_revenue": "₹6.8 L",
+    "week_target": "₹5,670",
+    "attainment": "12061.6%",
+    "gap": "₹6.8 L",
+    "vs_previous_week": "+3229.0%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "68.0%",
+    "guideline": "21.6%",
+    "discount_vs_guideline": "+46.3 pp",
+    "sku_drivers": "Hibiscus Amla Summer Hair Oil - 200 ml (−₹831); Crushed Tri-Leaf Summer Hair Oil - 200 ml (−₹120)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "text": "Harsh, Dasabuti Hair Oil on Cred did ₹6.8 L against a ₹5,670 target, at a 68.0% discount versus the 21.6% guideline (+46.3 pp). Can you explain what drove this discount level and whether it was a planned Cred offer or an error?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Soap",
+   "platform": "Cred",
+   "facts": {
+    "week": "26 Nov – 2 Dec",
+    "week_revenue": "₹7.0 L",
+    "week_target": "₹64,743",
+    "attainment": "1077.1%",
+    "gap": "₹6.3 L",
+    "vs_previous_week": "+914.9%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "63.9%",
+    "guideline": "35.4%",
+    "discount_vs_guideline": "+28.5 pp",
+    "sku_drivers": "Sandalwood Soap - Pack of 2 (₹168); Charcoal Soap - Pack of 2 (₹673)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "text": "Harsh, Soap on Cred did ₹7.0 L against a ₹64,743 target (1077.1% attainment) at a 63.9% discount, versus the 35.4% guideline (+28.5 pp). Was this depth of discount a planned Cred promotion, and what did it do to margin?"
+  }
+ ],
+ "own_ids": [
+  "<179627591584.2489.10932923112537971107@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "First Cry",
+   "plats": [
+    "First Cry"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Cred",
+   "plats": [
+    "Cred"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

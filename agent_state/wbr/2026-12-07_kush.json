@@ -1,0 +1,196 @@
+{
+ "wbr": "2026-12-07",
+ "manager": "kush",
+ "sent_at": "2026-12-03T11:01:43.337648+05:30",
+ "message_id": "<179627593563.2489.17907851960310041392@nathabit.in>",
+ "subject": "WBR prep · Mon 7 Dec 4 pm · Kush [WBR-20261207-kush]",
+ "query_window": [
+  "2026-11-25",
+  "2026-12-01"
+ ],
+ "query_windows": {
+  "Nykaa": [
+   "2026-11-25",
+   "2026-12-01"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹6.7 L",
+    "week_target": "₹10.1 L",
+    "attainment": "66.7%",
+    "gap": "−₹3.4 L",
+    "vs_previous_week": "+173.5%",
+    "ad_spend": "₹35,610",
+    "roas": "3.22",
+    "roas_previous_week": "2.06",
+    "discount": "20.3%",
+    "guideline": "15.5%",
+    "discount_vs_guideline": "+4.8 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹2.8 L); Henna Touch-Up Paste  - Pack of 2 (−₹30,316)",
+    "ad_plan_for_the_days": "₹98,982",
+    "spend_vs_ad_plan": "36%",
+    "ad_spend_as_pct_of_sales": "5.3%",
+    "platform_ad_spend_as_pct_of_sales": "5.8%"
+   },
+   "text": "Henna on Nykaa reached ₹6.7 L against a ₹10.1 L target (66.7%), a gap of −₹3.4 L, with Henna Paste - Pack of 2 accounting for −₹2.8 L, even though the discount ran at 20.3% against a 15.5% guideline. What held back Henna Paste - Pack of 2, and what will close this gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Skin Malai",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹3.8 L",
+    "week_target": "₹7.0 L",
+    "attainment": "53.8%",
+    "gap": "−₹3.2 L",
+    "vs_previous_week": "+82.2%",
+    "ad_spend": "₹31,600",
+    "roas": "2.14",
+    "roas_previous_week": "1.59",
+    "discount": "36.6%",
+    "guideline": "15.9%",
+    "discount_vs_guideline": "+20.7 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 200ml - Single Pack (−₹1.4 L); Multi-Nut Skin Malai - 200ml - Single Pack (−₹65,832)",
+    "ad_plan_for_the_days": "₹46,950",
+    "spend_vs_ad_plan": "67%",
+    "ad_spend_as_pct_of_sales": "8.4%",
+    "platform_ad_spend_as_pct_of_sales": "5.8%"
+   },
+   "text": "Skin Malai on Nykaa did ₹3.8 L against ₹7.0 L (53.8%) despite a 36.6% discount versus a 15.9% guideline. Ad spend was ₹31,600 against a plan of ₹46,950, yet that is 8.4% of sales versus the platform's 5.8%. What is limiting conversion at this discount depth, and is the spend going to the right SKUs?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Baby Pure Oils",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹2.6 L",
+    "week_target": "₹3.7 L",
+    "attainment": "69.7%",
+    "gap": "−₹1.1 L",
+    "vs_previous_week": "+164.6%",
+    "ad_spend": "₹45,328",
+    "roas": "2.67",
+    "roas_previous_week": "1.60",
+    "discount": "33.7%",
+    "guideline": "18.1%",
+    "discount_vs_guideline": "+15.6 pp",
+    "sku_drivers": "Pure Virgin Coconut Baby Oil - 200 ml (−₹69,165); Pure Virgin Coconut Baby Oil - 100 ml (−₹28,916)",
+    "ad_plan_for_the_days": "₹32,152",
+    "spend_vs_ad_plan": "141%",
+    "ad_spend_as_pct_of_sales": "17.6%",
+    "platform_ad_spend_as_pct_of_sales": "5.8%"
+   },
+   "text": "Baby Pure Oils on Nykaa reached ₹2.6 L against a ₹3.7 L target (69.7%), while ad spend was ₹45,328 against a plan of ₹32,152, which is 17.6% of sales versus the platform's 5.8%. Why did spend run this far above plan without closing the gap, and what will you change on Pure Virgin Coconut Baby Oil - 200 ml (−₹69,165)?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Comb",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹5.5 L",
+    "week_target": "₹4.9 L",
+    "attainment": "112.2%",
+    "gap": "₹59,655",
+    "vs_previous_week": "+231.8%",
+    "ad_spend": "₹61,854",
+    "roas": "2.43",
+    "roas_previous_week": "1.42",
+    "discount": "32.6%",
+    "guideline": "15.9%",
+    "discount_vs_guideline": "+16.6 pp",
+    "sku_drivers": "Neem Comb - Dual Tooth (−₹18,981); Neem Comb - Wide Tooth (−₹9,590)",
+    "ad_plan_for_the_days": "₹45,031",
+    "spend_vs_ad_plan": "137%",
+    "ad_spend_as_pct_of_sales": "11.3%",
+    "platform_ad_spend_as_pct_of_sales": "5.8%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Comb on Nykaa beat its target at 112.2% (₹5.5 L vs ₹4.9 L), but ad spend was ₹61,854 against a plan of ₹45,031, or 11.3% of sales versus the platform's 5.8%. ROAS did improve to 2.43 from 1.42. Was the extra spend needed to deliver the beat, and how will you bring the spend share back toward the platform norm?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Shampoo",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹8.5 L",
+    "week_target": "₹6.6 L",
+    "attainment": "129.2%",
+    "gap": "₹1.9 L",
+    "vs_previous_week": "+166.3%",
+    "ad_spend": "₹14,136",
+    "roas": "3.63",
+    "roas_previous_week": "1.31",
+    "discount": "32.3%",
+    "guideline": "18.3%",
+    "discount_vs_guideline": "+14.0 pp",
+    "sku_drivers": "Curry Cider Shampoo - 250g (−₹7,474); Castor Blackseed Shampoo - 250g (−₹3,815)",
+    "ad_plan_for_the_days": "₹34,643",
+    "spend_vs_ad_plan": "41%",
+    "ad_spend_as_pct_of_sales": "1.7%",
+    "platform_ad_spend_as_pct_of_sales": "5.8%"
+   },
+   "text": "Shampoo on Nykaa beat its target at ₹8.5 L against ₹6.6 L (129.2%), but the discount was 32.3% against an 18.3% guideline, which is +14.0 pp. How much of the beat came from the deeper discount, and could a shallower one have delivered a similar result?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Dasabuti Hair Oil",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "25 Nov – 1 Dec",
+    "week_revenue": "₹8.7 L",
+    "week_target": "₹8.6 L",
+    "attainment": "101.0%",
+    "gap": "₹8,860",
+    "vs_previous_week": "+185.4%",
+    "ad_spend": "₹46,910",
+    "roas": "2.17",
+    "roas_previous_week": "1.41",
+    "discount": "33.4%",
+    "guideline": "20.6%",
+    "discount_vs_guideline": "+12.8 pp",
+    "sku_drivers": "Hibiscus Amla Summer Hair Oil - 100 ml (−₹33,307); Crushed Tri-Leaf Winter Hair Oil - 100 ml (−₹11,510)",
+    "ad_plan_for_the_days": "₹87,556",
+    "spend_vs_ad_plan": "54%",
+    "ad_spend_as_pct_of_sales": "5.4%",
+    "platform_ad_spend_as_pct_of_sales": "5.8%"
+   },
+   "text": "Dasabuti Hair Oil on Nykaa landed just on target at ₹8.7 L against ₹8.6 L (101.0%), with a 33.4% discount against a 20.6% guideline (+12.8 pp). Was the deeper discount needed to hit the number, and what would you do differently to get there at closer to guideline?"
+  }
+ ],
+ "own_ids": [
+  "<179627593563.2489.17907851960310041392@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Nykaa",
+   "plats": [
+    "Nykaa"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}
