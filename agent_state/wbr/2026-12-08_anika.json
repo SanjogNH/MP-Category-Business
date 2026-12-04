@@ -1,0 +1,301 @@
+{
+ "wbr": "2026-12-08",
+ "manager": "anika",
+ "sent_at": "2026-12-04T11:01:17.968878+05:30",
+ "message_id": "<179636228039.2267.10703114236971416755@nathabit.in>",
+ "subject": "WBR prep · Tue 8 Dec 12:15 pm · Anika [WBR-20261208-anika]",
+ "query_window": [
+  "2026-11-15",
+  "2026-12-03"
+ ],
+ "query_windows": {
+  "Amala Earth": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "Flipkart": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "Flipkart Minutes": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "Jio Mart": [
+   "2026-11-27",
+   "2026-12-03"
+  ],
+  "Maccaron": [
+   "2026-11-22",
+   "2026-11-28"
+  ],
+  "Meesho": [
+   "2026-11-27",
+   "2026-12-03"
+  ],
+  "Myntra": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "Pharmeasy": [
+   "2026-11-27",
+   "2026-12-03"
+  ],
+  "Pop Club": [
+   "2026-11-27",
+   "2026-12-03"
+  ],
+  "Purplle": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "Snapdeal": [
+   "2026-11-27",
+   "2026-12-03"
+  ],
+  "Tata Cliq": [
+   "2026-11-15",
+   "2026-11-21"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Soap",
+   "platform": "Meesho",
+   "facts": {
+    "week": "15 Nov – 3 Dec",
+    "week_revenue": "₹3.6 L",
+    "week_target": "₹5.9 L",
+    "attainment": "60.5%",
+    "gap": "−₹2.3 L",
+    "vs_previous_week": "−5.3%",
+    "ad_spend": "₹1,023",
+    "roas": "0.45",
+    "roas_previous_week": "1.91",
+    "discount": "22.0%",
+    "guideline": "18.2%",
+    "discount_vs_guideline": "+3.7 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹1.6 L); Tomato Basil 125g - Pack of 3 (−₹65,802)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.3%",
+    "platform_ad_spend_as_pct_of_sales": "0.5%"
+   },
+   "text": "Soap on Meesho did ₹3.6 L against a ₹5.9 L target (60.5%, gap −₹2.3 L), −5.3% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Soap",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "15 Nov – 3 Dec",
+    "week_revenue": "₹3.6 L",
+    "week_target": "₹5.0 L",
+    "attainment": "70.9%",
+    "gap": "−₹1.5 L",
+    "vs_previous_week": "+28.8%",
+    "ad_spend": "₹19,791",
+    "roas": "4.97",
+    "roas_previous_week": "3.89",
+    "discount": "36.1%",
+    "guideline": "19.2%",
+    "discount_vs_guideline": "+16.9 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹1.5 L); Sacred Neem & Basil Soap 125g + Himalayan Lavender Soap 125g + Tomato Basil 125g - Flipkart SKU (−₹7,783)",
+    "ad_plan_for_the_days": "₹35,911",
+    "spend_vs_ad_plan": "55%",
+    "ad_spend_as_pct_of_sales": "5.6%",
+    "platform_ad_spend_as_pct_of_sales": "4.1%"
+   },
+   "text": "Soap on Flipkart did ₹3.6 L against a ₹5.0 L target (70.9%, gap −₹1.5 L), +28.8% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Skin Malai",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "15 Nov – 3 Dec",
+    "week_revenue": "₹61,299",
+    "week_target": "₹1.8 L",
+    "attainment": "33.2%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "−62.0%",
+    "ad_spend": "₹10,248",
+    "roas": "6.16",
+    "roas_previous_week": "5.25",
+    "discount": "34.6%",
+    "guideline": "15.8%",
+    "discount_vs_guideline": "+18.8 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 120 ml - Single Pack (−₹55,455); Fig Rose Skin Malai - 120 ml - Single Pack (−₹41,681)",
+    "ad_plan_for_the_days": "₹17,819",
+    "spend_vs_ad_plan": "58%",
+    "ad_spend_as_pct_of_sales": "16.7%",
+    "platform_ad_spend_as_pct_of_sales": "4.1%"
+   },
+   "text": "Skin Malai on Flipkart did ₹61,299 against a ₹1.8 L target (33.2%, gap −₹1.2 L), −62.0% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Shampoo",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "15 Nov – 3 Dec",
+    "week_revenue": "₹13.9 L",
+    "week_target": "₹6.3 L",
+    "attainment": "219.9%",
+    "gap": "₹7.6 L",
+    "vs_previous_week": "+26.9%",
+    "ad_spend": "₹49,315",
+    "roas": "7.79",
+    "roas_previous_week": "-0.80",
+    "discount": "21.9%",
+    "guideline": "14.7%",
+    "discount_vs_guideline": "+7.2 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - 250g - Pack of 2 (−₹21,257); Hibiscus Shampoo - 300g (−₹13,400)",
+    "ad_plan_for_the_days": "₹19,705",
+    "spend_vs_ad_plan": "250%",
+    "ad_spend_as_pct_of_sales": "3.6%",
+    "platform_ad_spend_as_pct_of_sales": "4.1%",
+    "why_flagged": "over ad plan, ROAS falling"
+   },
+   "text": "Shampoo on Flipkart is at 219.9% of target on ₹49,315 of ad spend (250% of the ad plan; ads at 3.6% of sales vs 4.1% for Flipkart overall; ROAS 7.79 vs -0.80 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Face Wash",
+   "platform": "Meesho",
+   "facts": {
+    "week": "15 Nov – 3 Dec",
+    "week_revenue": "₹55.4 L",
+    "week_target": "₹42.7 L",
+    "attainment": "129.8%",
+    "gap": "₹12.7 L",
+    "vs_previous_week": "−9.8%",
+    "ad_spend": "₹8,254",
+    "roas": "27.70",
+    "roas_previous_week": "29.60",
+    "discount": "22.4%",
+    "guideline": "15.4%",
+    "discount_vs_guideline": "+7.1 pp",
+    "sku_drivers": "Bitter Neem Tikta Gel Face Wash (−₹22,917); Bitter Neem Gel Face Wash - Pack of 2 (−₹10,138)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.1%",
+    "platform_ad_spend_as_pct_of_sales": "0.5%"
+   },
+   "text": "Face Wash on Meesho ran a 22.4% discount against a 15.4% guideline (+7.1 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Henna",
+   "platform": "Meesho",
+   "facts": {
+    "week": "15 Nov – 3 Dec",
+    "week_revenue": "₹3.7 L",
+    "week_target": "₹2.5 L",
+    "attainment": "149.4%",
+    "gap": "₹1.2 L",
+    "vs_previous_week": "+31.3%",
+    "ad_spend": "₹2,126",
+    "roas": "33.91",
+    "roas_previous_week": "30.24",
+    "discount": "26.2%",
+    "guideline": "14.2%",
+    "discount_vs_guideline": "+12.0 pp",
+    "sku_drivers": "Henna Paste - Pack of 4 (₹252); Henna Paste - Pack of 3 (₹1,709)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.6%",
+    "platform_ad_spend_as_pct_of_sales": "0.5%"
+   },
+   "text": "Henna on Meesho ran a 26.2% discount against a 14.2% guideline (+12.0 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179636228039.2267.10703114236971416755@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Flipkart",
+   "plats": [
+    "Flipkart"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Flipkart Minutes",
+   "plats": [
+    "Flipkart Minutes"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  },
+  {
+   "name": "Meesho",
+   "plats": [
+    "Meesho"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Myntra",
+   "plats": [
+    "Myntra"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Other accounts",
+   "plats": [
+    "Amala Earth",
+    "Jio Mart",
+    "Kindlife",
+    "Maccaron",
+    "Pharmeasy",
+    "Pop Club",
+    "Purplle",
+    "Snapdeal",
+    "Tata 1mg",
+    "Tata Cliq"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}
