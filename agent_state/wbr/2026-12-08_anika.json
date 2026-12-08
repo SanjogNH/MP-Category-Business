@@ -83,7 +83,30 @@
     "ad_spend_as_pct_of_sales": "0.3%",
     "platform_ad_spend_as_pct_of_sales": "0.5%"
    },
-   "text": "Soap on Meesho did ₹3.6 L against a ₹5.9 L target (60.5%, gap −₹2.3 L), −5.3% vs the previous week. What is driving the gap?"
+   "text": "Soap on Meesho did ₹3.6 L against a ₹5.9 L target (60.5%, gap −₹2.3 L), −5.3% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "27 Nov – 4 Dec",
+    "week_revenue": "₹4.3 L",
+    "week_target": "₹6.6 L",
+    "attainment": "64.9%",
+    "gap": "−₹2.3 L",
+    "vs_previous_week": "−3.7%",
+    "ad_spend": "₹1,023",
+    "roas": "0.45",
+    "roas_previous_week": "1.91",
+    "discount": "21.8%",
+    "guideline": "18.2%",
+    "discount_vs_guideline": "+3.6 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹1.5 L); Tomato Basil 125g - Pack of 3 (−₹68,818)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.2%",
+    "platform_ad_spend_as_pct_of_sales": "0.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -109,7 +132,30 @@
     "ad_spend_as_pct_of_sales": "5.6%",
     "platform_ad_spend_as_pct_of_sales": "4.1%"
    },
-   "text": "Soap on Flipkart did ₹3.6 L against a ₹5.0 L target (70.9%, gap −₹1.5 L), +28.8% vs the previous week. What is driving the gap?"
+   "text": "Soap on Flipkart did ₹3.6 L against a ₹5.0 L target (70.9%, gap −₹1.5 L), +28.8% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹4.1 L",
+    "week_target": "₹3.4 L",
+    "attainment": "121.5%",
+    "gap": "₹73,457",
+    "vs_previous_week": "+37.7%",
+    "ad_spend": "₹7,484",
+    "roas": "9.91",
+    "roas_previous_week": "4.64",
+    "discount": "38.7%",
+    "guideline": "19.4%",
+    "discount_vs_guideline": "+19.3 pp",
+    "sku_drivers": "Tomato Basil 125g - Pack of 3 (−₹8,389); Sacred Neem & Basil Soap 125g + Himalayan Lavender Soap 125g + Tomato Basil 125g - Flipkart SKU (−₹5,632)",
+    "ad_plan_for_the_days": "₹18,275",
+    "spend_vs_ad_plan": "41%",
+    "ad_spend_as_pct_of_sales": "1.8%",
+    "platform_ad_spend_as_pct_of_sales": "1.6%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -135,7 +181,30 @@
     "ad_spend_as_pct_of_sales": "16.7%",
     "platform_ad_spend_as_pct_of_sales": "4.1%"
    },
-   "text": "Skin Malai on Flipkart did ₹61,299 against a ₹1.8 L target (33.2%, gap −₹1.2 L), −62.0% vs the previous week. What is driving the gap?"
+   "text": "Skin Malai on Flipkart did ₹61,299 against a ₹1.8 L target (33.2%, gap −₹1.2 L), −62.0% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹82,514",
+    "week_target": "₹1.9 L",
+    "attainment": "43.9%",
+    "gap": "−₹1.1 L",
+    "vs_previous_week": "−19.2%",
+    "ad_spend": "₹1,487",
+    "roas": "12.63",
+    "roas_previous_week": "7.85",
+    "discount": "35.2%",
+    "guideline": "15.8%",
+    "discount_vs_guideline": "+19.4 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 120 ml - Single Pack (−₹87,618); Double Cocoa Skin Malai - 200ml - Single Pack (−₹12,964)",
+    "ad_plan_for_the_days": "₹14,850",
+    "spend_vs_ad_plan": "10%",
+    "ad_spend_as_pct_of_sales": "1.8%",
+    "platform_ad_spend_as_pct_of_sales": "1.6%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -162,7 +231,30 @@
     "platform_ad_spend_as_pct_of_sales": "4.1%",
     "why_flagged": "over ad plan, ROAS falling"
    },
-   "text": "Shampoo on Flipkart is at 219.9% of target on ₹49,315 of ad spend (250% of the ad plan; ads at 3.6% of sales vs 4.1% for Flipkart overall; ROAS 7.79 vs -0.80 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Shampoo on Flipkart is at 219.9% of target on ₹49,315 of ad spend (250% of the ad plan; ads at 3.6% of sales vs 4.1% for Flipkart overall; ROAS 7.79 vs -0.80 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹15.7 L",
+    "week_target": "₹9.3 L",
+    "attainment": "167.8%",
+    "gap": "₹6.3 L",
+    "vs_previous_week": "+35.7%",
+    "ad_spend": "₹16,414",
+    "roas": "10.90",
+    "roas_previous_week": "8.32",
+    "discount": "22.9%",
+    "guideline": "14.4%",
+    "discount_vs_guideline": "+8.6 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - 250g - Pack of 2 (−₹26,458); Trileaf Rosemary Shampoo - 250g - Pack of 2 (−₹8,051)",
+    "ad_plan_for_the_days": "₹15,553",
+    "spend_vs_ad_plan": "106%",
+    "ad_spend_as_pct_of_sales": "1.0%",
+    "platform_ad_spend_as_pct_of_sales": "1.6%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -188,7 +280,30 @@
     "ad_spend_as_pct_of_sales": "0.1%",
     "platform_ad_spend_as_pct_of_sales": "0.5%"
    },
-   "text": "Face Wash on Meesho ran a 22.4% discount against a 15.4% guideline (+7.1 pp). Why, and what is it buying us in volume?"
+   "text": "Face Wash on Meesho ran a 22.4% discount against a 15.4% guideline (+7.1 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "27 Nov – 4 Dec",
+    "week_revenue": "₹65.5 L",
+    "week_target": "₹51.1 L",
+    "attainment": "128.2%",
+    "gap": "₹14.4 L",
+    "vs_previous_week": "−6.5%",
+    "ad_spend": "₹8,254",
+    "roas": "27.70",
+    "roas_previous_week": "29.60",
+    "discount": "22.4%",
+    "guideline": "15.4%",
+    "discount_vs_guideline": "+7.1 pp",
+    "sku_drivers": "Bitter Neem Tikta Gel Face Wash (−₹19,518); Bitter Neem Gel Face Wash - Pack of 2 (−₹10,579)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.1%",
+    "platform_ad_spend_as_pct_of_sales": "0.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -214,7 +329,30 @@
     "ad_spend_as_pct_of_sales": "0.6%",
     "platform_ad_spend_as_pct_of_sales": "0.5%"
    },
-   "text": "Henna on Meesho ran a 26.2% discount against a 14.2% guideline (+12.0 pp). Why, and what is it buying us in volume?"
+   "text": "Henna on Meesho ran a 26.2% discount against a 14.2% guideline (+12.0 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "27 Nov – 4 Dec",
+    "week_revenue": "₹4.2 L",
+    "week_target": "₹3.0 L",
+    "attainment": "141.6%",
+    "gap": "₹1.2 L",
+    "vs_previous_week": "+31.4%",
+    "ad_spend": "₹2,126",
+    "roas": "33.91",
+    "roas_previous_week": "30.24",
+    "discount": "26.1%",
+    "guideline": "14.2%",
+    "discount_vs_guideline": "+12.0 pp",
+    "sku_drivers": "Henna Paste - Pack of 4 (₹282); Henna Paste - Pack of 3 (₹2,590)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.5%",
+    "platform_ad_spend_as_pct_of_sales": "0.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -298,5 +436,13 @@
   }
  ],
  "reminder_sent": "2026-12-05T01:12:35.877377+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-08T10:01:20.439420+05:30",
+ "replies": [
+  {
+   "from": "anika@nathabit.in",
+   "date": "Mon, 7 Dec 2026 17:29:37 +0530",
+   "text": "Hi Sanjog,\n\nPFB\n\nQ1. Meesho Soap is below the weekly target. What is driving the gap?\n\nAnswer: On December data (1–6 Dec) there is no gap. Meesho Soap is ₹4.2 L\nagainst ₹3.7 L (113%) month to date. Tomato Basil Pack of 2 is ₹2.5 L\nagainst ₹2.1 L (122%), with 949 units against 829 planned. Regarding the\ndiscount, Meesho is reported on payout, not SP of product, so discount will\nalways be above guideline.\n\nQ2. Flipkart Soap is below the weekly target. What is driving the gap?\n\nAnswer: On December data (1–5 Dec) there is no gap. Flipkart Soap is ₹3.3 L\nagainst ₹2.0 L (164%) month to date. Tomato Basil Pack of 2 is ₹1.8 L\nagainst ₹1.2 L (149%), with 836 units against 476 planned.\n\nQ3. Flipkart Skin Malai is well below the weekly target. What is driving\nthe gap?\n\nAnswer: Skin Malai is ₹0.86 L against ₹1.56 L (55%) in December, a gap of\n−₹0.70 L. Almost all of it is Double Cocoa 120 ml: 83 units against 289\nplanned (₹0.26 L against ₹1.01 L), even with a 27.8% discount against a\n19.3% plan. The primary gap in the category is due to the ad units\n\nQ4. Flipkart Shampoo is far ahead of target with ad spend above plan. Is\nthe spend earning its keep, or can some of it be pulled back?\n\nAnswer: In December Shampoo is ₹11.8 L against ₹8.5 L (139%), with ad spend\nof ₹10.7 K against a ₹9.1 K plan (118%) at ROAS 5.7. Primarily driven by\ncentral marketing efforts.\n\nQ5. Meesho Face Wash discount is above guideline. Why, and what is it\nbuying in volume?\n\nAnswer: Meesho Face Wash is ₹64.4 L against ₹50.5 L (128%) in December,\nwith 24,777 units against 20,027 planned (about 4,750 extra units). The\ndiscount is 22.3% against a 15.4% guideline, but Meesho is reported on\npayout, not SP of product, so discount will always be above guideline.\nUptick is once again due to central marketing being done for face wash.\n\nQ6. Meesho Henna discount is above guideline. Why, and what is it buying in\nvolume?\n\nAnswer: Meesho Henna is ₹3.55 L against ₹2.99 L (119%) in December, with\n2,037 units against 1,777 planned (260 extra). Pack of 1 drives it, at\n1,854 units against 1,626. The discount is 26.2% against a 14.2% guideline,\nbut Meesho is reported on payout, not SP of product, so discount will\nalways be above guideline.\n\n\nFlipkart Target Estimated achievement\nPrimary (₹ L) 21,401,476 30,307,486\nSecondary (₹ L) 33,970,597 47,107,121\nDiscounting % 15.30% 20.20%\nSpend (₹ L) 800,000 464,318\nSLA (%) NA 3.7\nFlipkart Minutes Target Estimated achievement\nPrimary (₹ L) 1,300,000 1,099,492\nSecondary (₹ L) 783,512 620,868\nDiscounting % 3.20% 3.10%\nSpend (₹ L) NA 45,829\nAvailability (%) NA NA\nMeesho Target Estimated achievement\nPrimary (₹ L) 36,904,343 47,785,884\nSecondary (₹ L) 36,904,343 47,785,884\nDiscounting % 23.20% 21.70%\nSpend (₹ L) NA NA\nSLA (%) NA NA\nMyntra Target Estimated achievement\nPrimary (₹ L) 5,341,498 5,341,498\nSecondary (₹ L) 7,028,287 7,028,287\nDiscounting % 22 % 24 %\nSpend (₹ L) 355,635 355,635\nSLA (%) NA 3.3\nOthers Target Estimated achievement\nPrimary (₹ L) 1,100,000 1,100,000\nSecondary (₹ L) 1,100,000 1,100,000\nDiscounting % - -\nSpend (₹ L) - -\nSLA (%) - -",
+   "full": "Hi Sanjog, \nPFB\n Q1. Meesho Soap is below the weekly target. What is driving the gap? \n Answer: On December data (1–6 Dec) there is no gap. Meesho Soap is ₹4.2 L against ₹3.7 L (113%) month to date. Tomato Basil Pack of 2 is ₹2.5 L against ₹2.1 L (122%), with 949 units against 829 planned. Regarding the discount, Meesho is reported on payout, not SP of product, so discount will always be above guideline. \n Q2. Flipkart Soap is below the weekly target. What is driving the gap? \n Answer: On December data (1–5 Dec) there is no gap. Flipkart Soap is ₹3.3 L against ₹2.0 L (164%) month to date. Tomato Basil Pack of 2 is ₹1.8 L against ₹1.2 L (149%), with 836 units against 476 planned. \n Q3. Flipkart Skin Malai is well below the weekly target. What is driving the gap? \n Answer: Skin Malai is ₹0.86 L against ₹1.56 L (55%) in December, a gap of −₹0.70 L. Almost all of it is Double Cocoa 120 ml: 83 units against 289 planned (₹0.26 L against ₹1.01 L), even with a 27.8% discount against a 19.3% plan. The primary gap in the category is due to the ad units \n Q4. Flipkart Shampoo is far ahead of target with ad spend above plan. Is the spend earning its keep, or can some of it be pulled back? \n Answer: In December Shampoo is ₹11.8 L against ₹8.5 L (139%), with ad spend of ₹10.7 K against a ₹9.1 K plan (118%) at ROAS 5.7. Primarily driven by central marketing efforts. \n Q5. Meesho Face Wash discount is above guideline. Why, and what is it buying in volume? \n Answer: Meesho Face Wash is ₹64.4 L against ₹50.5 L (128%) in December, with 24,777 units against 20,027 planned (about 4,750 extra units). The discount is 22.3% against a 15.4% guideline, but Meesho is reported on payout, not SP of product, so discount will always be above guideline. Uptick is once again due to central marketing being done for face wash. \n Q6. Meesho Henna discount is above guideline. Why, and what is it buying in volume? \n Answer: Meesho Henna is ₹3.55 L against ₹2.99 L (119%) in December, with 2,037 units against 1,777 planned (260 extra). Pack of 1 drives it, at 1,854 units against 1,626. The discount is 26.2% against a 14.2% guideline, but Meesho is reported on payout, not SP of product, so discount will always be above guideline. \n Flipkart | Target | Estimated achievement | \n Primary (₹ L) | 21,401,476 | 30,307,486 | \n Secondary (₹ L) | 33,970,597 | 47,107,121 | \n Discounting % | 15.30% | 20.20% | \n Spend (₹ L) | 800,000 | 464,318 | \n SLA (%) | NA | 3.7 | \n | | | \n Flipkart Minutes | Target | Estimated achievement | \n Primary (₹ L) | 1,300,000 | 1,099,492 | \n Secondary (₹ L) | 783,512 | 620,868 | \n Discounting % | 3.20% | 3.10% | \n Spend (₹ L) | NA | 45,829 | \n Availability (%) | NA | NA | \n | | | \n Meesho | Target | Estimated achievement | \n Primary (₹ L) | 36,904,343 | 47,785,884 | \n Secondary (₹ L) | 36,904,343 | 47,785,884 | \n Discounting % | 23.20% | 21.70% | \n Spend (₹ L) | NA | NA | \n SLA (%) | NA | NA | \n | | | \n Myntra | Target | Estimated achievement | \n Primary (₹ L) | 5,341,498 | 5,341,498 | \n Secondary (₹ L) | 7,028,287 | 7,028,287 | \n Discounting % | 22 % | 24 % | \n Spend (₹ L) | 355,635 | 355,635 | \n SLA (%) | NA | 3.3 | \n | | | \n Others | Target | Estimated achievement | \n Primary (₹ L) | 1,100,000 | 1,100,000 | \n Secondary (₹ L) | 1,100,000 | 1,100,000 | \n Discounting % | - | - | \n Spend (₹ L) | - | - | \n SLA (%) | - | - | \n On Sat, 5 Dec 2026 at 01:12, Sanjog < sanjog@nathabit.in > wrote:\n Hi Anika,\n A quick reminder on the WBR questions below, ahead of Tue 8 Dec at 12:15 pm. A short reply by Mon 7 Dec, 6 pm would really help me prepare.\n Thanks,\nSanjog\n -- \n Best,\nAnika\nGrowth Manager, E-Commerce"
+  }
+ ]
 }

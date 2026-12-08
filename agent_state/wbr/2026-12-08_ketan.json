@@ -39,7 +39,30 @@
     "ad_spend_as_pct_of_sales": "5.6%",
     "platform_ad_spend_as_pct_of_sales": "6.3%"
    },
-   "text": "Soap on Amazon did ₹6.2 L against a ₹10.3 L target (60.3%, gap −₹4.1 L), +11.1% vs the previous week. What is driving the gap?"
+   "text": "Soap on Amazon did ₹6.2 L against a ₹10.3 L target (60.3%, gap −₹4.1 L), +11.1% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹5.9 L",
+    "week_target": "₹6.5 L",
+    "attainment": "90.6%",
+    "gap": "−₹61,075",
+    "vs_previous_week": "+17.4%",
+    "ad_spend": "₹40,872",
+    "roas": "4.77",
+    "roas_previous_week": "3.91",
+    "discount": "35.2%",
+    "guideline": "18.7%",
+    "discount_vs_guideline": "+16.5 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹92,512); Tomato Basil Soap - Single Pack (−₹19,709)",
+    "ad_plan_for_the_days": "₹36,579",
+    "spend_vs_ad_plan": "112%",
+    "ad_spend_as_pct_of_sales": "7.0%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -65,7 +88,30 @@
     "ad_spend_as_pct_of_sales": "4.1%",
     "platform_ad_spend_as_pct_of_sales": "6.3%"
    },
-   "text": "Baby Scalp Oil on Amazon did ₹2.5 L against a ₹4.2 L target (59.2%, gap −₹1.7 L), −6.4% vs the previous week. What is driving the gap?"
+   "text": "Baby Scalp Oil on Amazon did ₹2.5 L against a ₹4.2 L target (59.2%, gap −₹1.7 L), −6.4% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹2.4 L",
+    "week_target": "₹3.1 L",
+    "attainment": "77.1%",
+    "gap": "−₹70,863",
+    "vs_previous_week": "+8.4%",
+    "ad_spend": "₹12,763",
+    "roas": "7.83",
+    "roas_previous_week": "8.69",
+    "discount": "29.3%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+14.1 pp",
+    "sku_drivers": "Brahmi Winter Baby Scalp Oil - 110 ml (−₹45,318); Brahmi Summer Baby Scalp Oil - 110 ml (−₹25,545)",
+    "ad_plan_for_the_days": "₹15,541",
+    "spend_vs_ad_plan": "82%",
+    "ad_spend_as_pct_of_sales": "5.3%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -91,7 +137,30 @@
     "ad_spend_as_pct_of_sales": "8.7%",
     "platform_ad_spend_as_pct_of_sales": "6.3%"
    },
-   "text": "Henna Combo on Amazon did ₹4.8 L against a ₹5.8 L target (81.9%, gap −₹1.1 L), −3.2% vs the previous week. What is driving the gap?"
+   "text": "Henna Combo on Amazon did ₹4.8 L against a ₹5.8 L target (81.9%, gap −₹1.1 L), −3.2% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹4.1 L",
+    "week_target": "₹4.3 L",
+    "attainment": "96.0%",
+    "gap": "−₹16,804",
+    "vs_previous_week": "−8.7%",
+    "ad_spend": "₹66,096",
+    "roas": "3.87",
+    "roas_previous_week": "4.47",
+    "discount": "23.1%",
+    "guideline": "17.7%",
+    "discount_vs_guideline": "+5.4 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g + Henna Paste - Pack of 2 (−₹61,952); Henna Paste x 2 + Post-Henna Oil (−₹13,474)",
+    "ad_plan_for_the_days": "₹71,387",
+    "spend_vs_ad_plan": "93%",
+    "ad_spend_as_pct_of_sales": "16.2%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -118,7 +187,30 @@
     "platform_ad_spend_as_pct_of_sales": "6.3%",
     "why_flagged": "high spend for the sales"
    },
-   "text": "Shampoo Combo on Amazon is at 121.0% of target on ₹75,486 of ad spend (65% of the ad plan; ads at 12.0% of sales vs 6.3% for Amazon overall; ROAS 4.97 vs 3.77 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Shampoo Combo on Amazon is at 121.0% of target on ₹75,486 of ad spend (65% of the ad plan; ads at 12.0% of sales vs 6.3% for Amazon overall; ROAS 4.97 vs 3.77 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹5.8 L",
+    "week_target": "₹4.6 L",
+    "attainment": "127.1%",
+    "gap": "₹1.2 L",
+    "vs_previous_week": "+10.7%",
+    "ad_spend": "₹1.1 L",
+    "roas": "4.77",
+    "roas_previous_week": "4.56",
+    "discount": "30.3%",
+    "guideline": "20.4%",
+    "discount_vs_guideline": "+9.8 pp",
+    "sku_drivers": "Neem Beracyl Shampoo + Neem Green Tea Conditioner (₹775); Castor Blackseed Shampoo - 250g + Castor Black Seed Conditioner - 150g (₹1,087)",
+    "ad_plan_for_the_days": "₹69,947",
+    "spend_vs_ad_plan": "164%",
+    "ad_spend_as_pct_of_sales": "19.6%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -144,7 +236,30 @@
     "ad_spend_as_pct_of_sales": "6.5%",
     "platform_ad_spend_as_pct_of_sales": "6.3%"
    },
-   "text": "Face Wash on Amazon ran a 22.7% discount against a 15.1% guideline (+7.6 pp). Why, and what is it buying us in volume?"
+   "text": "Face Wash on Amazon ran a 22.7% discount against a 15.1% guideline (+7.6 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹11.4 L",
+    "week_target": "₹9.2 L",
+    "attainment": "123.2%",
+    "gap": "₹2.1 L",
+    "vs_previous_week": "+21.6%",
+    "ad_spend": "₹56,350",
+    "roas": "6.39",
+    "roas_previous_week": "5.08",
+    "discount": "24.9%",
+    "guideline": "15.1%",
+    "discount_vs_guideline": "+9.7 pp",
+    "sku_drivers": "Brightening Ubtan Face Wash - Pack of 2 (−₹11,962); Masoor Dal Face Wash - Pack of 2 (−₹2,530)",
+    "ad_plan_for_the_days": "₹70,315",
+    "spend_vs_ad_plan": "80%",
+    "ad_spend_as_pct_of_sales": "5.0%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -170,7 +285,30 @@
     "ad_spend_as_pct_of_sales": "2.9%",
     "platform_ad_spend_as_pct_of_sales": "6.3%"
    },
-   "text": "Henna on Amazon ran a 22.3% discount against a 16.0% guideline (+6.2 pp). Why, and what is it buying us in volume?"
+   "text": "Henna on Amazon ran a 22.3% discount against a 16.0% guideline (+6.2 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "29 Nov – 5 Dec",
+    "week_revenue": "₹13.4 L",
+    "week_target": "₹12.3 L",
+    "attainment": "108.4%",
+    "gap": "₹1.0 L",
+    "vs_previous_week": "+17.4%",
+    "ad_spend": "₹45,190",
+    "roas": "8.02",
+    "roas_previous_week": "5.77",
+    "discount": "24.4%",
+    "guideline": "16.1%",
+    "discount_vs_guideline": "+8.4 pp",
+    "sku_drivers": "Henna Touch-Up Paste  - Pack of 2 (₹6,940); Henna Paste - Pack of 3 (₹22,545)",
+    "ad_plan_for_the_days": "₹66,335",
+    "spend_vs_ad_plan": "68%",
+    "ad_spend_as_pct_of_sales": "3.4%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -193,5 +331,6 @@
   }
  ],
  "reminder_sent": "2026-12-05T01:12:35.877377+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-08T10:01:20.439420+05:30",
+ "replies": []
 }
