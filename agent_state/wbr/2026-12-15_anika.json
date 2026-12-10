@@ -1,0 +1,260 @@
+{
+ "wbr": "2026-12-15",
+ "manager": "anika",
+ "sent_at": "2026-12-11T04:00:39.252559+05:30",
+ "message_id": "<179694184139.2259.16959265517280627166@nathabit.in>",
+ "subject": "WBR prep · Tue 15 Dec 12:15 pm · Anika [WBR-20261215-anika]",
+ "query_window": [
+  "2026-11-15",
+  "2026-12-09"
+ ],
+ "query_windows": {
+  "Amala Earth": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "Flipkart": [
+   "2026-12-02",
+   "2026-12-08"
+  ],
+  "Flipkart Minutes": [
+   "2026-12-02",
+   "2026-12-08"
+  ],
+  "Jio Mart": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "Maccaron": [
+   "2026-11-22",
+   "2026-11-28"
+  ],
+  "Meesho": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "Myntra": [
+   "2026-12-02",
+   "2026-12-08"
+  ],
+  "Pharmeasy": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "Pop Club": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "Purplle": [
+   "2026-12-02",
+   "2026-12-08"
+  ],
+  "Snapdeal": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "Tata Cliq": [
+   "2026-11-15",
+   "2026-11-21"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Skin Malai",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "15 Nov – 9 Dec",
+    "week_revenue": "₹1.2 L",
+    "week_target": "₹1.9 L",
+    "attainment": "60.8%",
+    "gap": "−₹74,514",
+    "vs_previous_week": "+123.9%",
+    "ad_spend": "₹392",
+    "roas": "5.77",
+    "roas_previous_week": "12.26",
+    "discount": "31.7%",
+    "guideline": "15.7%",
+    "discount_vs_guideline": "+16.0 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 120 ml - Single Pack (−₹87,508); Double Cocoa Skin Malai - 200ml - Single Pack (−₹4,506)",
+    "ad_plan_for_the_days": "₹12,871",
+    "spend_vs_ad_plan": "3%",
+    "ad_spend_as_pct_of_sales": "0.3%",
+    "platform_ad_spend_as_pct_of_sales": "0.7%"
+   },
+   "text": "Skin Malai on Flipkart did ₹1.2 L against a ₹1.9 L target (60.8%, gap −₹74,514), +123.9% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "spend",
+   "category": "Comb",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "15 Nov – 9 Dec",
+    "week_revenue": "₹1.6 L",
+    "week_target": "₹1.0 L",
+    "attainment": "157.7%",
+    "gap": "₹59,395",
+    "vs_previous_week": "+33.7%",
+    "ad_spend": "₹35,054",
+    "roas": "2.07",
+    "roas_previous_week": "2.44",
+    "discount": "23.3%",
+    "guideline": "15.1%",
+    "discount_vs_guideline": "+8.2 pp",
+    "sku_drivers": "Neem Comb - Styling Small + Shampoo Small (−₹699); Neem Comb - Shampoo Large (−₹570)",
+    "ad_plan_for_the_days": "₹9,010",
+    "spend_vs_ad_plan": "389%",
+    "ad_spend_as_pct_of_sales": "21.6%",
+    "platform_ad_spend_as_pct_of_sales": "0.7%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Comb on Flipkart is at 157.7% of target on ₹35,054 of ad spend (389% of the ad plan; ads at 21.6% of sales vs 0.7% for Flipkart overall; ROAS 2.07 vs 2.44 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q3",
+   "kind": "discount",
+   "category": "Face Wash",
+   "platform": "Meesho",
+   "facts": {
+    "week": "15 Nov – 9 Dec",
+    "week_revenue": "₹71.8 L",
+    "week_target": "₹58.9 L",
+    "attainment": "121.8%",
+    "gap": "₹12.8 L",
+    "vs_previous_week": "+28.8%",
+    "ad_spend": "₹7,074",
+    "roas": "24.96",
+    "roas_previous_week": "27.98",
+    "discount": "22.4%",
+    "guideline": "15.4%",
+    "discount_vs_guideline": "+7.0 pp",
+    "sku_drivers": "Kali Mitti Face Wash (₹475); Moringa Vitamin-C Gel Face Wash - Pack of 2 (₹481)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.1%",
+    "platform_ad_spend_as_pct_of_sales": "0.3%"
+   },
+   "text": "Face Wash on Meesho ran a 22.4% discount against a 15.4% guideline (+7.0 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q4",
+   "kind": "discount",
+   "category": "Face Wash",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "15 Nov – 9 Dec",
+    "week_revenue": "₹62.4 L",
+    "week_target": "₹38.3 L",
+    "attainment": "162.8%",
+    "gap": "₹24.1 L",
+    "vs_previous_week": "+42.7%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "17.6%",
+    "guideline": "11.8%",
+    "discount_vs_guideline": "+5.9 pp",
+    "sku_drivers": "Bitter Neem Gel Face Wash - Pack of 2 (−₹3,884); Masoor Dal Face Wash - Pack of 2 (−₹2,408)",
+    "ad_plan_for_the_days": "₹6,435",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.7%"
+   },
+   "text": "Face Wash on Flipkart ran a 17.6% discount against a 11.8% guideline (+5.9 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q5",
+   "kind": "persistent",
+   "category": "discount",
+   "platform": "Meesho",
+   "facts": {
+    "item": "Ubtan Tikta Face Wash",
+    "note": "raised 2+ times in the daily brief without improving"
+   },
+   "text": "Ubtan Tikta Face Wash on Meesho has been flagged repeatedly in the daily brief without improving. What is blocking it?"
+  }
+ ],
+ "own_ids": [
+  "<179694184139.2259.16959265517280627166@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Flipkart",
+   "plats": [
+    "Flipkart"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Flipkart Minutes",
+   "plats": [
+    "Flipkart Minutes"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  },
+  {
+   "name": "Meesho",
+   "plats": [
+    "Meesho"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Myntra",
+   "plats": [
+    "Myntra"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Other accounts",
+   "plats": [
+    "Amala Earth",
+    "Jio Mart",
+    "Kindlife",
+    "Maccaron",
+    "Pharmeasy",
+    "Pop Club",
+    "Purplle",
+    "Snapdeal",
+    "Tata 1mg",
+    "Tata Cliq"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

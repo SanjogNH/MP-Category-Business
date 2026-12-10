@@ -1,0 +1,196 @@
+{
+ "wbr": "2026-12-15",
+ "manager": "ketan",
+ "sent_at": "2026-12-11T04:00:39.252559+05:30",
+ "message_id": "<179694184267.2259.4230363738551133282@nathabit.in>",
+ "subject": "WBR prep · Tue 15 Dec 3 pm · Ketan [WBR-20261215-ketan]",
+ "query_window": [
+  "2026-12-02",
+  "2026-12-08"
+ ],
+ "query_windows": {
+  "Amazon": [
+   "2026-12-02",
+   "2026-12-08"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Comb",
+   "platform": "Amazon",
+   "facts": {
+    "week": "2 Dec – 8 Dec",
+    "week_revenue": "₹4.3 L",
+    "week_target": "₹5.2 L",
+    "attainment": "82.5%",
+    "gap": "−₹91,342",
+    "vs_previous_week": "−0.8%",
+    "ad_spend": "₹31,310",
+    "roas": "3.14",
+    "roas_previous_week": "6.31",
+    "discount": "29.1%",
+    "guideline": "16.1%",
+    "discount_vs_guideline": "+13.0 pp",
+    "sku_drivers": "Neem Comb - Dual Tooth (−₹54,631); Neem Comb - Wide Tooth (−₹19,295)",
+    "ad_plan_for_the_days": "₹74,193",
+    "spend_vs_ad_plan": "42%",
+    "ad_spend_as_pct_of_sales": "7.3%",
+    "platform_ad_spend_as_pct_of_sales": "9.4%"
+   },
+   "text": "Comb on Amazon did ₹4.3 L against a ₹5.2 L target (82.5%, gap −₹91,342), −0.8% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Flora Jal",
+   "platform": "Amazon",
+   "facts": {
+    "week": "2 Dec – 8 Dec",
+    "week_revenue": "₹13,623",
+    "week_target": "₹82,417",
+    "attainment": "16.5%",
+    "gap": "−₹68,794",
+    "vs_previous_week": "+14.2%",
+    "ad_spend": "₹25,062",
+    "roas": "1.92",
+    "roas_previous_week": "2.75",
+    "discount": "31.4%",
+    "guideline": "15.8%",
+    "discount_vs_guideline": "+15.6 pp",
+    "sku_drivers": "Pure Gulab Jal - Single Pack (−₹63,154); Pure Gulab Jal - Pack of 3 (−₹8,560)",
+    "ad_plan_for_the_days": "₹17,626",
+    "spend_vs_ad_plan": "142%",
+    "ad_spend_as_pct_of_sales": "184.0%",
+    "platform_ad_spend_as_pct_of_sales": "9.4%"
+   },
+   "text": "Flora Jal on Amazon did ₹13,623 against a ₹82,417 target (16.5%, gap −₹68,794), +14.2% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Lip Butter",
+   "platform": "Amazon",
+   "facts": {
+    "week": "2 Dec – 8 Dec",
+    "week_revenue": "₹86,757",
+    "week_target": "₹1.5 L",
+    "attainment": "58.3%",
+    "gap": "−₹62,154",
+    "vs_previous_week": "−19.2%",
+    "ad_spend": "₹8,163",
+    "roas": "3.30",
+    "roas_previous_week": "5.50",
+    "discount": "32.8%",
+    "guideline": "15.8%",
+    "discount_vs_guideline": "+17.1 pp",
+    "sku_drivers": "Beetroot Crush Lip Butter (−₹58,729); Pomegranate Rose Lip Butter (−₹4,348)",
+    "ad_plan_for_the_days": "₹14,369",
+    "spend_vs_ad_plan": "57%",
+    "ad_spend_as_pct_of_sales": "9.4%",
+    "platform_ad_spend_as_pct_of_sales": "9.4%"
+   },
+   "text": "Lip Butter on Amazon did ₹86,757 against a ₹1.5 L target (58.3%, gap −₹62,154), −19.2% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Shampoo Combo",
+   "platform": "Amazon",
+   "facts": {
+    "week": "2 Dec – 8 Dec",
+    "week_revenue": "₹5.8 L",
+    "week_target": "₹4.6 L",
+    "attainment": "124.9%",
+    "gap": "₹1.2 L",
+    "vs_previous_week": "+5.6%",
+    "ad_spend": "₹1.4 L",
+    "roas": "3.90",
+    "roas_previous_week": "5.59",
+    "discount": "30.4%",
+    "guideline": "20.4%",
+    "discount_vs_guideline": "+10.0 pp",
+    "sku_drivers": "Curry Cider Shampoo - 250g + Curry Cider Conditioner - 150g (−₹2,664); Neem Beracyl Shampoo + Neem Green Tea Conditioner (₹775)",
+    "ad_plan_for_the_days": "₹54,941",
+    "spend_vs_ad_plan": "252%",
+    "ad_spend_as_pct_of_sales": "23.9%",
+    "platform_ad_spend_as_pct_of_sales": "9.4%",
+    "why_flagged": "over ad plan, high spend for the sales, ROAS falling"
+   },
+   "text": "Shampoo Combo on Amazon is at 124.9% of target on ₹1.4 L of ad spend (252% of the ad plan; ads at 23.9% of sales vs 9.4% for Amazon overall; ROAS 3.90 vs 5.59 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Henna",
+   "platform": "Amazon",
+   "facts": {
+    "week": "2 Dec – 8 Dec",
+    "week_revenue": "₹13.7 L",
+    "week_target": "₹13.2 L",
+    "attainment": "104.1%",
+    "gap": "₹54,272",
+    "vs_previous_week": "+11.2%",
+    "ad_spend": "₹57,685",
+    "roas": "6.47",
+    "roas_previous_week": "7.49",
+    "discount": "27.5%",
+    "guideline": "16.1%",
+    "discount_vs_guideline": "+11.4 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹51,256); Henna Touch-Up Paste  - Pack of 2 (₹6,938)",
+    "ad_plan_for_the_days": "₹62,736",
+    "spend_vs_ad_plan": "92%",
+    "ad_spend_as_pct_of_sales": "4.2%",
+    "platform_ad_spend_as_pct_of_sales": "9.4%"
+   },
+   "text": "Henna on Amazon ran a 27.5% discount against a 16.1% guideline (+11.4 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Shampoo",
+   "platform": "Amazon",
+   "facts": {
+    "week": "2 Dec – 8 Dec",
+    "week_revenue": "₹9.7 L",
+    "week_target": "₹9.1 L",
+    "attainment": "106.6%",
+    "gap": "₹59,902",
+    "vs_previous_week": "+9.0%",
+    "ad_spend": "₹47,341",
+    "roas": "2.53",
+    "roas_previous_week": "2.24",
+    "discount": "31.2%",
+    "guideline": "19.3%",
+    "discount_vs_guideline": "+11.9 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - 250g - Pack of 2 (−₹24,857); Neem Beracyl Dandruff Shampoo - 250g (−₹23,268)",
+    "ad_plan_for_the_days": "₹27,138",
+    "spend_vs_ad_plan": "174%",
+    "ad_spend_as_pct_of_sales": "4.9%",
+    "platform_ad_spend_as_pct_of_sales": "9.4%"
+   },
+   "text": "Shampoo on Amazon ran a 31.2% discount against a 19.3% guideline (+11.9 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179694184267.2259.4230363738551133282@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Amazon",
+   "plats": [
+    "Amazon"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}
