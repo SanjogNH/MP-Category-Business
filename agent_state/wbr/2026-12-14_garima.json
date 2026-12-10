@@ -1,0 +1,231 @@
+{
+ "wbr": "2026-12-14",
+ "manager": "garima",
+ "sent_at": "2026-12-10T11:01:34.628049+05:30",
+ "message_id": "<179688069913.2565.980451170355801182@nathabit.in>",
+ "subject": "WBR prep · Mon 14 Dec 3 pm · Garima [WBR-20261214-garima]",
+ "query_window": [
+  "2026-12-01",
+  "2026-12-08"
+ ],
+ "query_windows": {
+  "Big Basket": [
+   "2026-12-02",
+   "2026-12-08"
+  ],
+  "Blinkit": [
+   "2026-12-01",
+   "2026-12-07"
+  ],
+  "Zepto": [
+   "2026-12-02",
+   "2026-12-08"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Blinkit",
+   "facts": {
+    "week": "1 Dec – 8 Dec",
+    "week_revenue": "₹20.4 L",
+    "week_target": "₹24.9 L",
+    "attainment": "82.1%",
+    "gap": "−₹4.5 L",
+    "vs_previous_week": "−13.5%",
+    "ad_spend": "₹53,655",
+    "roas": "8.90",
+    "roas_previous_week": "10.95",
+    "discount": "4.9%",
+    "guideline": "3.5%",
+    "discount_vs_guideline": "+1.4 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 - QC (−₹4.5 L); Root Touch Up Pack of 2 - QC (₹7,064)",
+    "ad_plan_for_the_days": "₹48,118",
+    "spend_vs_ad_plan": "112%",
+    "ad_spend_as_pct_of_sales": "2.6%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "text": "Henna on Blinkit did ₹20.4 L against a ₹24.9 L target (82.1%, gap −₹4.5 L), −13.5% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Soap",
+   "platform": "Blinkit",
+   "facts": {
+    "week": "1 Dec – 8 Dec",
+    "week_revenue": "₹2.0 L",
+    "week_target": "₹5.6 L",
+    "attainment": "35.0%",
+    "gap": "−₹3.7 L",
+    "vs_previous_week": "−3.5%",
+    "ad_spend": "₹86,509",
+    "roas": "6.13",
+    "roas_previous_week": "13.77",
+    "discount": "7.1%",
+    "guideline": "17.6%",
+    "discount_vs_guideline": "−10.5 pp",
+    "sku_drivers": "Himalayan Lavender 125g - Pack of 2 - QC (−₹2.1 L); Tomato Basil Soap 125g Pack of 2 - QC (−₹1.6 L)",
+    "ad_plan_for_the_days": "₹2.8 L",
+    "spend_vs_ad_plan": "31%",
+    "ad_spend_as_pct_of_sales": "43.9%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "text": "Soap on Blinkit did ₹2.0 L against a ₹5.6 L target (35.0%, gap −₹3.7 L), −3.5% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Lepa",
+   "platform": "Blinkit",
+   "facts": {
+    "week": "1 Dec – 8 Dec",
+    "week_revenue": "₹2.6 L",
+    "week_target": "₹4.2 L",
+    "attainment": "63.1%",
+    "gap": "−₹1.5 L",
+    "vs_previous_week": "+4.6%",
+    "ad_spend": "₹69,157",
+    "roas": "8.01",
+    "roas_previous_week": "17.94",
+    "discount": "3.7%",
+    "guideline": "3.7%",
+    "discount_vs_guideline": "0.0 pp",
+    "sku_drivers": "Chandan Nagakesar - QC (−₹84,285); Tamarind Kasturi - QC (−₹59,734)",
+    "ad_plan_for_the_days": "₹67,535",
+    "spend_vs_ad_plan": "102%",
+    "ad_spend_as_pct_of_sales": "26.2%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "text": "Lepa on Blinkit did ₹2.6 L against a ₹4.2 L target (63.1%, gap −₹1.5 L), +4.6% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Soap",
+   "platform": "Zepto",
+   "facts": {
+    "week": "1 Dec – 8 Dec",
+    "week_revenue": "₹1.8 L",
+    "week_target": "₹1.8 L",
+    "attainment": "104.4%",
+    "gap": "₹7,665",
+    "vs_previous_week": "+13.2%",
+    "ad_spend": "₹1.7 L",
+    "roas": "0.98",
+    "roas_previous_week": "1.16",
+    "discount": "4.4%",
+    "guideline": "10.2%",
+    "discount_vs_guideline": "−5.7 pp",
+    "sku_drivers": "Tomato Basil Soap 125g Pack of 2 - QC (−₹5,025); Soothing Sandalwood - QC (−₹1,004)",
+    "ad_plan_for_the_days": "₹1.3 L",
+    "spend_vs_ad_plan": "127%",
+    "ad_spend_as_pct_of_sales": "92.9%",
+    "platform_ad_spend_as_pct_of_sales": "30.4%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Soap on Zepto is at 104.4% of target on ₹1.7 L of ad spend (127% of the ad plan; ads at 92.9% of sales vs 30.4% for Zepto overall; ROAS 0.98 vs 1.16 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "spend",
+   "category": "Lepa",
+   "platform": "Zepto",
+   "facts": {
+    "week": "1 Dec – 8 Dec",
+    "week_revenue": "₹59,315",
+    "week_target": "₹43,922",
+    "attainment": "135.0%",
+    "gap": "₹15,392",
+    "vs_previous_week": "+17.3%",
+    "ad_spend": "₹83,223",
+    "roas": "0.70",
+    "roas_previous_week": "0.73",
+    "discount": "2.3%",
+    "guideline": "3.3%",
+    "discount_vs_guideline": "−1.0 pp",
+    "sku_drivers": "Tamarind Kasturi - QC (−₹1,490); Chandan Nagakesar - QC (₹16,882)",
+    "ad_plan_for_the_days": "₹75,279",
+    "spend_vs_ad_plan": "111%",
+    "ad_spend_as_pct_of_sales": "140.3%",
+    "platform_ad_spend_as_pct_of_sales": "30.4%",
+    "why_flagged": "high spend for the sales"
+   },
+   "text": "Lepa on Zepto is at 135.0% of target on ₹83,223 of ad spend (111% of the ad plan; ads at 140.3% of sales vs 30.4% for Zepto overall; ROAS 0.70 vs 0.73 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Loofah",
+   "platform": "Blinkit",
+   "facts": {
+    "week": "1 Dec – 8 Dec",
+    "week_revenue": "₹3.9 L",
+    "week_target": "₹3.8 L",
+    "attainment": "102.8%",
+    "gap": "₹10,569",
+    "vs_previous_week": "−9.4%",
+    "ad_spend": "₹17,303",
+    "roas": "5.57",
+    "roas_previous_week": "5.86",
+    "discount": "19.0%",
+    "guideline": "4.9%",
+    "discount_vs_guideline": "+14.1 pp",
+    "sku_drivers": "Sun Dried Loofah - Pack of 2 - QC (₹10,569)",
+    "ad_plan_for_the_days": "₹39,471",
+    "spend_vs_ad_plan": "44%",
+    "ad_spend_as_pct_of_sales": "4.4%",
+    "platform_ad_spend_as_pct_of_sales": "7.8%"
+   },
+   "text": "Loofah on Blinkit ran a 19.0% discount against a 4.9% guideline (+14.1 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179688069913.2565.980451170355801182@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Blinkit",
+   "plats": [
+    "Blinkit"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  },
+  {
+   "name": "Zepto",
+   "plats": [
+    "Zepto"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  },
+  {
+   "name": "Big Basket",
+   "plats": [
+    "Big Basket"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

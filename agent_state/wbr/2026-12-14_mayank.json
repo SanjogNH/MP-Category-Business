@@ -1,0 +1,198 @@
+{
+ "wbr": "2026-12-14",
+ "manager": "mayank",
+ "sent_at": "2026-12-10T11:01:34.628049+05:30",
+ "message_id": "<179688070157.2565.10014749750591258756@nathabit.in>",
+ "subject": "WBR prep · Mon 14 Dec 5 pm · Mayank [WBR-20261214-mayank]",
+ "query_window": [
+  "2026-12-01",
+  "2026-12-07"
+ ],
+ "query_windows": {
+  "Instamart": [
+   "2026-12-01",
+   "2026-12-07"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Lepa",
+   "platform": "Instamart",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹86,537",
+    "week_target": "₹1.7 L",
+    "attainment": "52.3%",
+    "gap": "−₹79,006",
+    "vs_previous_week": "−56.9%",
+    "ad_spend": "₹15,941",
+    "roas": "1.66",
+    "roas_previous_week": "2.52",
+    "discount": "10.0%",
+    "guideline": "3.4%",
+    "discount_vs_guideline": "+6.6 pp",
+    "sku_drivers": "Chandan Nagakesar - QC (−₹61,331); Tamarind Kasturi - QC (−₹17,675)",
+    "ad_plan_for_the_days": "₹30,914",
+    "spend_vs_ad_plan": "52%",
+    "ad_spend_as_pct_of_sales": "18.4%",
+    "platform_ad_spend_as_pct_of_sales": "23.0%"
+   },
+   "text": "Lepa on Instamart did ₹86,537 against a ₹1.7 L target (52.3%, gap −₹79,006), −56.9% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "spend",
+   "category": "Shampoo",
+   "platform": "Instamart",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹4.8 L",
+    "week_target": "₹4.2 L",
+    "attainment": "114.7%",
+    "gap": "₹61,534",
+    "vs_previous_week": "+9.8%",
+    "ad_spend": "₹1.9 L",
+    "roas": "1.44",
+    "roas_previous_week": "1.69",
+    "discount": "9.1%",
+    "guideline": "8.4%",
+    "discount_vs_guideline": "+0.7 pp",
+    "sku_drivers": "Neem Beracyl Dandruff Shampoo 250ml - QC (₹8,794); Five Oil Hibiscus Shampoo - QC (₹9,232)",
+    "ad_plan_for_the_days": "₹1.2 L",
+    "spend_vs_ad_plan": "156%",
+    "ad_spend_as_pct_of_sales": "39.1%",
+    "platform_ad_spend_as_pct_of_sales": "23.0%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Shampoo on Instamart is at 114.7% of target on ₹1.9 L of ad spend (156% of the ad plan; ads at 39.1% of sales vs 23.0% for Instamart overall; ROAS 1.44 vs 1.69 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q3",
+   "kind": "spend",
+   "category": "Soap",
+   "platform": "Instamart",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹3.6 L",
+    "week_target": "₹2.9 L",
+    "attainment": "124.2%",
+    "gap": "₹69,818",
+    "vs_previous_week": "+23.8%",
+    "ad_spend": "₹1.4 L",
+    "roas": "1.96",
+    "roas_previous_week": "2.03",
+    "discount": "13.9%",
+    "guideline": "4.7%",
+    "discount_vs_guideline": "+9.2 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - QC (−₹6,702); Tomato Basil 75g - QC (−₹1,079)",
+    "ad_plan_for_the_days": "₹76,143",
+    "spend_vs_ad_plan": "187%",
+    "ad_spend_as_pct_of_sales": "39.8%",
+    "platform_ad_spend_as_pct_of_sales": "23.0%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Soap on Instamart is at 124.2% of target on ₹1.4 L of ad spend (187% of the ad plan; ads at 39.8% of sales vs 23.0% for Instamart overall; ROAS 1.96 vs 2.03 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Face Wash",
+   "platform": "Instamart",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹2.1 L",
+    "week_target": "₹1.8 L",
+    "attainment": "114.8%",
+    "gap": "₹26,838",
+    "vs_previous_week": "+1.6%",
+    "ad_spend": "₹84,497",
+    "roas": "0.98",
+    "roas_previous_week": "1.02",
+    "discount": "6.4%",
+    "guideline": "4.2%",
+    "discount_vs_guideline": "+2.2 pp",
+    "sku_drivers": "Kali Mitti Face Wash - 100g - QC (₹158); Bitter Neem Gel Face Wash - QC (₹616)",
+    "ad_plan_for_the_days": "₹39,808",
+    "spend_vs_ad_plan": "212%",
+    "ad_spend_as_pct_of_sales": "40.6%",
+    "platform_ad_spend_as_pct_of_sales": "23.0%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Face Wash on Instamart is at 114.8% of target on ₹84,497 of ad spend (212% of the ad plan; ads at 40.6% of sales vs 23.0% for Instamart overall; ROAS 0.98 vs 1.02 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Indigo Powder",
+   "platform": "Instamart",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹1.2 L",
+    "week_target": "₹1.1 L",
+    "attainment": "109.0%",
+    "gap": "₹10,267",
+    "vs_previous_week": "+1.0%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "21.3%",
+    "guideline": "2.3%",
+    "discount_vs_guideline": "+19.0 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g - QC (₹10,267)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "23.0%"
+   },
+   "text": "Indigo Powder on Instamart ran a 21.3% discount against a 2.3% guideline (+19.0 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Loofah",
+   "platform": "Instamart",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹2.5 L",
+    "week_target": "₹1.9 L",
+    "attainment": "129.7%",
+    "gap": "₹56,374",
+    "vs_previous_week": "+14.6%",
+    "ad_spend": "₹3,189",
+    "roas": "5.46",
+    "roas_previous_week": "2.91",
+    "discount": "14.9%",
+    "guideline": "5.0%",
+    "discount_vs_guideline": "+9.8 pp",
+    "sku_drivers": "Sun Dried Loofah - QC (₹9,647); Sun Dried Loofah - Pack of 2 - QC (₹46,727)",
+    "ad_plan_for_the_days": "₹21,634",
+    "spend_vs_ad_plan": "15%",
+    "ad_spend_as_pct_of_sales": "1.3%",
+    "platform_ad_spend_as_pct_of_sales": "23.0%"
+   },
+   "text": "Loofah on Instamart ran a 14.9% discount against a 5.0% guideline (+9.8 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179688070157.2565.10014749750591258756@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Instamart",
+   "plats": [
+    "Instamart"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

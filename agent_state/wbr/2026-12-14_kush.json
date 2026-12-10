@@ -1,0 +1,196 @@
+{
+ "wbr": "2026-12-14",
+ "manager": "kush",
+ "sent_at": "2026-12-10T11:01:34.628049+05:30",
+ "message_id": "<179688070037.2565.4564287906119585562@nathabit.in>",
+ "subject": "WBR prep · Mon 14 Dec 4 pm · Kush [WBR-20261214-kush]",
+ "query_window": [
+  "2026-12-01",
+  "2026-12-07"
+ ],
+ "query_windows": {
+  "Nykaa": [
+   "2026-12-01",
+   "2026-12-07"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Skin Malai",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹1.8 L",
+    "week_target": "₹3.3 L",
+    "attainment": "55.7%",
+    "gap": "−₹1.5 L",
+    "vs_previous_week": "−50.3%",
+    "ad_spend": "₹28,463",
+    "roas": "1.33",
+    "roas_previous_week": "2.40",
+    "discount": "35.1%",
+    "guideline": "16.3%",
+    "discount_vs_guideline": "+18.8 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 120 ml - Single Pack (−₹87,144); Double Cocoa Skin Malai - 200ml - Single Pack (−₹83,820)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "15.5%",
+    "platform_ad_spend_as_pct_of_sales": "8.3%"
+   },
+   "text": "Skin Malai on Nykaa did ₹1.8 L against a ₹3.3 L target (55.7%, gap −₹1.5 L), −50.3% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Malai Lotion",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹49,692",
+    "week_target": "₹1.7 L",
+    "attainment": "28.5%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "−66.3%",
+    "ad_spend": "₹3,078",
+    "roas": "1.33",
+    "roas_previous_week": "2.73",
+    "discount": "32.0%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "+16.7 pp",
+    "sku_drivers": "Fig Rose Malai Lotion (−₹94,220); Multi-Nut Malai Lotion (−₹23,720)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "6.2%",
+    "platform_ad_spend_as_pct_of_sales": "8.3%"
+   },
+   "text": "Malai Lotion on Nykaa did ₹49,692 against a ₹1.7 L target (28.5%, gap −₹1.2 L), −66.3% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹5.1 L",
+    "week_target": "₹5.7 L",
+    "attainment": "89.8%",
+    "gap": "−₹58,165",
+    "vs_previous_week": "−17.1%",
+    "ad_spend": "₹31,881",
+    "roas": "3.02",
+    "roas_previous_week": "3.63",
+    "discount": "21.7%",
+    "guideline": "15.5%",
+    "discount_vs_guideline": "+6.2 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹90,908); Henna Touch-Up Paste  - Pack of 2 (−₹18,037)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "6.2%",
+    "platform_ad_spend_as_pct_of_sales": "8.3%"
+   },
+   "text": "Henna on Nykaa did ₹5.1 L against a ₹5.7 L target (89.8%, gap −₹58,165), −17.1% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Loofah",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹1.8 L",
+    "week_target": "₹1.0 L",
+    "attainment": "173.3%",
+    "gap": "₹74,382",
+    "vs_previous_week": "−26.0%",
+    "ad_spend": "₹44,850",
+    "roas": "2.33",
+    "roas_previous_week": "3.34",
+    "discount": "35.7%",
+    "guideline": "18.3%",
+    "discount_vs_guideline": "+17.4 pp",
+    "sku_drivers": "Loofah - Pack of 3 (₹413); Loofah - Pack of 2 (₹24,261)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "25.5%",
+    "platform_ad_spend_as_pct_of_sales": "8.3%",
+    "why_flagged": "high spend for the sales, ROAS falling"
+   },
+   "text": "Loofah on Nykaa is at 173.3% of target on ₹44,850 of ad spend (– of the ad plan; ads at 25.5% of sales vs 8.3% for Nykaa overall; ROAS 2.33 vs 3.34 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Shampoo",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹7.4 L",
+    "week_target": "₹4.2 L",
+    "attainment": "177.3%",
+    "gap": "₹3.2 L",
+    "vs_previous_week": "−5.8%",
+    "ad_spend": "₹16,210",
+    "roas": "3.23",
+    "roas_previous_week": "4.39",
+    "discount": "33.8%",
+    "guideline": "18.6%",
+    "discount_vs_guideline": "+15.3 pp",
+    "sku_drivers": "Onion Shampoo- 250ml (−₹6,366); Castor Blackseed Shampoo - 250g (₹941)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "2.2%",
+    "platform_ad_spend_as_pct_of_sales": "8.3%"
+   },
+   "text": "Shampoo on Nykaa ran a 33.8% discount against a 18.6% guideline (+15.3 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Dasabuti Hair Oil",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "1 Dec – 7 Dec",
+    "week_revenue": "₹6.4 L",
+    "week_target": "₹4.8 L",
+    "attainment": "132.3%",
+    "gap": "₹1.6 L",
+    "vs_previous_week": "−19.8%",
+    "ad_spend": "₹61,929",
+    "roas": "1.95",
+    "roas_previous_week": "2.70",
+    "discount": "34.8%",
+    "guideline": "20.6%",
+    "discount_vs_guideline": "+14.2 pp",
+    "sku_drivers": "Olive Almond Vit-E All Season Hair Oil - 200 ml (−₹12,318); Curry Sesame Summer Hair Oil - 100 ml (−₹134)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "9.7%",
+    "platform_ad_spend_as_pct_of_sales": "8.3%"
+   },
+   "text": "Dasabuti Hair Oil on Nykaa ran a 34.8% discount against a 20.6% guideline (+14.2 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179688070037.2565.4564287906119585562@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Nykaa",
+   "plats": [
+    "Nykaa"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}
