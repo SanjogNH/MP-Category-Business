@@ -7,11 +7,11 @@
    "name": "Five Oil Hibiscus Shampoo - QC",
    "sev": "warning",
    "first_raised": "2026-12-02",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 0.7192391871829451,
-   "metric_last": 1.3557062325875089
+   "metric_last": 1.3656352306596722
   },
   "discount|Meesho|FC-FW-BUPA-100": {
    "tab": "discount",
@@ -67,9 +67,9 @@
    "name": "Lavender Bloom Soap 90g - Pack of 3 - Cred",
    "sev": "critical",
    "first_raised": "2026-12-02",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 27.4,
    "metric_last": 27.5
   },
@@ -79,9 +79,9 @@
    "name": "Chia Banana Biotin Hand Malai - Single Pack",
    "sev": "critical",
    "first_raised": "2026-12-02",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 46.5,
    "metric_last": 46.5
   },
@@ -91,9 +91,9 @@
    "name": "Neem Basil Soap - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-02",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 47.9,
    "metric_last": 47.9
   },
@@ -115,9 +115,9 @@
    "name": "HUFA Pigment Indigo Powder - 85g + Henna Paste - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-02",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 52.9,
    "metric_last": 52.9
   },
@@ -187,11 +187,11 @@
    "name": "Crushed Tri-Leaf Summer Hair Oil 100 ml - QC",
    "sev": "critical",
    "first_raised": "2026-12-03",
-   "last_actioned": "2026-12-09",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 3,
+   "times_raised": 4,
    "metric_at_raise": 1.5699766744418526,
-   "metric_last": 1.5772920435898514
+   "metric_last": 1.5968033520874516
   },
   "ads|Zepto|BL-BC-CPS-NLTB2-125": {
    "tab": "ads",
@@ -223,9 +223,9 @@
    "name": "HUFA Pigment Indigo Powder - 85g - QC",
    "sev": "critical",
    "first_raised": "2026-12-03",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 9,
+   "times_raised": 10,
    "metric_at_raise": 7.7,
    "metric_last": 10.2
   },
@@ -247,9 +247,9 @@
    "name": "Chandan Nagakesar - QC",
    "sev": "critical",
    "first_raised": "2026-12-03",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 9,
+   "times_raised": 10,
    "metric_at_raise": 74.09000001261107,
    "metric_last": 42.210909709764685
   },
@@ -283,9 +283,9 @@
    "name": "Five Oil Hibiscus Shampoo - QC",
    "sev": "critical",
    "first_raised": "2026-12-03",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 8,
+   "times_raised": 9,
    "metric_at_raise": 5.8,
    "metric_last": 8.6
   },
@@ -295,9 +295,9 @@
    "name": "Five Oil Hibiscus Shampoo - 250g +  Five Oil Hibiscus Conditioner - 150g",
    "sev": "critical",
    "first_raised": "2026-12-03",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 5,
+   "times_raised": 6,
    "metric_at_raise": 7.3,
    "metric_last": 9.7
   },
@@ -343,9 +343,9 @@
    "name": "HUFA Pigment Indigo Powder - 85g",
    "sev": "critical",
    "first_raised": "2026-12-03",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 66.90132476006531,
    "metric_last": 55.82901405832554
   },
@@ -379,11 +379,11 @@
    "name": "Beetroot Crush Lip Butter",
    "sev": "critical",
    "first_raised": "2026-12-03",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 3,
+   "times_raised": 4,
    "metric_at_raise": 25.2,
-   "metric_last": 25.8
+   "metric_last": 25.6
   },
   "discount|Nykaa|HR-SH-HBHB-02": {
    "tab": "discount",
@@ -403,11 +403,11 @@
    "name": "Hibiscus Amla Summer Hair Oil - 200 ml",
    "sev": "critical",
    "first_raised": "2026-12-03",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 13.6,
-   "metric_last": 15.2
+   "metric_last": 14.9
   },
   "revenue|Cred|HR-HE-RA2H-85": {
    "tab": "revenue",
@@ -559,9 +559,9 @@
    "name": "Himalayan Lavender Soap 125g - QC",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 9,
+   "times_raised": 10,
    "metric_at_raise": 0.6523079984082769,
    "metric_last": 0.5221747193695561
   },
@@ -643,11 +643,11 @@
    "name": "HUFA Pigment Indigo Powder - 85g",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-11",
-   "status_today": "escalated",
-   "times_raised": 6,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 7,
    "metric_at_raise": 19.2,
-   "metric_last": 21.3
+   "metric_last": 21.1
   },
   "discount|Amazon|HR-SH-HB-250": {
    "tab": "discount",
@@ -655,9 +655,9 @@
    "name": "Five Oil Hibiscus Shampoo - 250g",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 8,
+   "times_raised": 9,
    "metric_at_raise": 8.4,
    "metric_last": 11.5
   },
@@ -667,9 +667,9 @@
    "name": "Henna Paste - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 8,
+   "times_raised": 9,
    "metric_at_raise": 5.2,
    "metric_last": 11.4
   },
@@ -691,9 +691,9 @@
    "name": "Five Oil Hibiscus Shampoo - 250g - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 9,
+   "times_raised": 10,
    "metric_at_raise": 84.44138430384012,
    "metric_last": 62.84224520928774
   },
@@ -715,9 +715,9 @@
    "name": "Five Oil Hibiscus Shampoo - 250g",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 5.5,
    "metric_last": 7.7
   },
@@ -739,9 +739,9 @@
    "name": "Bitter Neem Tikta Gel Face Wash",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 5,
+   "times_raised": 6,
    "metric_at_raise": 9.9,
    "metric_last": 12.1
   },
@@ -751,9 +751,9 @@
    "name": "Masoor Dal Tikta Face Wash",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 7,
+   "times_raised": 8,
    "metric_at_raise": 10.6,
    "metric_last": 13.1
   },
@@ -823,9 +823,9 @@
    "name": "Baby Face Malai Multi-Nut Oats Vit-E",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 8,
+   "times_raised": 9,
    "metric_at_raise": 21.014187641864982,
    "metric_last": 5.806670486542566
   },
@@ -847,9 +847,9 @@
    "name": "Henna Paste - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 79.10876619255183,
    "metric_last": 68.74823277900803
   },
@@ -859,11 +859,11 @@
    "name": "Pure Gulab Jal - Single Pack",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-11",
-   "status_today": "escalated",
-   "times_raised": 6,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 7,
    "metric_at_raise": 15.8,
-   "metric_last": 17.8
+   "metric_last": 17.6
   },
   "discount|Nykaa|AC-SDL-LO4-00": {
    "tab": "discount",
@@ -871,11 +871,11 @@
    "name": "Loofah - Pack of 4",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 3,
+   "times_raised": 4,
    "metric_at_raise": 26.7,
-   "metric_last": 27.7
+   "metric_last": 27.6
   },
   "discount|Nykaa|HR-SH-HB-650": {
    "tab": "discount",
@@ -943,9 +943,9 @@
    "name": "Milk Rosehip Soap - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-04",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 9,
+   "times_raised": 10,
    "metric_at_raise": 41.8,
    "metric_last": 47.3
   },
@@ -1051,9 +1051,9 @@
    "name": "Five Oil Hibiscus Shampoo - 250g +  Five Oil Hibiscus Conditioner - 150g",
    "sev": "critical",
    "first_raised": "2026-12-05",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 3,
+   "times_raised": 4,
    "metric_at_raise": 9.6,
    "metric_last": 10.1
   },
@@ -1063,9 +1063,9 @@
    "name": "Brahmi Winter Baby Scalp Oil - 110 ml",
    "sev": "critical",
    "first_raised": "2026-12-05",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 3,
+   "times_raised": 4,
    "metric_at_raise": 13.9,
    "metric_last": 13.7
   },
@@ -1123,9 +1123,9 @@
    "name": "Five Oil Hibiscus Shampoo - 250g +  Five Oil Hibiscus Conditioner - 150g",
    "sev": "critical",
    "first_raised": "2026-12-05",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 7,
+   "times_raised": 8,
    "metric_at_raise": 74.61411779901835,
    "metric_last": 60.1843671364467
   },
@@ -1183,11 +1183,11 @@
    "name": "Five Oil Hibiscus Conditioner - 150g",
    "sev": "critical",
    "first_raised": "2026-12-05",
-   "last_actioned": "2026-12-11",
-   "status_today": "escalated",
-   "times_raised": 6,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 7,
    "metric_at_raise": 17.3,
-   "metric_last": 19.3
+   "metric_last": 19.0
   },
   "discount|Nykaa|HR-SH-TR-250": {
    "tab": "discount",
@@ -1255,9 +1255,9 @@
    "name": "Classical Kumkumadi Mukhalaya 10 ml",
    "sev": "critical",
    "first_raised": "2026-12-06",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 5,
+   "times_raised": 6,
    "metric_at_raise": 59.298393157522476,
    "metric_last": 48.11836579063488
   },
@@ -1423,9 +1423,9 @@
    "name": "Lemon Moringa Hand Malai - Single Pack",
    "sev": "critical",
    "first_raised": "2026-12-06",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 7,
+   "times_raised": 8,
    "metric_at_raise": 38.3860405778683,
    "metric_last": 23.720856427677454
   },
@@ -1519,9 +1519,9 @@
    "name": "Ubtan Tikta Face Wash",
    "sev": "critical",
    "first_raised": "2026-12-06",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 8,
+   "times_raised": 9,
    "metric_at_raise": 6.5,
    "metric_last": 10.6
   },
@@ -1603,9 +1603,9 @@
    "name": "Multi-Nut Malai Lotion - QC",
    "sev": "critical",
    "first_raised": "2026-12-07",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 3,
+   "times_raised": 4,
    "metric_at_raise": 72.62300197736836,
    "metric_last": 62.8108551895919
   },
@@ -1615,11 +1615,11 @@
    "name": "Henna Paste - Pack of 2 - QC",
    "sev": "warning",
    "first_raised": "2026-12-07",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 1.364455460173531,
-   "metric_last": 1.9238424128597706
+   "metric_last": 1.9237631783756264
   },
   "ads|Instamart|BL-HR-SH-NB-250": {
    "tab": "ads",
@@ -1675,9 +1675,9 @@
    "name": "HUFA Pigment Indigo Powder - 85g - QC",
    "sev": "critical",
    "first_raised": "2026-12-07",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 7,
+   "times_raised": 8,
    "metric_at_raise": 12.3,
    "metric_last": 19.0
   },
@@ -1771,11 +1771,11 @@
    "name": "Pure Gulab Jal - Single Pack",
    "sev": "critical",
    "first_raised": "2026-12-07",
-   "last_actioned": "2026-12-11",
-   "status_today": "escalated",
-   "times_raised": 3,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 4,
    "metric_at_raise": 2.015734833906029,
-   "metric_last": 1.8654425454908217
+   "metric_last": 1.777011759107755
   },
   "ads|Amazon|HR-SH-TR-250": {
    "tab": "ads",
@@ -1831,11 +1831,11 @@
    "name": "Trileaf All Season Hair Oil + Shampoo + Conditioner - Flipkart",
    "sev": "critical",
    "first_raised": "2026-12-07",
-   "last_actioned": "2026-12-11",
-   "status_today": "escalated",
-   "times_raised": 3,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 4,
    "metric_at_raise": 55.07446196592613,
-   "metric_last": 43.80293231933405
+   "metric_last": 47.27495638542434
   },
   "discount|Flipkart|FC-FW-BUPA-100": {
    "tab": "discount",
@@ -2083,11 +2083,11 @@
    "name": "Beetroot Crush Lip Butter - QC",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 80.09289922119322,
-   "metric_last": 81.70013149831455
+   "metric_last": 81.98647401343446
   },
   "revenue|Zepto|BL-LP-LB-BC-010": {
    "tab": "revenue",
@@ -2095,11 +2095,11 @@
    "name": "Beetroot Crush Lip Butter - QC",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 84.56960839420422,
-   "metric_last": 82.97941063178172
+   "metric_last": 80.60134216402452
   },
   "ads|Blinkit|BL-LP-LB-BST-010": {
    "tab": "ads",
@@ -2107,9 +2107,9 @@
    "name": "Beetroot Squalane Vit-E Lip Tube 10g - QC",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 6.758655990835707,
    "metric_last": 5.675483668713157
   },
@@ -2119,9 +2119,9 @@
    "name": "Pomegranate Rosehip Vit-E Lip Tube 10g - QC",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 4,
+   "times_raised": 5,
    "metric_at_raise": 16.106778789847418,
    "metric_last": 13.381235233218447
   },
@@ -2131,11 +2131,11 @@
    "name": "Amla Herbal Powder - 125g - QC",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 1.2621968851984964,
-   "metric_last": 1.247327910839913
+   "metric_last": 1.1152813200401885
   },
   "ads|Blinkit|BL-AC-KNC-DT-00": {
    "tab": "ads",
@@ -2155,9 +2155,9 @@
    "name": "Tamarind Kasturi - QC",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 75.72357543251186,
    "metric_last": 70.25144583486482
   },
@@ -2167,9 +2167,9 @@
    "name": "Tomato Basil Soap 125g - QC",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 75.56249998717304,
    "metric_last": 72.51785715532715
   },
@@ -2191,11 +2191,11 @@
    "name": "Healing Turmeric & Oats - QC",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 1.8801720915064388,
-   "metric_last": 1.873687936806971
+   "metric_last": 1.8812784629856376
   },
   "ads|Instamart|BL-HR-CN-HB-150": {
    "tab": "ads",
@@ -2215,9 +2215,9 @@
    "name": "Sandalwood Soap 125g + Turmeric & Oats Soap 125g - QC",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 25.4,
    "metric_last": 25.4
   },
@@ -2227,9 +2227,9 @@
    "name": "Five Oil Hibiscus Conditioner - QC",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 7.7,
    "metric_last": 7.9
   },
@@ -2239,9 +2239,9 @@
    "name": "Soothing Sandalwood - QC",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 5.9,
    "metric_last": 6.0
   },
@@ -2251,9 +2251,9 @@
    "name": "Five Oil Hibiscus NutriMask - Pack of 2 - QC",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 5.6,
    "metric_last": 5.5
   },
@@ -2275,11 +2275,11 @@
    "name": "Neem Comb - Dual Tooth",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 81.34114900732897,
-   "metric_last": 80.32900525641622
+   "metric_last": 83.12178842412116
   },
   "revenue|Amazon|HR-HE-RA2H-85": {
    "tab": "revenue",
@@ -2287,11 +2287,11 @@
    "name": "HUFA Pigment Indigo Powder - 85g + Henna Paste - Pack of 2",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 84.43159766961647,
-   "metric_last": 82.4319148737418
+   "metric_last": 80.97535313800579
   },
   "revenue|Amazon|BC-SM-CID-120": {
    "tab": "revenue",
@@ -2323,11 +2323,11 @@
    "name": "Henna Paste x 2 + Post-Henna Oil",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 3.1173383583973964,
-   "metric_last": 3.238989916658631
+   "metric_last": 3.347265705386274
   },
   "ads|Amazon|HR-HE-RA3-250": {
    "tab": "ads",
@@ -2335,11 +2335,11 @@
    "name": "Henna Paste - Pack of 3",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 8.483552164210913,
-   "metric_last": 9.234984888925284
+   "metric_last": 9.397471307225873
   },
   "ads|Amazon|HR-SHO-HA-100": {
    "tab": "ads",
@@ -2383,11 +2383,11 @@
    "name": "Trileaf Rosemary Shampoo - 250g - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 61.79648443799387,
-   "metric_last": 66.7089985486212
+   "metric_last": 62.936085577595016
   },
   "revenue|Flipkart|FC-FW-BNGL2-100": {
    "tab": "revenue",
@@ -2395,11 +2395,11 @@
    "name": "Bitter Neem Gel Face Wash - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 68.28516079855702,
-   "metric_last": 65.69680544136467
+   "metric_last": 67.83437570069275
   },
   "revenue|Myntra|HR-HE-RA2H-85": {
    "tab": "revenue",
@@ -2407,11 +2407,11 @@
    "name": "HUFA Pigment Indigo Powder - 85g + Henna Paste - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 37.797005448083645,
-   "metric_last": 36.44711240416347
+   "metric_last": 45.356406553225256
   },
   "discount|Myntra|HR-SH-HB-650": {
    "tab": "discount",
@@ -2419,11 +2419,11 @@
    "name": "Hibiscus Shampoo - 650 ml",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 16.5,
-   "metric_last": 15.7
+   "metric_last": 15.6
   },
   "discount|Myntra|HR-SH-TR-250": {
    "tab": "discount",
@@ -2431,11 +2431,11 @@
    "name": "Trileaf Rosemary Shampoo - 250g",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 10.6,
-   "metric_last": 10.4
+   "metric_last": 10.2
   },
   "discount|Myntra|HR-HIP-IP-85": {
    "tab": "discount",
@@ -2443,9 +2443,9 @@
    "name": "HUFA Pigment Indigo Powder - 85g",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 19.7,
    "metric_last": 19.7
   },
@@ -2491,11 +2491,11 @@
    "name": "4 Butter Hand Malai - Single Pack",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 1.3706878681432115,
-   "metric_last": 1.242433684201189
+   "metric_last": 1.171902743909657
   },
   "ads|Nykaa|FC-FL-GU-100": {
    "tab": "ads",
@@ -2503,11 +2503,11 @@
    "name": "Pure Gulab Jal - Single Pack",
    "sev": "warning",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 2.735138387484958,
-   "metric_last": 2.6755329746961545
+   "metric_last": 2.6415897157342023
   },
   "ads|Nykaa|EC-UE-PN-009": {
    "tab": "ads",
@@ -2539,9 +2539,9 @@
    "name": "Netraa Cream - UnderEye Vit-E Cream",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 0.0,
    "metric_last": 0.0
   },
@@ -2551,11 +2551,11 @@
    "name": "Pure Gulab Jal - Single Pack",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 10.010994708220778,
-   "metric_last": 10.979184924053715
+   "metric_last": 9.88126642891679
   },
   "revenue|First Cry|BA-BML-AD-200": {
    "tab": "revenue",
@@ -2563,9 +2563,9 @@
    "name": "Baby Malai Lotion Almond & Dates",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 0.0,
    "metric_last": 0.0
   },
@@ -2587,9 +2587,9 @@
    "name": "Brahmi Summer Baby Scalp Oil - 110 ml",
    "sev": "critical",
    "first_raised": "2026-12-08",
-   "last_actioned": "2026-12-11",
+   "last_actioned": "2026-12-14",
    "status_today": "followup",
-   "times_raised": 2,
+   "times_raised": 3,
    "metric_at_raise": 0.0,
    "metric_last": 0.0
   },
@@ -2671,11 +2671,11 @@
    "name": "Brahmi Winter Baby Scalp Oil - 110 ml",
    "sev": "warning",
    "first_raised": "2026-12-09",
-   "last_actioned": "2026-12-09",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 83.38106877229126,
-   "metric_last": 83.38106877229126
+   "metric_last": 82.71348895026138
   },
   "ads|Amazon|CB-RA2-RRT-03": {
    "tab": "ads",
@@ -2719,9 +2719,9 @@
    "name": "Henna Paste - Pack of 3",
    "sev": "warning",
    "first_raised": "2026-12-09",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 3,
+   "times_raised": 4,
    "metric_at_raise": 84.26690664975685,
    "metric_last": 74.26423439042435
   },
@@ -2827,11 +2827,11 @@
    "name": "Trileaf Rosemary Shampoo - 250g - Pack of 2",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 53.74272769377303,
-   "metric_last": 53.74272769377303
+   "metric_last": 47.77131353145232
   },
   "revenue|Myntra|HR-SHO-TL-100": {
    "tab": "revenue",
@@ -2839,9 +2839,9 @@
    "name": "Crushed Tri-Leaf Summer Hair Oil - 100 ml",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-13",
+   "last_actioned": "2026-12-14",
    "status_today": "escalated",
-   "times_raised": 3,
+   "times_raised": 4,
    "metric_at_raise": 75.38231750028383,
    "metric_last": 62.250016346796855
   },
@@ -2851,9 +2851,9 @@
    "name": "Neem Comb - Shampoo Small",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 13.9,
    "metric_last": 13.9
   },
@@ -2863,9 +2863,9 @@
    "name": "Five Oil Hibiscus Conditioner - 150g",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 13.9,
    "metric_last": 13.9
   },
@@ -2875,11 +2875,11 @@
    "name": "Brahmi Winter Baby Scalp Oil - 110 ml",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 1.390881731088205,
-   "metric_last": 1.390881731088205
+   "metric_last": 1.385604700750606
   },
   "ads|Nykaa|BC-CP-SE-200": {
    "tab": "ads",
@@ -2887,11 +2887,11 @@
    "name": "Sesame Oil - 200 ml",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 2.976555241465199,
-   "metric_last": 2.976555241465199
+   "metric_last": 2.992254231484652
   },
   "ads|Nykaa|HR-SHO-HA-200": {
    "tab": "ads",
@@ -2899,11 +2899,11 @@
    "name": "Hibiscus Amla Summer Hair Oil - 200 ml",
    "sev": "warning",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 1.8954954283905328,
-   "metric_last": 1.8954954283905328
+   "metric_last": 1.8618538173310049
   },
   "revenue|First Cry|BA-PBO-AL-200": {
    "tab": "revenue",
@@ -2911,11 +2911,11 @@
    "name": "Pure Almond Baby Oil - 200 ml",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 36.1328125,
-   "metric_last": 36.1328125
+   "metric_last": 35.02103365384615
   },
   "ads|First Cry|BA-PBO-OL-100": {
    "tab": "ads",
@@ -2923,11 +2923,11 @@
    "name": "Pure Olive Baby Oil - 100 ml",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 1.3134730860484871,
-   "metric_last": 1.3134730860484871
+   "metric_last": 1.334453720573972
   },
   "discount|Snapdeal|HR-SH-HB-250": {
    "tab": "discount",
@@ -2935,11 +2935,11 @@
    "name": "Five Oil Hibiscus Shampoo - 250g",
    "sev": "critical",
    "first_raised": "2026-12-11",
-   "last_actioned": "2026-12-11",
-   "status_today": "new",
-   "times_raised": 1,
+   "last_actioned": "2026-12-14",
+   "status_today": "followup",
+   "times_raised": 2,
    "metric_at_raise": 12.4,
-   "metric_last": 12.4
+   "metric_last": 12.7
   },
   "revenue|Amazon|FC-FL-GU3-100": {
    "tab": "revenue",
@@ -3036,7 +3036,19 @@
    "times_raised": 1,
    "metric_at_raise": 16.5,
    "metric_last": 16.5
+  },
+  "revenue|Big Basket|BL-HR-NJ-RJ-200": {
+   "tab": "revenue",
+   "platform": "Big Basket",
+   "name": "Rosemary Jal 200ml - QC",
+   "sev": "warning",
+   "first_raised": "2026-12-14",
+   "last_actioned": "2026-12-14",
+   "status_today": "new",
+   "times_raised": 1,
+   "metric_at_raise": 81.7781072379101,
+   "metric_last": 81.7781072379101
   }
  },
- "last_sent": "2026-12-13"
+ "last_sent": "2026-12-14"
 }
