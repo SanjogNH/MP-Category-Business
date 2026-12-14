@@ -47,7 +47,30 @@
     "ad_spend_as_pct_of_sales": "2.6%",
     "platform_ad_spend_as_pct_of_sales": "7.8%"
    },
-   "text": "Henna on Blinkit did ₹20.4 L against a ₹24.9 L target (82.1%, gap −₹4.5 L), −13.5% vs the previous week. What is driving the gap?"
+   "text": "Henna on Blinkit did ₹20.4 L against a ₹24.9 L target (82.1%, gap −₹4.5 L), −13.5% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "4 Dec – 9 Dec",
+    "week_revenue": "₹17.9 L",
+    "week_target": "₹21.3 L",
+    "attainment": "84.0%",
+    "gap": "−₹3.4 L",
+    "vs_previous_week": "−6.9%",
+    "ad_spend": "₹47,062",
+    "roas": "9.64",
+    "roas_previous_week": "9.28",
+    "discount": "6.2%",
+    "guideline": "3.5%",
+    "discount_vs_guideline": "+2.7 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 - QC (−₹3.6 L); Root Touch Up Pack of 2 - QC (₹18,936)",
+    "ad_plan_for_the_days": "₹41,244",
+    "spend_vs_ad_plan": "114%",
+    "ad_spend_as_pct_of_sales": "2.6%",
+    "platform_ad_spend_as_pct_of_sales": "9.1%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -73,7 +96,30 @@
     "ad_spend_as_pct_of_sales": "43.9%",
     "platform_ad_spend_as_pct_of_sales": "7.8%"
    },
-   "text": "Soap on Blinkit did ₹2.0 L against a ₹5.6 L target (35.0%, gap −₹3.7 L), −3.5% vs the previous week. What is driving the gap?"
+   "text": "Soap on Blinkit did ₹2.0 L against a ₹5.6 L target (35.0%, gap −₹3.7 L), −3.5% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "4 Dec – 9 Dec",
+    "week_revenue": "₹1.7 L",
+    "week_target": "₹4.8 L",
+    "attainment": "36.2%",
+    "gap": "−₹3.1 L",
+    "vs_previous_week": "+5.6%",
+    "ad_spend": "₹77,617",
+    "roas": "6.35",
+    "roas_previous_week": "9.70",
+    "discount": "5.7%",
+    "guideline": "17.7%",
+    "discount_vs_guideline": "−12.0 pp",
+    "sku_drivers": "Himalayan Lavender 125g - Pack of 2 - QC (−₹1.8 L); Tomato Basil Soap 125g Pack of 2 - QC (−₹1.3 L)",
+    "ad_plan_for_the_days": "₹2.4 L",
+    "spend_vs_ad_plan": "32%",
+    "ad_spend_as_pct_of_sales": "44.5%",
+    "platform_ad_spend_as_pct_of_sales": "9.1%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -99,7 +145,30 @@
     "ad_spend_as_pct_of_sales": "26.2%",
     "platform_ad_spend_as_pct_of_sales": "7.8%"
    },
-   "text": "Lepa on Blinkit did ₹2.6 L against a ₹4.2 L target (63.1%, gap −₹1.5 L), +4.6% vs the previous week. What is driving the gap?"
+   "text": "Lepa on Blinkit did ₹2.6 L against a ₹4.2 L target (63.1%, gap −₹1.5 L), +4.6% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "4 Dec – 9 Dec",
+    "week_revenue": "₹2.4 L",
+    "week_target": "₹3.6 L",
+    "attainment": "67.9%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "+14.2%",
+    "ad_spend": "₹59,896",
+    "roas": "8.64",
+    "roas_previous_week": "13.16",
+    "discount": "3.9%",
+    "guideline": "3.7%",
+    "discount_vs_guideline": "+0.1 pp",
+    "sku_drivers": "Chandan Nagakesar - QC (−₹71,827); Tamarind Kasturi - QC (−₹39,527)",
+    "ad_plan_for_the_days": "₹57,887",
+    "spend_vs_ad_plan": "103%",
+    "ad_spend_as_pct_of_sales": "24.6%",
+    "platform_ad_spend_as_pct_of_sales": "9.1%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -126,7 +195,30 @@
     "platform_ad_spend_as_pct_of_sales": "30.4%",
     "why_flagged": "over ad plan, high spend for the sales"
    },
-   "text": "Soap on Zepto is at 104.4% of target on ₹1.7 L of ad spend (127% of the ad plan; ads at 92.9% of sales vs 30.4% for Zepto overall; ROAS 0.98 vs 1.16 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Soap on Zepto is at 104.4% of target on ₹1.7 L of ad spend (127% of the ad plan; ads at 92.9% of sales vs 30.4% for Zepto overall; ROAS 0.98 vs 1.16 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "5 Dec – 10 Dec",
+    "week_revenue": "₹1.5 L",
+    "week_target": "₹1.5 L",
+    "attainment": "98.4%",
+    "gap": "−₹2,426",
+    "vs_previous_week": "+2.4%",
+    "ad_spend": "₹1.4 L",
+    "roas": "0.93",
+    "roas_previous_week": "1.10",
+    "discount": "4.4%",
+    "guideline": "10.1%",
+    "discount_vs_guideline": "−5.7 pp",
+    "sku_drivers": "Tomato Basil Soap 125g Pack of 2 - QC (−₹7,731); Healing Turmeric & Oats - QC (−₹553)",
+    "ad_plan_for_the_days": "₹1.0 L",
+    "spend_vs_ad_plan": "139%",
+    "ad_spend_as_pct_of_sales": "94.7%",
+    "platform_ad_spend_as_pct_of_sales": "31.7%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -153,7 +245,30 @@
     "platform_ad_spend_as_pct_of_sales": "30.4%",
     "why_flagged": "high spend for the sales"
    },
-   "text": "Lepa on Zepto is at 135.0% of target on ₹83,223 of ad spend (111% of the ad plan; ads at 140.3% of sales vs 30.4% for Zepto overall; ROAS 0.70 vs 0.73 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Lepa on Zepto is at 135.0% of target on ₹83,223 of ad spend (111% of the ad plan; ads at 140.3% of sales vs 30.4% for Zepto overall; ROAS 0.70 vs 0.73 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "5 Dec – 10 Dec",
+    "week_revenue": "₹63,496",
+    "week_target": "₹37,648",
+    "attainment": "168.7%",
+    "gap": "₹25,848",
+    "vs_previous_week": "+53.2%",
+    "ad_spend": "₹83,644",
+    "roas": "0.73",
+    "roas_previous_week": "0.74",
+    "discount": "2.3%",
+    "guideline": "3.3%",
+    "discount_vs_guideline": "−1.0 pp",
+    "sku_drivers": "Tamarind Kasturi - QC (₹4,027); Chandan Nagakesar - QC (₹21,821)",
+    "ad_plan_for_the_days": "₹56,459",
+    "spend_vs_ad_plan": "148%",
+    "ad_spend_as_pct_of_sales": "131.7%",
+    "platform_ad_spend_as_pct_of_sales": "31.7%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -179,7 +294,30 @@
     "ad_spend_as_pct_of_sales": "4.4%",
     "platform_ad_spend_as_pct_of_sales": "7.8%"
    },
-   "text": "Loofah on Blinkit ran a 19.0% discount against a 4.9% guideline (+14.1 pp). Why, and what is it buying us in volume?"
+   "text": "Loofah on Blinkit ran a 19.0% discount against a 4.9% guideline (+14.1 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "4 Dec – 9 Dec",
+    "week_revenue": "₹3.2 L",
+    "week_target": "₹3.3 L",
+    "attainment": "96.6%",
+    "gap": "−₹11,043",
+    "vs_previous_week": "−13.8%",
+    "ad_spend": "₹15,538",
+    "roas": "5.84",
+    "roas_previous_week": "4.98",
+    "discount": "19.0%",
+    "guideline": "4.9%",
+    "discount_vs_guideline": "+14.1 pp",
+    "sku_drivers": "Sun Dried Loofah - Pack of 2 - QC (−₹11,043)",
+    "ad_plan_for_the_days": "₹33,833",
+    "spend_vs_ad_plan": "46%",
+    "ad_spend_as_pct_of_sales": "4.9%",
+    "platform_ad_spend_as_pct_of_sales": "9.1%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -228,5 +366,13 @@
   }
  ],
  "reminder_sent": "2026-12-11T16:01:19.278297+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-14T10:01:25.689311+05:30",
+ "replies": [
+  {
+   "from": "garima.garg@nathabit.in",
+   "date": "Fri, 11 Dec 2026 02:31:31 -0800",
+   "text": "Hi,\n\nI'm on personal leave till 13th December.\n\nFor any ongoing discussions, please reach out to arman@nathabit.in\nFor escalations: sanjog@nathabit.in\n\nBest,\nGarima Garg",
+   "full": "Hi,\r\n\r\nI'm on personal leave till 13th December.\r\n\r\nFor any ongoing discussions, please reach out to arman@nathabit.in\r\nFor escalations: sanjog@nathabit.in\r\n\r\nBest,\r\nGarima Garg\r\n"
+  }
+ ]
 }
