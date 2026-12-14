@@ -39,7 +39,30 @@
     "ad_spend_as_pct_of_sales": "7.3%",
     "platform_ad_spend_as_pct_of_sales": "9.4%"
    },
-   "text": "Comb on Amazon did ₹4.3 L against a ₹5.2 L target (82.5%, gap −₹91,342), −0.8% vs the previous week. What is driving the gap?"
+   "text": "Comb on Amazon did ₹4.3 L against a ₹5.2 L target (82.5%, gap −₹91,342), −0.8% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "3 Dec – 9 Dec",
+    "week_revenue": "₹4.4 L",
+    "week_target": "₹5.2 L",
+    "attainment": "85.3%",
+    "gap": "−₹76,762",
+    "vs_previous_week": "+3.9%",
+    "ad_spend": "₹43,617",
+    "roas": "2.82",
+    "roas_previous_week": "5.99",
+    "discount": "28.8%",
+    "guideline": "16.1%",
+    "discount_vs_guideline": "+12.8 pp",
+    "sku_drivers": "Neem Comb - Dual Tooth (−₹44,857); Neem Comb - Wide Tooth (−₹16,109)",
+    "ad_plan_for_the_days": "₹74,193",
+    "spend_vs_ad_plan": "59%",
+    "ad_spend_as_pct_of_sales": "9.8%",
+    "platform_ad_spend_as_pct_of_sales": "10.2%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -65,7 +88,30 @@
     "ad_spend_as_pct_of_sales": "184.0%",
     "platform_ad_spend_as_pct_of_sales": "9.4%"
    },
-   "text": "Flora Jal on Amazon did ₹13,623 against a ₹82,417 target (16.5%, gap −₹68,794), +14.2% vs the previous week. What is driving the gap?"
+   "text": "Flora Jal on Amazon did ₹13,623 against a ₹82,417 target (16.5%, gap −₹68,794), +14.2% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "3 Dec – 9 Dec",
+    "week_revenue": "₹13,746",
+    "week_target": "₹82,417",
+    "attainment": "16.7%",
+    "gap": "−₹68,671",
+    "vs_previous_week": "+19.5%",
+    "ad_spend": "₹27,794",
+    "roas": "1.87",
+    "roas_previous_week": "2.58",
+    "discount": "30.8%",
+    "guideline": "15.7%",
+    "discount_vs_guideline": "+15.1 pp",
+    "sku_drivers": "Pure Gulab Jal - Single Pack (−₹63,154); Pure Gulab Jal - Pack of 3 (−₹8,560)",
+    "ad_plan_for_the_days": "₹17,626",
+    "spend_vs_ad_plan": "158%",
+    "ad_spend_as_pct_of_sales": "202.2%",
+    "platform_ad_spend_as_pct_of_sales": "10.2%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -91,7 +137,30 @@
     "ad_spend_as_pct_of_sales": "9.4%",
     "platform_ad_spend_as_pct_of_sales": "9.4%"
    },
-   "text": "Lip Butter on Amazon did ₹86,757 against a ₹1.5 L target (58.3%, gap −₹62,154), −19.2% vs the previous week. What is driving the gap?"
+   "text": "Lip Butter on Amazon did ₹86,757 against a ₹1.5 L target (58.3%, gap −₹62,154), −19.2% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "3 Dec – 9 Dec",
+    "week_revenue": "₹96,830",
+    "week_target": "₹1.5 L",
+    "attainment": "65.0%",
+    "gap": "−₹52,081",
+    "vs_previous_week": "−5.8%",
+    "ad_spend": "₹8,927",
+    "roas": "3.31",
+    "roas_previous_week": "5.29",
+    "discount": "32.7%",
+    "guideline": "15.8%",
+    "discount_vs_guideline": "+16.9 pp",
+    "sku_drivers": "Beetroot Crush Lip Butter (−₹54,461); Pomegranate Rose Lip Butter (−₹2,128)",
+    "ad_plan_for_the_days": "₹14,369",
+    "spend_vs_ad_plan": "62%",
+    "ad_spend_as_pct_of_sales": "9.2%",
+    "platform_ad_spend_as_pct_of_sales": "10.2%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -118,7 +187,30 @@
     "platform_ad_spend_as_pct_of_sales": "9.4%",
     "why_flagged": "over ad plan, high spend for the sales, ROAS falling"
    },
-   "text": "Shampoo Combo on Amazon is at 124.9% of target on ₹1.4 L of ad spend (252% of the ad plan; ads at 23.9% of sales vs 9.4% for Amazon overall; ROAS 3.90 vs 5.59 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Shampoo Combo on Amazon is at 124.9% of target on ₹1.4 L of ad spend (252% of the ad plan; ads at 23.9% of sales vs 9.4% for Amazon overall; ROAS 3.90 vs 5.59 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "3 Dec – 9 Dec",
+    "week_revenue": "₹5.7 L",
+    "week_target": "₹4.6 L",
+    "attainment": "122.7%",
+    "gap": "₹1.1 L",
+    "vs_previous_week": "+1.3%",
+    "ad_spend": "₹1.4 L",
+    "roas": "3.87",
+    "roas_previous_week": "5.41",
+    "discount": "30.3%",
+    "guideline": "20.4%",
+    "discount_vs_guideline": "+9.9 pp",
+    "sku_drivers": "Neem Beracyl Shampoo + Neem Green Tea Conditioner (₹147); Curry Cider Shampoo - 250g + Curry Cider Conditioner - 150g (₹2,657)",
+    "ad_plan_for_the_days": "₹54,941",
+    "spend_vs_ad_plan": "257%",
+    "ad_spend_as_pct_of_sales": "24.9%",
+    "platform_ad_spend_as_pct_of_sales": "10.2%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -144,7 +236,30 @@
     "ad_spend_as_pct_of_sales": "4.2%",
     "platform_ad_spend_as_pct_of_sales": "9.4%"
    },
-   "text": "Henna on Amazon ran a 27.5% discount against a 16.1% guideline (+11.4 pp). Why, and what is it buying us in volume?"
+   "text": "Henna on Amazon ran a 27.5% discount against a 16.1% guideline (+11.4 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "3 Dec – 9 Dec",
+    "week_revenue": "₹13.6 L",
+    "week_target": "₹13.2 L",
+    "attainment": "102.8%",
+    "gap": "₹37,214",
+    "vs_previous_week": "+7.5%",
+    "ad_spend": "₹62,500",
+    "roas": "6.01",
+    "roas_previous_week": "7.68",
+    "discount": "28.2%",
+    "guideline": "16.1%",
+    "discount_vs_guideline": "+12.1 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹55,641); Henna Touch-Up Paste  - Pack of 2 (₹6,168)",
+    "ad_plan_for_the_days": "₹62,736",
+    "spend_vs_ad_plan": "100%",
+    "ad_spend_as_pct_of_sales": "4.6%",
+    "platform_ad_spend_as_pct_of_sales": "10.2%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -170,7 +285,30 @@
     "ad_spend_as_pct_of_sales": "4.9%",
     "platform_ad_spend_as_pct_of_sales": "9.4%"
    },
-   "text": "Shampoo on Amazon ran a 31.2% discount against a 19.3% guideline (+11.9 pp). Why, and what is it buying us in volume?"
+   "text": "Shampoo on Amazon ran a 31.2% discount against a 19.3% guideline (+11.9 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "3 Dec – 9 Dec",
+    "week_revenue": "₹9.7 L",
+    "week_target": "₹9.1 L",
+    "attainment": "105.9%",
+    "gap": "₹54,389",
+    "vs_previous_week": "+7.8%",
+    "ad_spend": "₹46,783",
+    "roas": "2.55",
+    "roas_previous_week": "2.33",
+    "discount": "31.2%",
+    "guideline": "19.2%",
+    "discount_vs_guideline": "+12.0 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - 250g - Pack of 2 (−₹29,441); Neem Beracyl Dandruff Shampoo - 250g (−₹18,783)",
+    "ad_plan_for_the_days": "₹27,138",
+    "spend_vs_ad_plan": "172%",
+    "ad_spend_as_pct_of_sales": "4.8%",
+    "platform_ad_spend_as_pct_of_sales": "10.2%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -193,5 +331,13 @@
   }
  ],
  "reminder_sent": "2026-12-12T09:39:08.163231+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-15T04:08:07.771053+05:30",
+ "replies": [
+  {
+   "from": "poushali@nathabit.in",
+   "date": "Tue, 15 Dec 2026 00:59:43 +0530",
+   "text": "Hi,\n\nQ1. Comb\nReason: Comb is selling ~₹61K a day against the ~₹74K needed. Dual Tooth is\nthe biggest gap (78% of target, −₹55K). Visitors to Comb pages are ~10%\nbelow mid-November while conversion holds at ~17%.\nAction: Rebuild traffic – ads are back on since 7 Dec, and we'll check\nsearch rank and listings for Dual Tooth and Bounce.\n\nQ2. Flora Jal\nWe don't receive Flora Jal data in Vendor Central. It's a data-related\nissue.\n\nQ3. Lip Butter\nReason: Beetroot Crush is almost the whole gap – 202 units vs ~440 needed\n(−₹59K). Amazon ASP all week was at ₹234, vs ₹195 on Nykaa. Since Nykaa's\nprice cut in late November, Amazon's share of Beetroot Crush units has\ndropped from ~31% to ~18%.\nAction: Discounts have been removed since 10th; we should see an uplift.\n\nQ4. Shampoo Combo\nReason: The extra spend isn't earning its keep. Spend rose ~₹45K vs last\nweek, almost all on branded ads.\nAction: Bring branded spend back to last week's ~₹50–55K and trim weak\ngeneric ads. This saves ~₹40–45K a week with little risk to sales.\n\nQ5. Henna\nReason: Henna Paste Pack of 2 was cut again this week, from ₹334 to ₹307\n(27% off vs a 15.2% guideline). It isn't worth it: the cut gave away ~₹86K\nfor ~₹59K of extra sales, and Henna was already at 104% of target.\nAction: Take Pack of 2 back toward the guideline (~₹355)\n\nQ6. Shampoo\nReason: Shampoo prices have dropped three weeks in a row (avg ₹363 → ₹324;\n31% off vs a 19% guideline). It sold 462 more units, but Shampoo is already\nat 144% of target, so this volume isn't needed – and this week's cut alone\ngave away ~₹68K.\nAction: Take Hibiscus and Trileaf Rosemary back toward the guideline",
+   "full": "Hi,\nQ1. Comb\nReason: Comb is selling ~₹61K a day against the ~₹74K needed. Dual Tooth is the biggest gap (78% of target, −₹55K). Visitors to Comb pages are ~10% below mid-November while conversion holds at ~17%.\nAction: Rebuild traffic – ads are back on since 7 Dec, and we'll check search rank and listings for Dual Tooth and Bounce. \nQ2. Flora Jal\nWe don't receive Flora Jal data in Vendor Central. It's a data-related issue.\nQ3. Lip Butter\nReason: Beetroot Crush is almost the whole gap – 202 units vs ~440 needed (−₹59K). Amazon ASP all week was at ₹234, vs ₹195 on Nykaa. Since Nykaa's price cut in late November, Amazon's share of Beetroot Crush units has dropped from ~31% to ~18%.\nAction: Discounts have been removed since 10th; we should see an uplift.\nQ4. Shampoo Combo\nReason: The extra spend isn't earning its keep. Spend rose ~₹45K vs last week, almost all on branded ads.\nAction: Bring branded spend back to last week's ~₹50–55K and trim weak generic ads. This saves ~₹40–45K a week with little risk to sales.\nQ5. Henna\nReason: Henna Paste Pack of 2 was cut again this week, from ₹334 to ₹307 (27% off vs a 15.2% guideline). It isn't worth it: the cut gave away ~₹86K for ~₹59K of extra sales, and Henna was already at 104% of target.\nAction: Take Pack of 2 back toward the guideline (~₹355)\nQ6. Shampoo\nReason: Shampoo prices have dropped three weeks in a row (avg ₹363 → ₹324; 31% off vs a 19% guideline). It sold 462 more units, but Shampoo is already at 144% of target, so this volume isn't needed – and this week's cut alone gave away ~₹68K.\nAction: Take Hibiscus and Trileaf Rosemary back toward the guideline \n On Fri, 11 Dec 2026 at 04:00, Sanjog < sanjog@nathabit.in > wrote:\n Hi Ketan,\n Ahead of our WBR on Tue 15 Dec at 3 pm , I’d like your view on the points below. Please reply to this email by Mon 14 Dec, 6 pm .\n 📅 Figures below are for 2 Dec – 8 Dec , the latest 7 days of data available for Amazon.\n For each question, please cover: (1) the reason , (2) the action you have taken or will take , and (3) when you expect it to show in the numbers . Short answers are fine; just keep the Q numbers. Please also fill in the business snapshot table at the end.\n Q1 | Comb on Amazon did ₹4.3 L against a ₹5.2 L target (82.5%, gap −₹91,342), −0.8% vs the previous week. What is driving the gap? | \n Q2 | Flora Jal on Amazon did ₹13,623 against a ₹82,417 target (16.5%, gap −₹68,794), +14.2% vs the previous week. What is driving the gap? | \n Q3 | Lip Butter on Amazon did ₹86,757 against a ₹1.5 L target (58.3%, gap −₹62,154), −19.2% vs the previous week. What is driving the gap? | \n Q4 | Shampoo Combo on Amazon is at 124.9% of target on ₹1.4 L of ad spend (252% of the ad plan; ads at 23.9% of sales vs 9.4% for Amazon overall; ROAS 3.90 vs 5.59 the week before). Is this spend earning its keep, or can some of it be pulled back? | \n Q5 | Henna on Amazon ran a 27.5% discount against a 16.1% guideline (+11.4 pp). Why, and what is it buying us in volume? | \n Q6 | Shampoo on Amazon ran a 31.2% discount against a 19.3% guideline (+11.9 pp). Why, and what is it buying us in volume? | \n Business snapshot · December 2026\n Please fill in the table below for December 2026 and include it in your reply (copy into your reply, or type into the quoted table). ₹ values in lakh.\n Amazon | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n SLA (%) | | | \n Source: Category Intelligence dashboard. Sales targets are the plan for these days, phased by day; ad targets are the sheet’s targets for the same days.\n Thanks,\nSanjog\n Prepared automatically from the dashboard on Sanjog’s behalf. Your reply goes to Sanjog."
+  }
+ ]
 }
