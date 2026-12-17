@@ -1,0 +1,196 @@
+{
+ "wbr": "2026-12-21",
+ "manager": "mayank",
+ "sent_at": "2026-12-17T11:01:16.002137+05:30",
+ "message_id": "<179748548106.2200.5277726116316628865@nathabit.in>",
+ "subject": "WBR prep · Mon 21 Dec 5 pm · Mayank [WBR-20261221-mayank]",
+ "query_window": [
+  "2026-12-09",
+  "2026-12-15"
+ ],
+ "query_windows": {
+  "Instamart": [
+   "2026-12-09",
+   "2026-12-15"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Instamart",
+   "facts": {
+    "week": "8 Dec – 15 Dec",
+    "week_revenue": "₹5.1 L",
+    "week_target": "₹6.8 L",
+    "attainment": "75.8%",
+    "gap": "−₹1.6 L",
+    "vs_previous_week": "−32.6%",
+    "ad_spend": "₹25,106",
+    "roas": "2.54",
+    "roas_previous_week": "2.07",
+    "discount": "7.2%",
+    "guideline": "3.5%",
+    "discount_vs_guideline": "+3.7 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 - QC (−₹1.6 L)",
+    "ad_plan_for_the_days": "₹42,456",
+    "spend_vs_ad_plan": "59%",
+    "ad_spend_as_pct_of_sales": "4.9%",
+    "platform_ad_spend_as_pct_of_sales": "16.9%"
+   },
+   "text": "Henna on Instamart did ₹5.1 L against a ₹6.8 L target (75.8%, gap −₹1.6 L), −32.6% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Shampoo",
+   "platform": "Instamart",
+   "facts": {
+    "week": "8 Dec – 15 Dec",
+    "week_revenue": "₹3.5 L",
+    "week_target": "₹4.8 L",
+    "attainment": "73.2%",
+    "gap": "−₹1.3 L",
+    "vs_previous_week": "−38.6%",
+    "ad_spend": "₹1.1 L",
+    "roas": "2.03",
+    "roas_previous_week": "1.53",
+    "discount": "7.2%",
+    "guideline": "8.4%",
+    "discount_vs_guideline": "−1.2 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - QC (−₹83,240); Trileaf Rosemary Shampoo - QC (−₹33,005)",
+    "ad_plan_for_the_days": "₹1.4 L",
+    "spend_vs_ad_plan": "81%",
+    "ad_spend_as_pct_of_sales": "31.7%",
+    "platform_ad_spend_as_pct_of_sales": "16.9%"
+   },
+   "text": "Shampoo on Instamart did ₹3.5 L against a ₹4.8 L target (73.2%, gap −₹1.3 L), −38.6% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Lepa",
+   "platform": "Instamart",
+   "facts": {
+    "week": "8 Dec – 15 Dec",
+    "week_revenue": "₹79,975",
+    "week_target": "₹1.9 L",
+    "attainment": "42.3%",
+    "gap": "−₹1.1 L",
+    "vs_previous_week": "−16.2%",
+    "ad_spend": "₹19,721",
+    "roas": "1.68",
+    "roas_previous_week": "1.86",
+    "discount": "5.3%",
+    "guideline": "3.4%",
+    "discount_vs_guideline": "+1.9 pp",
+    "sku_drivers": "Chandan Nagakesar - QC (−₹74,966); Tamarind Kasturi - QC (−₹34,251)",
+    "ad_plan_for_the_days": "₹35,330",
+    "spend_vs_ad_plan": "56%",
+    "ad_spend_as_pct_of_sales": "24.7%",
+    "platform_ad_spend_as_pct_of_sales": "16.9%"
+   },
+   "text": "Lepa on Instamart did ₹79,975 against a ₹1.9 L target (42.3%, gap −₹1.1 L), −16.2% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Soap",
+   "platform": "Instamart",
+   "facts": {
+    "week": "8 Dec – 15 Dec",
+    "week_revenue": "₹2.6 L",
+    "week_target": "₹3.3 L",
+    "attainment": "78.9%",
+    "gap": "−₹69,449",
+    "vs_previous_week": "−39.1%",
+    "ad_spend": "₹1.0 L",
+    "roas": "2.30",
+    "roas_previous_week": "2.01",
+    "discount": "12.5%",
+    "guideline": "4.7%",
+    "discount_vs_guideline": "+7.7 pp",
+    "sku_drivers": "Soothing Sandalwood - QC (−₹23,363); Healing Turmeric & Oats - QC (−₹19,533)",
+    "ad_plan_for_the_days": "₹87,021",
+    "spend_vs_ad_plan": "120%",
+    "ad_spend_as_pct_of_sales": "40.0%",
+    "platform_ad_spend_as_pct_of_sales": "16.9%",
+    "why_flagged": "high spend for the sales"
+   },
+   "text": "Soap on Instamart is at 78.9% of target on ₹1.0 L of ad spend (120% of the ad plan; ads at 40.0% of sales vs 16.9% for Instamart overall; ROAS 2.30 vs 2.01 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Dasabuti Hair Oil",
+   "platform": "Instamart",
+   "facts": {
+    "week": "8 Dec – 15 Dec",
+    "week_revenue": "₹1.6 L",
+    "week_target": "₹1.8 L",
+    "attainment": "87.0%",
+    "gap": "−₹23,770",
+    "vs_previous_week": "−2.5%",
+    "ad_spend": "₹25,700",
+    "roas": "2.56",
+    "roas_previous_week": "2.50",
+    "discount": "19.9%",
+    "guideline": "6.6%",
+    "discount_vs_guideline": "+13.3 pp",
+    "sku_drivers": "Hibiscus Amla Summer Hair Oil - 100 ml - QC (−₹25,958); Crushed Tri-Leaf Summer Hair Oil 100 ml - QC (−₹7,843)",
+    "ad_plan_for_the_days": "₹18,294",
+    "spend_vs_ad_plan": "140%",
+    "ad_spend_as_pct_of_sales": "16.2%",
+    "platform_ad_spend_as_pct_of_sales": "16.9%"
+   },
+   "text": "Dasabuti Hair Oil on Instamart ran a 19.9% discount against a 6.6% guideline (+13.3 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Indigo Powder",
+   "platform": "Instamart",
+   "facts": {
+    "week": "8 Dec – 15 Dec",
+    "week_revenue": "₹1.1 L",
+    "week_target": "₹1.3 L",
+    "attainment": "88.4%",
+    "gap": "−₹15,070",
+    "vs_previous_week": "−22.7%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "17.8%",
+    "guideline": "2.3%",
+    "discount_vs_guideline": "+15.5 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g - QC (−₹15,070)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "16.9%"
+   },
+   "text": "Indigo Powder on Instamart ran a 17.8% discount against a 2.3% guideline (+15.5 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179748548106.2200.5277726116316628865@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Instamart",
+   "plats": [
+    "Instamart"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

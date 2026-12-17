@@ -1,0 +1,196 @@
+{
+ "wbr": "2026-12-21",
+ "manager": "kush",
+ "sent_at": "2026-12-17T11:01:16.002137+05:30",
+ "message_id": "<179748548023.2200.10149880948035269574@nathabit.in>",
+ "subject": "WBR prep · Mon 21 Dec 4 pm · Kush [WBR-20261221-kush]",
+ "query_window": [
+  "2026-12-09",
+  "2026-12-15"
+ ],
+ "query_windows": {
+  "Nykaa": [
+   "2026-12-09",
+   "2026-12-15"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Skin Malai",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "9 Dec – 15 Dec",
+    "week_revenue": "₹90,945",
+    "week_target": "₹2.4 L",
+    "attainment": "37.5%",
+    "gap": "−₹1.5 L",
+    "vs_previous_week": "−47.8%",
+    "ad_spend": "₹13,586",
+    "roas": "1.09",
+    "roas_previous_week": "1.35",
+    "discount": "16.2%",
+    "guideline": "16.1%",
+    "discount_vs_guideline": "+0.1 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 200ml - Single Pack (−₹60,547); Double Cocoa Skin Malai - 120 ml - Single Pack (−₹60,116)",
+    "ad_plan_for_the_days": "₹36,305",
+    "spend_vs_ad_plan": "37%",
+    "ad_spend_as_pct_of_sales": "14.9%",
+    "platform_ad_spend_as_pct_of_sales": "8.4%"
+   },
+   "text": "Skin Malai on Nykaa did ₹90,945 against a ₹2.4 L target (37.5%, gap −₹1.5 L), −47.8% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "9 Dec – 15 Dec",
+    "week_revenue": "₹2.4 L",
+    "week_target": "₹3.6 L",
+    "attainment": "65.5%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "−50.8%",
+    "ad_spend": "₹19,434",
+    "roas": "3.35",
+    "roas_previous_week": "3.06",
+    "discount": "14.0%",
+    "guideline": "15.0%",
+    "discount_vs_guideline": "−1.0 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹70,469); Henna Paste - Pack of 3 (−₹30,845)",
+    "ad_plan_for_the_days": "₹34,446",
+    "spend_vs_ad_plan": "56%",
+    "ad_spend_as_pct_of_sales": "8.2%",
+    "platform_ad_spend_as_pct_of_sales": "8.4%"
+   },
+   "text": "Henna on Nykaa did ₹2.4 L against a ₹3.6 L target (65.5%, gap −₹1.2 L), −50.8% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Malai Lotion",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "9 Dec – 15 Dec",
+    "week_revenue": "₹17,576",
+    "week_target": "₹1.2 L",
+    "attainment": "14.4%",
+    "gap": "−₹1.0 L",
+    "vs_previous_week": "−64.7%",
+    "ad_spend": "₹1,087",
+    "roas": "0.38",
+    "roas_previous_week": "1.07",
+    "discount": "19.6%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "+4.3 pp",
+    "sku_drivers": "Fig Rose Malai Lotion (−₹67,365); Multi-Nut Malai Lotion (−₹19,322)",
+    "ad_plan_for_the_days": "₹19,141",
+    "spend_vs_ad_plan": "6%",
+    "ad_spend_as_pct_of_sales": "6.2%",
+    "platform_ad_spend_as_pct_of_sales": "8.4%"
+   },
+   "text": "Malai Lotion on Nykaa did ₹17,576 against a ₹1.2 L target (14.4%, gap −₹1.0 L), −64.7% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Facial Oil",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "9 Dec – 15 Dec",
+    "week_revenue": "₹1.8 L",
+    "week_target": "₹2.2 L",
+    "attainment": "82.6%",
+    "gap": "−₹38,096",
+    "vs_previous_week": "−47.9%",
+    "ad_spend": "₹25,128",
+    "roas": "1.69",
+    "roas_previous_week": "1.98",
+    "discount": "19.0%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+3.8 pp",
+    "sku_drivers": "Saffron Tuberose Mukhalaya 30 ml (−₹19,076); Turmeric Rosehip Mukhalaya 15 ml (−₹9,386)",
+    "ad_plan_for_the_days": "₹15,933",
+    "spend_vs_ad_plan": "158%",
+    "ad_spend_as_pct_of_sales": "13.9%",
+    "platform_ad_spend_as_pct_of_sales": "8.4%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Facial Oil on Nykaa is at 82.6% of target on ₹25,128 of ad spend (158% of the ad plan; ads at 13.9% of sales vs 8.4% for Nykaa overall; ROAS 1.69 vs 1.98 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Comb",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "9 Dec – 15 Dec",
+    "week_revenue": "₹1.5 L",
+    "week_target": "₹1.9 L",
+    "attainment": "80.0%",
+    "gap": "−₹37,601",
+    "vs_previous_week": "−54.3%",
+    "ad_spend": "₹19,080",
+    "roas": "1.38",
+    "roas_previous_week": "1.96",
+    "discount": "21.3%",
+    "guideline": "15.9%",
+    "discount_vs_guideline": "+5.4 pp",
+    "sku_drivers": "Neem Comb - Fine Tooth (−₹14,842); Neem Comb - Shampoo Small (−₹8,229)",
+    "ad_plan_for_the_days": "₹12,498",
+    "spend_vs_ad_plan": "153%",
+    "ad_spend_as_pct_of_sales": "12.7%",
+    "platform_ad_spend_as_pct_of_sales": "8.4%"
+   },
+   "text": "Comb on Nykaa ran a 21.3% discount against a 15.9% guideline (+5.4 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Hair Balm",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "9 Dec – 15 Dec",
+    "week_revenue": "₹88,319",
+    "week_target": "₹75,668",
+    "attainment": "116.7%",
+    "gap": "₹12,651",
+    "vs_previous_week": "−13.9%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "22.8%",
+    "guideline": "17.6%",
+    "discount_vs_guideline": "+5.1 pp",
+    "sku_drivers": "Almond Marula Hair Balm (−₹2,854); Hibiscus Blackseed Hair Balm (−₹2,850)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "8.4%"
+   },
+   "text": "Hair Balm on Nykaa ran a 22.8% discount against a 17.6% guideline (+5.1 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179748548023.2200.10149880948035269574@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Nykaa",
+   "plats": [
+    "Nykaa"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

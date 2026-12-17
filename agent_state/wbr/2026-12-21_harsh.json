@@ -1,0 +1,213 @@
+{
+ "wbr": "2026-12-21",
+ "manager": "harsh",
+ "sent_at": "2026-12-17T11:01:16.002137+05:30",
+ "message_id": "<179748547838.2200.8951597660903863189@nathabit.in>",
+ "subject": "WBR prep · Mon 21 Dec 12:30 pm · Harsh [WBR-20261221-harsh]",
+ "query_window": [
+  "2026-12-10",
+  "2026-12-16"
+ ],
+ "query_windows": {
+  "Cred": [
+   "2026-12-10",
+   "2026-12-16"
+  ],
+  "First Cry": [
+   "2026-12-10",
+   "2026-12-16"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Shampoo",
+   "platform": "First Cry",
+   "facts": {
+    "week": "10 Dec – 16 Dec",
+    "week_revenue": "₹85,499",
+    "week_target": "₹3.2 L",
+    "attainment": "26.9%",
+    "gap": "−₹2.3 L",
+    "vs_previous_week": "+13.0%",
+    "ad_spend": "₹17,483",
+    "roas": "1.94",
+    "roas_previous_week": "2.08",
+    "discount": "16.2%",
+    "guideline": "16.8%",
+    "discount_vs_guideline": "−0.6 pp",
+    "sku_drivers": "Neem Beracyl Dandruff Shampoo - 250g (−₹1.2 L); Trileaf Rosemary Shampoo - 250g (−₹60,860)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "20.4%",
+    "platform_ad_spend_as_pct_of_sales": "20.0%"
+   },
+   "text": "Shampoo on First Cry did ₹85,499 against a ₹3.2 L target (26.9%, gap −₹2.3 L), +13.0% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Lip Butter Combo",
+   "platform": "Cred",
+   "facts": {
+    "week": "10 Dec – 16 Dec",
+    "week_revenue": "₹0",
+    "week_target": "₹1.8 L",
+    "attainment": "0.0%",
+    "gap": "−₹1.8 L",
+    "vs_previous_week": "–",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "–",
+    "guideline": "–",
+    "discount_vs_guideline": "–",
+    "sku_drivers": "Beetroot Crush Lip Butter + Beetroot Rose Lip Mura (−₹1.8 L)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "–",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "text": "Lip Butter Combo on Cred did ₹0 against a ₹1.8 L target (0.0%, gap −₹1.8 L), – vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Soap",
+   "platform": "Cred",
+   "facts": {
+    "week": "10 Dec – 16 Dec",
+    "week_revenue": "₹90,646",
+    "week_target": "₹2.3 L",
+    "attainment": "40.0%",
+    "gap": "−₹1.4 L",
+    "vs_previous_week": "−74.4%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "62.8%",
+    "guideline": "27.4%",
+    "discount_vs_guideline": "+35.4 pp",
+    "sku_drivers": "Lavender Bloom Soap 90g - Pack of 3 - Cred (−₹1.4 L); Sandalwood Soap - Pack of 2 (−₹13,121)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "text": "Soap on Cred did ₹90,646 against a ₹2.3 L target (40.0%, gap −₹1.4 L), −74.4% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Baby Malai Lotion",
+   "platform": "First Cry",
+   "facts": {
+    "week": "10 Dec – 16 Dec",
+    "week_revenue": "₹34,118",
+    "week_target": "₹94,199",
+    "attainment": "36.2%",
+    "gap": "−₹60,081",
+    "vs_previous_week": "+104.7%",
+    "ad_spend": "₹29,509",
+    "roas": "1.67",
+    "roas_previous_week": "1.75",
+    "discount": "20.3%",
+    "guideline": "17.2%",
+    "discount_vs_guideline": "+3.2 pp",
+    "sku_drivers": "Baby Malai Lotion Tender Coconut (−₹69,575); Baby Malai Lotion Almond & Dates (−₹17,535)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "86.5%",
+    "platform_ad_spend_as_pct_of_sales": "20.0%",
+    "why_flagged": "high spend for the sales"
+   },
+   "text": "Baby Malai Lotion on First Cry is at 36.2% of target on ₹29,509 of ad spend (– of the ad plan; ads at 86.5% of sales vs 20.0% for First Cry overall; ROAS 1.67 vs 1.75 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "Henna Combo",
+   "platform": "Cred",
+   "facts": {
+    "week": "10 Dec – 16 Dec",
+    "week_revenue": "₹18,675",
+    "week_target": "₹37,017",
+    "attainment": "50.5%",
+    "gap": "−₹18,342",
+    "vs_previous_week": "0.0%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "70.7%",
+    "guideline": "17.7%",
+    "discount_vs_guideline": "+53.0 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g + Henna Paste - Pack of 2 (−₹18,342)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "text": "Henna Combo on Cred ran a 70.7% discount against a 17.7% guideline (+53.0 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Flora Jal",
+   "platform": "Cred",
+   "facts": {
+    "week": "10 Dec – 16 Dec",
+    "week_revenue": "₹24,489",
+    "week_target": "₹19,957",
+    "attainment": "122.7%",
+    "gap": "₹4,532",
+    "vs_previous_week": "+1022.3%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "60.9%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+45.8 pp",
+    "sku_drivers": "Pure Gulab Flora Jal + Pure Lavender Flora Jal (−₹1,852); Pure Gulab Jal - Single Pack (₹6,384)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "text": "Flora Jal on Cred ran a 60.9% discount against a 15.2% guideline (+45.8 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179748547838.2200.8951597660903863189@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "First Cry",
+   "plats": [
+    "First Cry"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Cred",
+   "plats": [
+    "Cred"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}
