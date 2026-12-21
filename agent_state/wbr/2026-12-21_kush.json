@@ -39,7 +39,30 @@
     "ad_spend_as_pct_of_sales": "14.9%",
     "platform_ad_spend_as_pct_of_sales": "8.4%"
    },
-   "text": "Skin Malai on Nykaa did ₹90,945 against a ₹2.4 L target (37.5%, gap −₹1.5 L), −47.8% vs the previous week. What is driving the gap?"
+   "text": "Skin Malai on Nykaa did ₹90,945 against a ₹2.4 L target (37.5%, gap −₹1.5 L), −47.8% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "10 Dec – 17 Dec",
+    "week_revenue": "₹99,893",
+    "week_target": "₹2.6 L",
+    "attainment": "38.4%",
+    "gap": "−₹1.6 L",
+    "vs_previous_week": "−45.0%",
+    "ad_spend": "₹12,294",
+    "roas": "1.17",
+    "roas_previous_week": "1.43",
+    "discount": "14.6%",
+    "guideline": "16.1%",
+    "discount_vs_guideline": "−1.4 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 200ml - Single Pack (−₹65,520); Double Cocoa Skin Malai - 120 ml - Single Pack (−₹63,838)",
+    "ad_plan_for_the_days": "₹38,881",
+    "spend_vs_ad_plan": "32%",
+    "ad_spend_as_pct_of_sales": "12.3%",
+    "platform_ad_spend_as_pct_of_sales": "7.7%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -65,7 +88,30 @@
     "ad_spend_as_pct_of_sales": "8.2%",
     "platform_ad_spend_as_pct_of_sales": "8.4%"
    },
-   "text": "Henna on Nykaa did ₹2.4 L against a ₹3.6 L target (65.5%, gap −₹1.2 L), −50.8% vs the previous week. What is driving the gap?"
+   "text": "Henna on Nykaa did ₹2.4 L against a ₹3.6 L target (65.5%, gap −₹1.2 L), −50.8% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "10 Dec – 17 Dec",
+    "week_revenue": "₹2.6 L",
+    "week_target": "₹3.7 L",
+    "attainment": "70.9%",
+    "gap": "−₹1.1 L",
+    "vs_previous_week": "−49.8%",
+    "ad_spend": "₹19,430",
+    "roas": "3.43",
+    "roas_previous_week": "3.04",
+    "discount": "13.1%",
+    "guideline": "15.1%",
+    "discount_vs_guideline": "−1.9 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹59,378); Henna Paste - Pack of 3 (−₹34,394)",
+    "ad_plan_for_the_days": "₹35,727",
+    "spend_vs_ad_plan": "54%",
+    "ad_spend_as_pct_of_sales": "7.4%",
+    "platform_ad_spend_as_pct_of_sales": "7.7%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -91,7 +137,30 @@
     "ad_spend_as_pct_of_sales": "6.2%",
     "platform_ad_spend_as_pct_of_sales": "8.4%"
    },
-   "text": "Malai Lotion on Nykaa did ₹17,576 against a ₹1.2 L target (14.4%, gap −₹1.0 L), −64.7% vs the previous week. What is driving the gap?"
+   "text": "Malai Lotion on Nykaa did ₹17,576 against a ₹1.2 L target (14.4%, gap −₹1.0 L), −64.7% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "10 Dec – 17 Dec",
+    "week_revenue": "₹36,869",
+    "week_target": "₹1.3 L",
+    "attainment": "28.6%",
+    "gap": "−₹92,179",
+    "vs_previous_week": "−15.7%",
+    "ad_spend": "₹2,085",
+    "roas": "0.83",
+    "roas_previous_week": "0.87",
+    "discount": "19.3%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "+4.0 pp",
+    "sku_drivers": "Fig Rose Malai Lotion (−₹56,754); Multi-Nut Malai Lotion (−₹19,159)",
+    "ad_plan_for_the_days": "₹20,262",
+    "spend_vs_ad_plan": "10%",
+    "ad_spend_as_pct_of_sales": "5.7%",
+    "platform_ad_spend_as_pct_of_sales": "7.7%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -118,7 +187,30 @@
     "platform_ad_spend_as_pct_of_sales": "8.4%",
     "why_flagged": "over ad plan, high spend for the sales"
    },
-   "text": "Facial Oil on Nykaa is at 82.6% of target on ₹25,128 of ad spend (158% of the ad plan; ads at 13.9% of sales vs 8.4% for Nykaa overall; ROAS 1.69 vs 1.98 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Facial Oil on Nykaa is at 82.6% of target on ₹25,128 of ad spend (158% of the ad plan; ads at 13.9% of sales vs 8.4% for Nykaa overall; ROAS 1.69 vs 1.98 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "10 Dec – 17 Dec",
+    "week_revenue": "₹1.9 L",
+    "week_target": "₹2.3 L",
+    "attainment": "84.2%",
+    "gap": "−₹36,243",
+    "vs_previous_week": "−49.1%",
+    "ad_spend": "₹28,865",
+    "roas": "1.64",
+    "roas_previous_week": "2.33",
+    "discount": "16.6%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+1.3 pp",
+    "sku_drivers": "Saffron Tuberose Mukhalaya 30 ml (−₹20,225); Walnut Anaar Mukhalaya 30 ml (−₹11,432)",
+    "ad_plan_for_the_days": "₹16,860",
+    "spend_vs_ad_plan": "171%",
+    "ad_spend_as_pct_of_sales": "15.0%",
+    "platform_ad_spend_as_pct_of_sales": "7.7%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -144,7 +236,30 @@
     "ad_spend_as_pct_of_sales": "12.7%",
     "platform_ad_spend_as_pct_of_sales": "8.4%"
    },
-   "text": "Comb on Nykaa ran a 21.3% discount against a 15.9% guideline (+5.4 pp). Why, and what is it buying us in volume?"
+   "text": "Comb on Nykaa ran a 21.3% discount against a 15.9% guideline (+5.4 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "10 Dec – 17 Dec",
+    "week_revenue": "₹1.5 L",
+    "week_target": "₹2.0 L",
+    "attainment": "77.4%",
+    "gap": "−₹44,738",
+    "vs_previous_week": "−57.1%",
+    "ad_spend": "₹17,540",
+    "roas": "1.33",
+    "roas_previous_week": "1.94",
+    "discount": "18.4%",
+    "guideline": "15.9%",
+    "discount_vs_guideline": "+2.5 pp",
+    "sku_drivers": "Neem Comb - Fine Tooth (−₹15,029); Neem Comb - Shampoo Small (−₹14,913)",
+    "ad_plan_for_the_days": "₹13,275",
+    "spend_vs_ad_plan": "132%",
+    "ad_spend_as_pct_of_sales": "11.4%",
+    "platform_ad_spend_as_pct_of_sales": "7.7%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -170,7 +285,30 @@
     "ad_spend_as_pct_of_sales": "0.0%",
     "platform_ad_spend_as_pct_of_sales": "8.4%"
    },
-   "text": "Hair Balm on Nykaa ran a 22.8% discount against a 17.6% guideline (+5.1 pp). Why, and what is it buying us in volume?"
+   "text": "Hair Balm on Nykaa ran a 22.8% discount against a 17.6% guideline (+5.1 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "10 Dec – 17 Dec",
+    "week_revenue": "₹92,798",
+    "week_target": "₹80,044",
+    "attainment": "115.9%",
+    "gap": "₹12,754",
+    "vs_previous_week": "−23.1%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "20.1%",
+    "guideline": "17.4%",
+    "discount_vs_guideline": "+2.8 pp",
+    "sku_drivers": "Almond Marula Hair Balm (−₹5,548); Hibiscus Blackseed Hair Balm (−₹2,792)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "7.7%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -193,5 +331,13 @@
   }
  ],
  "reminder_sent": "2026-12-18T16:01:17.325254+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-21T10:01:27.946574+05:30",
+ "replies": [
+  {
+   "from": "kush.sutaria@nathabit.in",
+   "date": "Fri, 18 Dec 2026 16:56:06 +0530",
+   "text": "Hi Sanjog,\n\nOne common point: 2–8 Dec was Pink pricing and 9 Dec was its last day, so\nevery week-on-week drop below is largely the Pink peak not repeating. From\n10 Dec all six categories are back at BAU pricing.\n\n*Q1 – Skin Malai (37.5%, −₹1.5L)*\n*Reason:* Stock-outs on the two biggest SKUs. Double Cocoa 120g and 200g\nhave a combined target of about 38 units a day and sold 0–3 a day all week.\nThat alone is about ₹1.2L of the ₹1.5L gap. Where we have stock, demand is\nthere: Fig Rose 120g sold 7–22 a day against a target of 6, and Multi-Nut\n120g 5–15 against 7.\nUnits/day 9 Dec 10 11 12 13 14 15 16 Target/day\nDouble Cocoa 120g 0 1 1 1 1 0 0 0 *23*\nDouble Cocoa 200g 1 3 0 2 0 0 1 0 *15*\nFig Rose 200g 1 1 0 0 0 0 3 2 *8*\nFig Rose 120g (in stock) 22 11 16 20 7 14 10 11 *6*\n\n*Action:* Nykaa released POs on 15 Dec (Double Cocoa 120g 624, Double Cocoa\n200g 528, Fig Rose 200g 144, Multi-Nut 200g 48 units), delivery 17–18 Dec.\nWinter_SkinMalai_Smart was still spending on the out-of-stock packs (about\n₹10k at 0.9x ROAS this week), so it's paused until stock is live; Multi-Nut\nMinBid (2.3–2.6x) keeps running.\n*When:* From about 22 Dec, once the POs are inwarded.\n\n*Q2 – Henna (65.5%, −₹1.2L)*\n*Reason:* The week-on-week drop is Pink ending. Against target, the bigger\nissue is that henna is running below its own pre-Pink level, and the main\ncause is lower ad traffic, not price or stock.\nHenna Paste Pack of 2, Touch-Up Pack of 2, Pack of 3 Sales/day Discount Ad\nclicks/day\nPre-Pink BAU (2–25 Nov) ₹43.1k 15–20% ~277\nNow (10–16 Dec) *₹35.9k (−17%)* 15–19% *~173 (−37%)*\nBAU plan ₹46.8k\n\nHenna_KW is spending only about ₹1,600 of its ₹5,000 daily budget at a\nlower cost per click (₹14 vs ₹16.5 in November), so we're losing auctions,\nnot running out of budget. ROAS is healthy (Henna_KW 3.4x, Value Packs\n3.8x), so there's room to bid up. The Pack of 3 fell the most (17 a day in\nNovember to 10 now), likely because bulk buyers stocked up at Pink prices.\nThe Pack of 4 is back in stock from 15 Dec.\n*Action:* Raise bids on Henna_KW back to November cost-per-click levels\n(about +15–20%) and on Henna Value Packs by about 15%, and add the Pack of\n4 to Value Packs.\n*When:* From 19 Dec; visible in next week's numbers.\n\n*Q3 – Malai Lotion (14.4%, −₹1.0L)*\n*Reason:* Stock-outs. All four lotions were out of stock on Nykaa from\nabout 5 Dec to 14 Dec and sold 0–2 units a day.\nUnits/day 9 Dec 10 11 12 13 14 15 16 Target/day Live 18 Dec\nFig Rose 0 1 1 0 0 1 *18* *15* 27 In stock\nMulti-Nut Shea 2 0 1 0 2 0 5 3 8 In stock\nDouble Cocoa 1 0 1 0 0 0 *11* 4 5 In stock\nAloe Sauf 2 1 1 0 0 0 1 0 3 In stock\n\n*Action:* Stock is now back, and further POs (Fig Rose 516, Multi-Nut 252,\nDouble Cocoa 120, Aloe Sauf 60) are due 17–18 Dec. Lotion ads were held at\nminimum while out of stock and are being stepped back up now.\n*When:* Recovery has started from 15 Dec and should show fully in this\nweek's numbers.\n\n*Q4 – Facial Oil (ads 158% of plan, ROAS 1.69)*\n*Reason:* Sales dropped back to BAU after Pink (82.9% of target), but spend\non the four facial oil MinBid campaigns didn't come down with it: about\n₹3,600 a day against about ₹26,000 of sales. Turmeric Rosehip (TRH) is the\nbiggest and weakest, at ₹10.9k this week and the lowest ROAS of the four on\nour ad report.\n*Action:* Yes, it can be pulled back. TRH_MinBid from ₹2,500 to ₹600 a day\nand Saffron Tuberose from ₹700 to ₹200; hold Patchouli Manjistha and Walnut\nAnaar. That takes facial oil spend to about ₹2,500 a day, roughly 10% of\nsales.\n*When:* From 19 Dec; visible in next week's ad numbers.\n\n*Q5 – Comb (21.3% vs 15.9% guideline)*\n*Reason:* The weekly figure includes 9 Dec, the last Pink day, at 31%. From\n10 Dec combs ran at 17.5–19.3%. Our list prices are at BAU (₹199 on ₹235\nand ₹169 on ₹199, about 15%); the extra 2–4 points are Nykaa coupons, which\nthe seller portal's selling price includes.\n*What it bought:* Comb is at 102% of target month-to-date; Pink ran 2–3x\nBAU units. After Pink, comb ads lost efficiency (1.0–1.5x).\n*Action:* List price stays at guideline. Comb - Jul, Comb_PLA and Comb - 2\nare already down to minimum budgets; Comb DualWide Kit goes from ₹1,700 to\n₹500 a day.\n*When:* Discount already at guideline; ad cut from 19 Dec.\n\n*Q6 – Hair Balm (22.8% vs 17.6% guideline)*\n*Reason:* We're on our guardrail prices. The weekly figure includes 9 Dec,\nthe last Pink day, at 34%; from 10 Dec the category ran at 18.5–23%. Almond\nMarula balm has a guardrail price of ₹279 on ₹365 MRP (23.6% off, 25% BAU\ndiscount in our tracker), which pulls the category above 17.6%. Argan\nGrapeseed (₹309) and Hibiscus Black Seed (₹329) are at about 15%.\n*What it bought:* Hair Balm was the one category above target this week, at\n117.6% (₹89k against ₹76k). Argan Grapeseed sold about 32 a day against a\ntarget of 20.\n*Action:* No change needed; the price is per guardrail and the category is\nbeating target. If we want Hair Balm at 17.6%, the guardrail for Almond\nMarula would need to be revised.\n\n*Business snapshot · December 2026*\nNykaa Target Estimated achievement\n*Primary (₹ L)* 112.8 ~64 in released POs; ~105 if the 17 Dec top-up is\nreleased\n*Secondary (₹ L)* 211.0 ~190\n*Discounting %* 22.1% ~25%\n*Spend (₹ L)* 41.9 ~36\n*SLA* 3.0 days 3.0 days; 94% of pincodes deliverable\n\n*Notes:*\n\n   - *Primary:* December POs so far are 30,944 units, ₹71.7L at billing\n   value (28,424 units released on 15 Dec), most of it due for delivery 17–18\n   Dec. We're short-supplying the slow lip tube shades (Orange and Grape) by\n   about ₹7.8L, so ~₹64L is in released POs. On 17 Dec we asked Nykaa for a\n   further 18,636 units (about ₹41L) to cover the rest of December plus 30\n   days. If they're released and delivered this month, primary lands at about\n   ₹105L.\n   - *Secondary:* MTD is ₹1.17 Cr to 16 Dec (94.6% of plan). BAU since 10\n   Dec is running at about 79% of plan, held back by the out-of-stock heroes.\n   I'm assuming that continues to 22 Dec and improves to about 90% once the\n   POs land.\n   - *Discounting:* MTD is 29.4",
+   "full": "Hi Sanjog,\n One common point: 2–8 Dec was Pink pricing and 9 Dec was its last day, so every week-on-week drop below is largely the Pink peak not repeating. From 10 Dec all six categories are back at BAU pricing.\n Q1 – Skin Malai (37.5%, −₹1.5L) \n Reason: Stock-outs on the two biggest SKUs. Double Cocoa 120g and 200g have a combined target of about 38 units a day and sold 0–3 a day all week. That alone is about ₹1.2L of the ₹1.5L gap. Where we have stock, demand is there: Fig Rose 120g sold 7–22 a day against a target of 6, and Multi-Nut 120g 5–15 against 7.\n Units/day | 9 Dec | 10 | 11 | 12 | 13 | 14 | 15 | 16 | Target/day | \n Double Cocoa 120g | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 23 | \n Double Cocoa 200g | 1 | 3 | 0 | 2 | 0 | 0 | 1 | 0 | 15 | \n Fig Rose 200g | 1 | 1 | 0 | 0 | 0 | 0 | 3 | 2 | 8 | \n Fig Rose 120g (in stock) | 22 | 11 | 16 | 20 | 7 | 14 | 10 | 11 | 6 | \n Action: Nykaa released POs on 15 Dec (Double Cocoa 120g 624, Double Cocoa 200g 528, Fig Rose 200g 144, Multi-Nut 200g 48 units), delivery 17–18 Dec. Winter_SkinMalai_Smart was still spending on the out-of-stock packs (about ₹10k at 0.9x ROAS this week), so it's paused until stock is live; Multi-Nut MinBid (2.3–2.6x) keeps running.\n When: From about 22 Dec, once the POs are inwarded.\n Q2 – Henna (65.5%, −₹1.2L) \n Reason: The week-on-week drop is Pink ending. Against target, the bigger issue is that henna is running below its own pre-Pink level, and the main cause is lower ad traffic, not price or stock.\n Henna Paste Pack of 2, Touch-Up Pack of 2, Pack of 3 | Sales/day | Discount | Ad clicks/day | \n Pre-Pink BAU (2–25 Nov) | ₹43.1k | 15–20% | ~277 | \n Now (10–16 Dec) | ₹35.9k (−17%) | 15–19% | ~173 (−37%) | \n BAU plan | ₹46.8k | | | \n Henna_KW is spending only about ₹1,600 of its ₹5,000 daily budget at a lower cost per click (₹14 vs ₹16.5 in November), so we're losing auctions, not running out of budget. ROAS is healthy (Henna_KW 3.4x, Value Packs 3.8x), so there's room to bid up. The Pack of 3 fell the most (17 a day in November to 10 now), likely because bulk buyers stocked up at Pink prices. The Pack of 4 is back in stock from 15 Dec.\n Action: Raise bids on Henna_KW back to November cost-per-click levels (about +15–20%) and on Henna Value Packs by about 15%, and add the Pack of 4 to Value Packs.\n When: From 19 Dec; visible in next week's numbers.\n Q3 – Malai Lotion (14.4%, −₹1.0L) \n Reason: Stock-outs. All four lotions were out of stock on Nykaa from about 5 Dec to 14 Dec and sold 0–2 units a day.\n Units/day | 9 Dec | 10 | 11 | 12 | 13 | 14 | 15 | 16 | Target/day | Live 18 Dec | \n Fig Rose | 0 | 1 | 1 | 0 | 0 | 1 | 18 | 15 | 27 | In stock | \n Multi-Nut Shea | 2 | 0 | 1 | 0 | 2 | 0 | 5 | 3 | 8 | In stock | \n Double Cocoa | 1 | 0 | 1 | 0 | 0 | 0 | 11 | 4 | 5 | In stock | \n Aloe Sauf | 2 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 3 | In stock | \n Action: Stock is now back, and further POs (Fig Rose 516, Multi-Nut 252, Double Cocoa 120, Aloe Sauf 60) are due 17–18 Dec. Lotion ads were held at minimum while out of stock and are being stepped back up now.\n When: Recovery has started from 15 Dec and should show fully in this week's numbers.\n Q4 – Facial Oil (ads 158% of plan, ROAS 1.69) \n Reason: Sales dropped back to BAU after Pink (82.9% of target), but spend on the four facial oil MinBid campaigns didn't come down with it: about ₹3,600 a day against about ₹26,000 of sales. Turmeric Rosehip (TRH) is the biggest and weakest, at ₹10.9k this week and the lowest ROAS of the four on our ad report.\n Action: Yes, it can be pulled back. TRH_MinBid from ₹2,500 to ₹600 a day and Saffron Tuberose from ₹700 to ₹200; hold Patchouli Manjistha and Walnut Anaar. That takes facial oil spend to about ₹2,500 a day, roughly 10% of sales.\n When: From 19 Dec; visible in next week's ad numbers.\n Q5 – Comb (21.3% vs 15.9% guideline) \n Reason: The weekly figure includes 9 Dec, the last Pink day, at 31%. From 10 Dec combs ran at 17.5–19.3%. Our list prices are at BAU (₹199 on ₹235 and ₹169 on ₹199, about 15%); the extra 2–4 points are Nykaa coupons, which the seller portal's selling price includes.\n What it bought: Comb is at 102% of target month-to-date; Pink ran 2–3x BAU units. After Pink, comb ads lost efficiency (1.0–1.5x).\n Action: List price stays at guideline. Comb - Jul, Comb_PLA and Comb - 2 are already down to minimum budgets; Comb DualWide Kit goes from ₹1,700 to ₹500 a day.\n When: Discount already at guideline; ad cut from 19 Dec.\n Q6 – Hair Balm (22.8% vs 17.6% guideline) \n Reason: We're on our guardrail prices. The weekly figure includes 9 Dec, the last Pink day, at 34%; from 10 Dec the category ran at 18.5–23%. Almond Marula balm has a guardrail price of ₹279 on ₹365 MRP (23.6% off, 25% BAU discount in our tracker), which pulls the category above 17.6%. Argan Grapeseed (₹309) and Hibiscus Black Seed (₹329) are at about 15%.\n What it bought: Hair Balm was the one category above target this week, at 117.6% (₹89k against ₹76k). Argan Grapeseed sold about 32 a day against a target of 20.\n Action: No change needed; the price is per guardrail and the category is beating target. If we want Hair Balm at 17.6%, the guardrail for Almond Marula would need to be revised.\n Business snapshot · December 2026 \n Nykaa | Target | Estimated achievement | \n Primary (₹ L) | 112.8 | ~64 in released POs; ~105 if the 17 Dec top-up is released | \n Secondary (₹ L) | 211.0 | ~190 | \n Discounting % | 22.1% | ~25% | \n Spend (₹ L) | 41.9 | ~36 | \n SLA | 3.0 days | 3.0 days; 94% of pincodes deliverable | \n Notes: \n Primary: December POs so far are 30,944 units, ₹71.7L at billing value (28,424 units released on 15 Dec), most of it due for delivery 17–18 Dec. We're short-supplying the slow lip tube shades (Orange and Grape) by about ₹7.8L, so ~₹64L is in released POs. On 17 Dec we asked Nykaa for a further 18,636 units (about ₹41L) to cover the rest of December plus 30 days. If they're released and delivered this month, primary lands at about ₹105L. \r\n Secondary: MTD is ₹1.17 Cr to 16 Dec (94.6% of plan). BAU since 10 Dec is running at about 79% of plan, held back by the out-of-stock heroes. I'm assuming that continues to 22 Dec and improves to about 90% once the POs land. \r\n Discounting: MTD is 29.4% because of Pink; since 10 Dec it's 18.3%. Mega runs at BAU pricing (no extra discount), so the month blends to about 25%. \r\n Spend: ad spend is ₹9.4L to 15 Dec, now about ₹34k a day against about ₹56k planned, as out-of-stock and weak campaigns have been cut. \r\n SLA: 3.0 days on 18 Dec (Tier 1 2.5, Tier 2 3.4, Tier 3 3.4), down from 3.4 on 5–7 Dec; 9–18 Dec average 2.95. Deliverable pincodes rose from 82% (12–14 Dec) to 94% on 18 Dec as stock lands; the remaining 6% are mostly out-of-stock SKUs. \r\n The theme is the same as last week: demand holds wherever we have stock. The POs are now released; landing them by 22 Dec is the main lever for the rest of December.\n Thanks & Regards,\nKush\n On Thu, Dec 17, 2026 11:01 AM, Sanjog < sanjog@nathabit.in > wrote:\n Hi Kush,\n Ahead of our WBR on Mon 21 Dec at 4 pm , I’d like your view on the points below. Please reply to this email by Fri 18 Dec, 6 pm .\n 📅 Figures below are for 9 Dec – 15 Dec , the latest 7 days of data available for Nykaa.\n For each question, please cover: (1) the reason , (2) the action you have taken or will take , and (3) when you expect it to show in the numbers . Short answers are fine; just keep the Q numbers. Please also fill in the business snapshot table at the end.\n Q1 | Skin Malai on Nykaa did ₹90,945 against a ₹2.4 L target (37.5%, gap −₹1.5 L), −47.8% vs the previous week. What is driving the gap? | \n Q2 | Henna on Nykaa did ₹2.4 L against a ₹3.6 L target (65.5%, gap −₹1.2 L), −50.8% vs the previous week. What is driving the gap? | \n Q3 | Malai Lotion on Nykaa did ₹17,576 against a ₹1.2 L target (14.4%, gap −₹1.0 L), −64.7% vs the previous week. What is driving the gap? | \n Q4 | Facial Oil on Nykaa is at 82.6% of target on ₹25,128 of ad spend (158% of the ad plan; ads at 13.9% of sales vs 8.4% for Nykaa overall; ROAS 1.69 vs 1.98 the week before). Is this spend earning its keep, or can some of it be pulled back? | \n Q5 | Comb on Nykaa ran a 21.3% discount against a 15.9% guideline (+5.4 pp). Why, and what is it buying us in volume? | \n Q6 | Hair Balm on Nykaa ran a 22.8% discount against a 17.6% guideline (+5.1 pp). Why, and what is it buying us in volume? | \n Business snapshot · December 2026\n Please fill in the table below for December 2026 and include it in your reply (copy into your reply, or type into the quoted table). ₹ values in lakh.\n Nykaa | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n SLA (%) | | | \n Source: Category Intelligence dashboard. Sales targets are the plan for these days, phased by day; ad targets are the sheet’s targets for the same days.\n Thanks,\nSanjog\n Prepared automatically from the dashboard on Sanjog’s behalf. Your reply goes to Sanjog."
+  }
+ ]
 }

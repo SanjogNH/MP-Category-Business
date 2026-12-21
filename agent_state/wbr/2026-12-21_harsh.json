@@ -43,7 +43,30 @@
     "ad_spend_as_pct_of_sales": "20.4%",
     "platform_ad_spend_as_pct_of_sales": "20.0%"
    },
-   "text": "Shampoo on First Cry did ₹85,499 against a ₹3.2 L target (26.9%, gap −₹2.3 L), +13.0% vs the previous week. What is driving the gap?"
+   "text": "Shampoo on First Cry did ₹85,499 against a ₹3.2 L target (26.9%, gap −₹2.3 L), +13.0% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "11 Dec – 16 Dec",
+    "week_revenue": "₹78,507",
+    "week_target": "₹2.7 L",
+    "attainment": "28.8%",
+    "gap": "−₹1.9 L",
+    "vs_previous_week": "+26.8%",
+    "ad_spend": "₹15,722",
+    "roas": "2.77",
+    "roas_previous_week": "1.64",
+    "discount": "16.2%",
+    "guideline": "16.7%",
+    "discount_vs_guideline": "−0.5 pp",
+    "sku_drivers": "Neem Beracyl Dandruff Shampoo - 250g (−₹1.0 L); Trileaf Rosemary Shampoo - 250g (−₹52,166)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "20.0%",
+    "platform_ad_spend_as_pct_of_sales": "19.7%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -69,7 +92,30 @@
     "ad_spend_as_pct_of_sales": "–",
     "platform_ad_spend_as_pct_of_sales": "0.0%"
    },
-   "text": "Lip Butter Combo on Cred did ₹0 against a ₹1.8 L target (0.0%, gap −₹1.8 L), – vs the previous week. What is driving the gap?"
+   "text": "Lip Butter Combo on Cred did ₹0 against a ₹1.8 L target (0.0%, gap −₹1.8 L), – vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹0",
+    "week_target": "₹2.0 L",
+    "attainment": "0.0%",
+    "gap": "−₹2.0 L",
+    "vs_previous_week": "–",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "–",
+    "guideline": "–",
+    "discount_vs_guideline": "–",
+    "sku_drivers": "Beetroot Crush Lip Butter + Beetroot Rose Lip Mura (−₹2.0 L)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "–",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -95,7 +141,30 @@
     "ad_spend_as_pct_of_sales": "0.0%",
     "platform_ad_spend_as_pct_of_sales": "0.0%"
    },
-   "text": "Soap on Cred did ₹90,646 against a ₹2.3 L target (40.0%, gap −₹1.4 L), −74.4% vs the previous week. What is driving the gap?"
+   "text": "Soap on Cred did ₹90,646 against a ₹2.3 L target (40.0%, gap −₹1.4 L), −74.4% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹73,331",
+    "week_target": "₹2.6 L",
+    "attainment": "28.3%",
+    "gap": "−₹1.9 L",
+    "vs_previous_week": "−75.4%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "61.7%",
+    "guideline": "24.7%",
+    "discount_vs_guideline": "+37.0 pp",
+    "sku_drivers": "Lavender Bloom Soap 90g - Pack of 3 - Cred (−₹1.8 L); Sandalwood Soap - Pack of 2 (−₹15,272)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -122,7 +191,30 @@
     "platform_ad_spend_as_pct_of_sales": "20.0%",
     "why_flagged": "high spend for the sales"
    },
-   "text": "Baby Malai Lotion on First Cry is at 36.2% of target on ₹29,509 of ad spend (– of the ad plan; ads at 86.5% of sales vs 20.0% for First Cry overall; ROAS 1.67 vs 1.75 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Baby Malai Lotion on First Cry is at 36.2% of target on ₹29,509 of ad spend (– of the ad plan; ads at 86.5% of sales vs 20.0% for First Cry overall; ROAS 1.67 vs 1.75 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "11 Dec – 16 Dec",
+    "week_revenue": "₹32,836",
+    "week_target": "₹80,742",
+    "attainment": "40.7%",
+    "gap": "−₹47,906",
+    "vs_previous_week": "+412.3%",
+    "ad_spend": "₹26,397",
+    "roas": "1.83",
+    "roas_previous_week": "1.72",
+    "discount": "20.0%",
+    "guideline": "17.3%",
+    "discount_vs_guideline": "+2.8 pp",
+    "sku_drivers": "Baby Malai Lotion Tender Coconut (−₹59,636); Baby Malai Lotion Almond & Dates (−₹15,030)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "80.4%",
+    "platform_ad_spend_as_pct_of_sales": "19.7%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -148,7 +240,30 @@
     "ad_spend_as_pct_of_sales": "0.0%",
     "platform_ad_spend_as_pct_of_sales": "0.0%"
    },
-   "text": "Henna Combo on Cred ran a 70.7% discount against a 17.7% guideline (+53.0 pp). Why, and what is it buying us in volume?"
+   "text": "Henna Combo on Cred ran a 70.7% discount against a 17.7% guideline (+53.0 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹22,050",
+    "week_target": "₹42,305",
+    "attainment": "52.1%",
+    "gap": "−₹20,255",
+    "vs_previous_week": "−2.0%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "70.7%",
+    "guideline": "17.7%",
+    "discount_vs_guideline": "+53.0 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g + Henna Paste - Pack of 2 (−₹20,255)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -174,7 +289,30 @@
     "ad_spend_as_pct_of_sales": "0.0%",
     "platform_ad_spend_as_pct_of_sales": "0.0%"
    },
-   "text": "Flora Jal on Cred ran a 60.9% discount against a 15.2% guideline (+45.8 pp). Why, and what is it buying us in volume?"
+   "text": "Flora Jal on Cred ran a 60.9% discount against a 15.2% guideline (+45.8 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹29,728",
+    "week_target": "₹22,809",
+    "attainment": "130.3%",
+    "gap": "₹6,919",
+    "vs_previous_week": "+1231.1%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "61.2%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+46.0 pp",
+    "sku_drivers": "Pure Gulab Flora Jal + Pure Lavender Flora Jal (−₹2,398); Pure Gulab Jal - Single Pack (₹9,318)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -210,5 +348,6 @@
   }
  ],
  "reminder_sent": "2026-12-18T16:01:17.325254+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-21T10:01:27.946574+05:30",
+ "replies": []
 }

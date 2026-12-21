@@ -39,7 +39,30 @@
     "ad_spend_as_pct_of_sales": "4.9%",
     "platform_ad_spend_as_pct_of_sales": "16.9%"
    },
-   "text": "Henna on Instamart did ₹5.1 L against a ₹6.8 L target (75.8%, gap −₹1.6 L), −32.6% vs the previous week. What is driving the gap?"
+   "text": "Henna on Instamart did ₹5.1 L against a ₹6.8 L target (75.8%, gap −₹1.6 L), −32.6% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹4.9 L",
+    "week_target": "₹6.8 L",
+    "attainment": "72.6%",
+    "gap": "−₹1.9 L",
+    "vs_previous_week": "−32.1%",
+    "ad_spend": "₹19,947",
+    "roas": "2.43",
+    "roas_previous_week": "2.48",
+    "discount": "5.6%",
+    "guideline": "3.5%",
+    "discount_vs_guideline": "+2.1 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 - QC (−₹1.9 L)",
+    "ad_plan_for_the_days": "₹42,456",
+    "spend_vs_ad_plan": "47%",
+    "ad_spend_as_pct_of_sales": "4.1%",
+    "platform_ad_spend_as_pct_of_sales": "17.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -65,7 +88,30 @@
     "ad_spend_as_pct_of_sales": "31.7%",
     "platform_ad_spend_as_pct_of_sales": "16.9%"
    },
-   "text": "Shampoo on Instamart did ₹3.5 L against a ₹4.8 L target (73.2%, gap −₹1.3 L), −38.6% vs the previous week. What is driving the gap?"
+   "text": "Shampoo on Instamart did ₹3.5 L against a ₹4.8 L target (73.2%, gap −₹1.3 L), −38.6% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹3.6 L",
+    "week_target": "₹4.8 L",
+    "attainment": "75.7%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "−25.2%",
+    "ad_spend": "₹1.3 L",
+    "roas": "1.95",
+    "roas_previous_week": "1.75",
+    "discount": "9.0%",
+    "guideline": "8.4%",
+    "discount_vs_guideline": "+0.6 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - QC (−₹82,544); Trileaf Rosemary Shampoo - QC (−₹22,541)",
+    "ad_plan_for_the_days": "₹1.4 L",
+    "spend_vs_ad_plan": "94%",
+    "ad_spend_as_pct_of_sales": "35.7%",
+    "platform_ad_spend_as_pct_of_sales": "17.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -91,7 +137,30 @@
     "ad_spend_as_pct_of_sales": "24.7%",
     "platform_ad_spend_as_pct_of_sales": "16.9%"
    },
-   "text": "Lepa on Instamart did ₹79,975 against a ₹1.9 L target (42.3%, gap −₹1.1 L), −16.2% vs the previous week. What is driving the gap?"
+   "text": "Lepa on Instamart did ₹79,975 against a ₹1.9 L target (42.3%, gap −₹1.1 L), −16.2% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹79,410",
+    "week_target": "₹1.9 L",
+    "attainment": "42.0%",
+    "gap": "−₹1.1 L",
+    "vs_previous_week": "−0.2%",
+    "ad_spend": "₹13,181",
+    "roas": "1.69",
+    "roas_previous_week": "1.71",
+    "discount": "6.5%",
+    "guideline": "3.4%",
+    "discount_vs_guideline": "+3.2 pp",
+    "sku_drivers": "Chandan Nagakesar - QC (−₹72,948); Tamarind Kasturi - QC (−₹36,834)",
+    "ad_plan_for_the_days": "₹35,330",
+    "spend_vs_ad_plan": "37%",
+    "ad_spend_as_pct_of_sales": "16.6%",
+    "platform_ad_spend_as_pct_of_sales": "17.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -118,7 +187,30 @@
     "platform_ad_spend_as_pct_of_sales": "16.9%",
     "why_flagged": "high spend for the sales"
    },
-   "text": "Soap on Instamart is at 78.9% of target on ₹1.0 L of ad spend (120% of the ad plan; ads at 40.0% of sales vs 16.9% for Instamart overall; ROAS 2.30 vs 2.01 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Soap on Instamart is at 78.9% of target on ₹1.0 L of ad spend (120% of the ad plan; ads at 40.0% of sales vs 16.9% for Instamart overall; ROAS 2.30 vs 2.01 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹2.7 L",
+    "week_target": "₹3.3 L",
+    "attainment": "81.3%",
+    "gap": "−₹61,556",
+    "vs_previous_week": "−33.9%",
+    "ad_spend": "₹97,339",
+    "roas": "2.43",
+    "roas_previous_week": "2.15",
+    "discount": "13.3%",
+    "guideline": "4.7%",
+    "discount_vs_guideline": "+8.5 pp",
+    "sku_drivers": "Soothing Sandalwood - QC (−₹28,164); Healing Turmeric & Oats - QC (−₹18,744)",
+    "ad_plan_for_the_days": "₹87,021",
+    "spend_vs_ad_plan": "112%",
+    "ad_spend_as_pct_of_sales": "36.3%",
+    "platform_ad_spend_as_pct_of_sales": "17.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -144,7 +236,30 @@
     "ad_spend_as_pct_of_sales": "16.2%",
     "platform_ad_spend_as_pct_of_sales": "16.9%"
    },
-   "text": "Dasabuti Hair Oil on Instamart ran a 19.9% discount against a 6.6% guideline (+13.3 pp). Why, and what is it buying us in volume?"
+   "text": "Dasabuti Hair Oil on Instamart ran a 19.9% discount against a 6.6% guideline (+13.3 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹1.5 L",
+    "week_target": "₹1.8 L",
+    "attainment": "79.8%",
+    "gap": "−₹36,894",
+    "vs_previous_week": "−18.7%",
+    "ad_spend": "₹25,970",
+    "roas": "2.27",
+    "roas_previous_week": "2.99",
+    "discount": "20.7%",
+    "guideline": "6.7%",
+    "discount_vs_guideline": "+14.1 pp",
+    "sku_drivers": "Hibiscus Amla Summer Hair Oil - 100 ml - QC (−₹31,652); Crushed Tri-Leaf Summer Hair Oil 100 ml - QC (−₹10,422)",
+    "ad_plan_for_the_days": "₹18,294",
+    "spend_vs_ad_plan": "142%",
+    "ad_spend_as_pct_of_sales": "17.8%",
+    "platform_ad_spend_as_pct_of_sales": "17.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -170,7 +285,30 @@
     "ad_spend_as_pct_of_sales": "0.0%",
     "platform_ad_spend_as_pct_of_sales": "16.9%"
    },
-   "text": "Indigo Powder on Instamart ran a 17.8% discount against a 2.3% guideline (+15.5 pp). Why, and what is it buying us in volume?"
+   "text": "Indigo Powder on Instamart ran a 17.8% discount against a 2.3% guideline (+15.5 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹1.2 L",
+    "week_target": "₹1.3 L",
+    "attainment": "92.0%",
+    "gap": "−₹10,383",
+    "vs_previous_week": "−12.1%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "15.4%",
+    "guideline": "2.3%",
+    "discount_vs_guideline": "+13.1 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g - QC (−₹10,383)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "17.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -193,5 +331,13 @@
   }
  ],
  "reminder_sent": "2026-12-18T16:01:17.325254+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-21T10:01:27.946574+05:30",
+ "replies": [
+  {
+   "from": "mayank.gangwani@nathabit.in",
+   "date": "Fri, 18 Dec 2026 16:30:09 +0530",
+   "text": "Hi Sir,\n\nAs we discussed, the market sizes for Henna, shampoo, and soap have\ndecreased on Instamart. Additionally, reduced ad spend on shampoo and soap\nhas also impacted this.\n\nLepa has an availability problem driven by fill rate issues.\n\nHair oil discounts: Castor coconut attribution, no actual BFD.\n\nIndigo: Combat discounts to match all marketplaces.\n\nPrimary: Target of 140L; achievement forecasted at 150L\nSecondary: Target of 116L; achievement forecasted at 110L\nDiscount target: 7% actual: 8%",
+   "full": "Hi Sir, \n As we discussed, the market sizes for Henna, shampoo, and soap have decreased on Instamart. Additionally, reduced ad spend on shampoo and soap has also impacted this. \n Lepa has an availability problem driven by fill rate issues. \n Hair oil discounts: Castor coconut attribution, no actual BFD.\n Indigo: Combat discounts to match all marketplaces.\n Primary: Target of 140L; achievement forecasted at 150L\n Secondary: Target of 116L; achievement forecasted at 110L \n Discount target: 7% actual: 8% \n On Thu, 17 Dec 2026 at 11:01, Sanjog < sanjog@nathabit.in > wrote:\n Hi Mayank,\n Ahead of our WBR on Mon 21 Dec at 5 pm , I’d like your view on the points below. Please reply to this email by Fri 18 Dec, 6 pm .\n 📅 Figures below are for 9 Dec – 15 Dec , the latest 7 days of data available for Instamart.\n For each question, please cover: (1) the reason , (2) the action you have taken or will take , and (3) when you expect it to show in the numbers . Short answers are fine; just keep the Q numbers. Please also fill in the business snapshot table at the end.\n Q1 | Henna on Instamart did ₹5.1 L against a ₹6.8 L target (75.8%, gap −₹1.6 L), −32.6% vs the previous week. What is driving the gap? | \n Q2 | Shampoo on Instamart did ₹3.5 L against a ₹4.8 L target (73.2%, gap −₹1.3 L), −38.6% vs the previous week. What is driving the gap? | \n Q3 | Lepa on Instamart did ₹79,975 against a ₹1.9 L target (42.3%, gap −₹1.1 L), −16.2% vs the previous week. What is driving the gap? | \n Q4 | Soap on Instamart is at 78.9% of target on ₹1.0 L of ad spend (120% of the ad plan; ads at 40.0% of sales vs 16.9% for Instamart overall; ROAS 2.30 vs 2.01 the week before). Is this spend earning its keep, or can some of it be pulled back? | \n Q5 | Dasabuti Hair Oil on Instamart ran a 19.9% discount against a 6.6% guideline (+13.3 pp). Why, and what is it buying us in volume? | \n Q6 | Indigo Powder on Instamart ran a 17.8% discount against a 2.3% guideline (+15.5 pp). Why, and what is it buying us in volume? | \n Business snapshot · December 2026\n Please fill in the table below for December 2026 and include it in your reply (copy into your reply, or type into the quoted table). ₹ values in lakh.\n Instamart | Target | Estimated achievement | \n Primary (₹ L) | | | \n Secondary (₹ L) | | | \n Discounting % (%) | | | \n Spend (₹ L) | | | \n Availability (%) | | | \n Source: Category Intelligence dashboard. Sales targets are the plan for these days, phased by day; ad targets are the sheet’s targets for the same days.\n Thanks,\nSanjog\n Prepared automatically from the dashboard on Sanjog’s behalf. Your reply goes to Sanjog.\n -- \n Best regards, Mayank Gangwani\n Nat Habit"
+  }
+ ]
 }
