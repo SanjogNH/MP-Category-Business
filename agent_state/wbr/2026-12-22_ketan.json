@@ -39,7 +39,30 @@
     "ad_spend_as_pct_of_sales": "17.0%",
     "platform_ad_spend_as_pct_of_sales": "13.8%"
    },
-   "text": "Face Wash on Amazon did ₹5.8 L against a ₹8.6 L target (68.0%, gap −₹2.7 L), −44.0% vs the previous week. What is driving the gap?"
+   "text": "Face Wash on Amazon did ₹5.8 L against a ₹8.6 L target (68.0%, gap −₹2.7 L), −44.0% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "12 Dec – 19 Dec",
+    "week_revenue": "₹6.8 L",
+    "week_target": "₹9.8 L",
+    "attainment": "69.3%",
+    "gap": "−₹3.0 L",
+    "vs_previous_week": "−31.3%",
+    "ad_spend": "₹1.2 L",
+    "roas": "5.65",
+    "roas_previous_week": "5.45",
+    "discount": "18.2%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "+2.9 pp",
+    "sku_drivers": "Ubtan Tikta Face Wash (−₹3.6 L); Bitter Neem Tikta Gel Face Wash (−₹12,210)",
+    "ad_plan_for_the_days": "₹61,484",
+    "spend_vs_ad_plan": "200%",
+    "ad_spend_as_pct_of_sales": "18.1%",
+    "platform_ad_spend_as_pct_of_sales": "14.2%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -65,7 +88,30 @@
     "ad_spend_as_pct_of_sales": "4.0%",
     "platform_ad_spend_as_pct_of_sales": "13.8%"
    },
-   "text": "Shampoo on Amazon did ₹8.0 L against a ₹9.1 L target (87.2%, gap −₹1.2 L), −17.7% vs the previous week. What is driving the gap?"
+   "text": "Shampoo on Amazon did ₹8.0 L against a ₹9.1 L target (87.2%, gap −₹1.2 L), −17.7% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "12 Dec – 19 Dec",
+    "week_revenue": "₹9.1 L",
+    "week_target": "₹10.5 L",
+    "attainment": "87.3%",
+    "gap": "−₹1.3 L",
+    "vs_previous_week": "−12.9%",
+    "ad_spend": "₹37,078",
+    "roas": "3.35",
+    "roas_previous_week": "2.80",
+    "discount": "18.9%",
+    "guideline": "18.9%",
+    "discount_vs_guideline": "0.0 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - 250g (−₹2.3 L); Five Oil Hibiscus Shampoo - 250g - Pack of 2 (−₹11,148)",
+    "ad_plan_for_the_days": "₹31,015",
+    "spend_vs_ad_plan": "120%",
+    "ad_spend_as_pct_of_sales": "4.1%",
+    "platform_ad_spend_as_pct_of_sales": "14.2%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -91,7 +137,30 @@
     "ad_spend_as_pct_of_sales": "6.5%",
     "platform_ad_spend_as_pct_of_sales": "13.8%"
    },
-   "text": "Henna on Amazon did ₹12.1 L against a ₹13.2 L target (91.9%, gap −₹1.1 L), −10.6% vs the previous week. What is driving the gap?"
+   "text": "Henna on Amazon did ₹12.1 L against a ₹13.2 L target (91.9%, gap −₹1.1 L), −10.6% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "12 Dec – 19 Dec",
+    "week_revenue": "₹12.3 L",
+    "week_target": "₹15.1 L",
+    "attainment": "81.3%",
+    "gap": "−₹2.8 L",
+    "vs_previous_week": "−19.8%",
+    "ad_spend": "₹76,283",
+    "roas": "4.95",
+    "roas_previous_week": "5.49",
+    "discount": "21.2%",
+    "guideline": "16.2%",
+    "discount_vs_guideline": "+5.0 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹4.0 L); Henna Touch-Up Paste  - Pack of 2 (₹11,054)",
+    "ad_plan_for_the_days": "₹71,698",
+    "spend_vs_ad_plan": "106%",
+    "ad_spend_as_pct_of_sales": "6.2%",
+    "platform_ad_spend_as_pct_of_sales": "14.2%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -118,7 +187,30 @@
     "platform_ad_spend_as_pct_of_sales": "13.8%",
     "why_flagged": "over ad plan, high spend for the sales"
    },
-   "text": "Shampoo Combo on Amazon is at 108.5% of target on ₹1.3 L of ad spend (237% of the ad plan; ads at 25.9% of sales vs 13.8% for Amazon overall; ROAS 3.89 vs 3.87 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Shampoo Combo on Amazon is at 108.5% of target on ₹1.3 L of ad spend (237% of the ad plan; ads at 25.9% of sales vs 13.8% for Amazon overall; ROAS 3.89 vs 3.87 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "12 Dec – 19 Dec",
+    "week_revenue": "₹5.7 L",
+    "week_target": "₹5.3 L",
+    "attainment": "107.9%",
+    "gap": "₹41,868",
+    "vs_previous_week": "−13.4%",
+    "ad_spend": "₹1.6 L",
+    "roas": "3.57",
+    "roas_previous_week": "4.17",
+    "discount": "20.7%",
+    "guideline": "20.4%",
+    "discount_vs_guideline": "+0.3 pp",
+    "sku_drivers": "Neem Beracyl Shampoo + Neem Green Tea Conditioner (−₹1,265); Five Oil Hibiscus Shampoo - 250g +  Five Oil Hibiscus Conditioner - 150g (₹2,622)",
+    "ad_plan_for_the_days": "₹62,790",
+    "spend_vs_ad_plan": "253%",
+    "ad_spend_as_pct_of_sales": "27.8%",
+    "platform_ad_spend_as_pct_of_sales": "14.2%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -144,7 +236,30 @@
     "ad_spend_as_pct_of_sales": "28.4%",
     "platform_ad_spend_as_pct_of_sales": "13.8%"
    },
-   "text": "Skin Malai on Amazon ran a 30.4% discount against a 15.2% guideline (+15.2 pp). Why, and what is it buying us in volume?"
+   "text": "Skin Malai on Amazon ran a 30.4% discount against a 15.2% guideline (+15.2 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "12 Dec – 19 Dec",
+    "week_revenue": "₹2.9 L",
+    "week_target": "₹3.1 L",
+    "attainment": "95.9%",
+    "gap": "−₹12,645",
+    "vs_previous_week": "−2.0%",
+    "ad_spend": "₹89,529",
+    "roas": "1.56",
+    "roas_previous_week": "1.84",
+    "discount": "27.2%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+11.9 pp",
+    "sku_drivers": "Multi-Nut Malai - 120 ml - Single Pack (−₹15,080); Double Cocoa Skin Malai - 120 ml - Single Pack (−₹14,205)",
+    "ad_plan_for_the_days": "₹77,126",
+    "spend_vs_ad_plan": "116%",
+    "ad_spend_as_pct_of_sales": "30.5%",
+    "platform_ad_spend_as_pct_of_sales": "14.2%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -170,7 +285,30 @@
     "ad_spend_as_pct_of_sales": "6.9%",
     "platform_ad_spend_as_pct_of_sales": "13.8%"
    },
-   "text": "Soap on Amazon ran a 26.5% discount against a 18.4% guideline (+8.2 pp). Why, and what is it buying us in volume?"
+   "text": "Soap on Amazon ran a 26.5% discount against a 18.4% guideline (+8.2 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "12 Dec – 19 Dec",
+    "week_revenue": "₹5.3 L",
+    "week_target": "₹6.0 L",
+    "attainment": "88.9%",
+    "gap": "−₹66,728",
+    "vs_previous_week": "−13.8%",
+    "ad_spend": "₹39,417",
+    "roas": "4.50",
+    "roas_previous_week": "4.93",
+    "discount": "23.1%",
+    "guideline": "18.2%",
+    "discount_vs_guideline": "+4.9 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹1.2 L); Sandalwood Soap - Pack of 3 (−₹8,439)",
+    "ad_plan_for_the_days": "₹28,970",
+    "spend_vs_ad_plan": "136%",
+    "ad_spend_as_pct_of_sales": "7.4%",
+    "platform_ad_spend_as_pct_of_sales": "14.2%"
+   },
+   "verdict": "No answer",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -193,5 +331,6 @@
   }
  ],
  "reminder_sent": "2026-12-21T11:01:24.225484+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-22T10:01:23.859571+05:30",
+ "replies": []
 }

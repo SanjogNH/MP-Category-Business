@@ -87,7 +87,30 @@
     "ad_spend_as_pct_of_sales": "0.9%",
     "platform_ad_spend_as_pct_of_sales": "0.4%"
    },
-   "text": "Henna on Meesho did ₹2.4 L against a ₹3.5 L target (69.1%, gap −₹1.1 L), −26.2% vs the previous week. What is driving the gap?"
+   "text": "Henna on Meesho did ₹2.4 L against a ₹3.5 L target (69.1%, gap −₹1.1 L), −26.2% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹2.7 L",
+    "week_target": "₹4.0 L",
+    "attainment": "68.9%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "−25.3%",
+    "ad_spend": "₹2,120",
+    "roas": "25.49",
+    "roas_previous_week": "33.63",
+    "discount": "26.3%",
+    "guideline": "14.1%",
+    "discount_vs_guideline": "+12.2 pp",
+    "sku_drivers": "Henna Paste - Pack of 1 (−₹95,040); Henna Paste - Pack of 3 (−₹14,600)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.8%",
+    "platform_ad_spend_as_pct_of_sales": "0.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q2",
@@ -113,7 +136,30 @@
     "ad_spend_as_pct_of_sales": "0.0%",
     "platform_ad_spend_as_pct_of_sales": "0.6%"
    },
-   "text": "Skin Malai on Flipkart did ₹1.1 L against a ₹2.0 L target (58.4%, gap −₹81,416), +75.5% vs the previous week. What is driving the gap?"
+   "text": "Skin Malai on Flipkart did ₹1.1 L against a ₹2.0 L target (58.4%, gap −₹81,416), +75.5% vs the previous week. What is driving the gap?",
+   "review_period_facts": {
+    "week": "11 Dec – 17 Dec",
+    "week_revenue": "₹78,370",
+    "week_target": "₹2.3 L",
+    "attainment": "34.2%",
+    "gap": "−₹1.5 L",
+    "vs_previous_week": "−29.5%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "13.7%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "−1.7 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 120 ml - Single Pack (−₹1.1 L); Double Cocoa Skin Malai - 200ml - Single Pack (−₹10,477)",
+    "ad_plan_for_the_days": "₹18,387",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.6%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q3",
@@ -140,7 +186,30 @@
     "platform_ad_spend_as_pct_of_sales": "0.6%",
     "why_flagged": "over ad plan, high spend for the sales"
    },
-   "text": "Comb on Flipkart is at 150.5% of target on ₹34,265 of ad spend (-887% of the ad plan; ads at 21.8% of sales vs 0.6% for Flipkart overall; ROAS 2.20 vs 2.22 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+   "text": "Comb on Flipkart is at 150.5% of target on ₹34,265 of ad spend (-887% of the ad plan; ads at 21.8% of sales vs 0.6% for Flipkart overall; ROAS 2.20 vs 2.22 the week before). Is this spend earning its keep, or can some of it be pulled back?",
+   "review_period_facts": {
+    "week": "11 Dec – 17 Dec",
+    "week_revenue": "₹1.3 L",
+    "week_target": "₹1.1 L",
+    "attainment": "115.2%",
+    "gap": "₹17,345",
+    "vs_previous_week": "−15.5%",
+    "ad_spend": "₹33,652",
+    "roas": "1.99",
+    "roas_previous_week": "2.18",
+    "discount": "11.6%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "−3.7 pp",
+    "sku_drivers": "Neem Comb - Bounce (−₹2,495); Neem Comb - Shampoo Large (−₹1,131)",
+    "ad_plan_for_the_days": "₹12,871",
+    "spend_vs_ad_plan": "261%",
+    "ad_spend_as_pct_of_sales": "25.6%",
+    "platform_ad_spend_as_pct_of_sales": "0.6%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q4",
@@ -166,7 +235,30 @@
     "ad_spend_as_pct_of_sales": "0.1%",
     "platform_ad_spend_as_pct_of_sales": "0.4%"
    },
-   "text": "Face Wash on Meesho ran a 22.4% discount against a 15.4% guideline (+7.0 pp). Why, and what is it buying us in volume?"
+   "text": "Face Wash on Meesho ran a 22.4% discount against a 15.4% guideline (+7.0 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "11 Dec – 18 Dec",
+    "week_revenue": "₹65.5 L",
+    "week_target": "₹67.4 L",
+    "attainment": "97.2%",
+    "gap": "−₹1.9 L",
+    "vs_previous_week": "−17.7%",
+    "ad_spend": "₹8,191",
+    "roas": "30.15",
+    "roas_previous_week": "24.96",
+    "discount": "22.4%",
+    "guideline": "15.4%",
+    "discount_vs_guideline": "+7.0 pp",
+    "sku_drivers": "Ubtan Tikta Face Wash (−₹3.3 L); Moringa Vit-C Tikta Gel Face Wash (−₹49,260)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.1%",
+    "platform_ad_spend_as_pct_of_sales": "0.4%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q5",
@@ -192,7 +284,30 @@
     "ad_spend_as_pct_of_sales": "0.0%",
     "platform_ad_spend_as_pct_of_sales": "0.6%"
    },
-   "text": "Face Wash on Flipkart ran a 18.3% discount against a 11.9% guideline (+6.5 pp). Why, and what is it buying us in volume?"
+   "text": "Face Wash on Flipkart ran a 18.3% discount against a 11.9% guideline (+6.5 pp). Why, and what is it buying us in volume?",
+   "review_period_facts": {
+    "week": "11 Dec – 17 Dec",
+    "week_revenue": "₹41.3 L",
+    "week_target": "₹40.4 L",
+    "attainment": "102.2%",
+    "gap": "₹90,293",
+    "vs_previous_week": "−31.9%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "8.2%",
+    "guideline": "12.5%",
+    "discount_vs_guideline": "−4.3 pp",
+    "sku_drivers": "Brightening Ubtan Face Wash - QC (−₹1.1 L); Ubtan Tikta Face Wash (−₹15,345)",
+    "ad_plan_for_the_days": "₹9,194",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.6%"
+   },
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   },
   {
    "id": "Q6",
@@ -203,7 +318,11 @@
     "item": "Ubtan Tikta Face Wash",
     "note": "raised 2+ times in the daily brief without improving"
    },
-   "text": "Ubtan Tikta Face Wash on Meesho has been flagged repeatedly in the daily brief without improving. What is blocking it?"
+   "text": "Ubtan Tikta Face Wash on Meesho has been flagged repeatedly in the daily brief without improving. What is blocking it?",
+   "verdict": "Not evaluated",
+   "answer": "",
+   "why": "",
+   "ask": ""
   }
  ],
  "own_ids": [
@@ -287,5 +406,13 @@
   }
  ],
  "reminder_sent": "2026-12-21T11:01:24.225484+05:30",
- "pack_sent": false
+ "pack_sent": "2026-12-22T10:01:23.859571+05:30",
+ "replies": [
+  {
+   "from": "anika@nathabit.in",
+   "date": "Mon, 21 Dec 2026 17:17:00 +0530",
+   "text": "Hi Sanjog,\n\nPFB\n\nQ1. Henna on Meesho did ₹2.4 L against a ₹3.5 L target (69.1%, gap −₹1.1\nL), −26.2% vs the previous week. What is driving the gap?\n\nAnswer: Units fell to 1,383 from 1,885 the week before (−27%), mostly on\nPack of 1: ₹1.91 L against ₹2.77 L planned (−₹0.86 L), with Pack of 3 at\n−₹0.13 L. Ads are almost off (₹2.1 K, ROAS 25.5 against 33.6), as Henna ads\nwere shut with the season wearing off, so this is the influencer-led\ntraffic fading. We have added some spends on Henna to make it achieve the\nplan. Regarding the discount (26.2%, same as the week before), Meesho is\nreported on payout, not SP of product, so discount will always be above\nguideline.\n\nQ2. Skin Malai on Flipkart did ₹1.1 L against a ₹2.0 L target (58.4%, gap\n−₹81,416), +75.5% vs the previous week. What is driving the gap?\n\nAnswer: Almost all of it is Double Cocoa 120 ml: ₹36 K against a ₹1.27 L\nplan (−₹92 K), at about 17 units a day against a plan of about 58 and about\n20 a day in November. New campaigns for the Double Cocoa variants have been\nset up to push the category, and we expect them to show in the numbers a\nfew days after going live. The campaigns were delayed due to the PO not\nbeing added as our account was blocked due to pending payments\n\nQ3. Comb on Flipkart is at 150.5% of target on ₹34,265 of ad spend (−887%\nof the ad plan; ads at 21.8% of sales vs 0.6% for Flipkart overall; ROAS\n2.20 vs 2.22 the week before). Is this spend earning its keep, or can some\nof it be pulled back?\n\nAnswer: ROAS is on plan (2.20 against 2.21 planned), but spend is far above\nplan: ₹83.6 K month to date against a ₹12.9 K plan, so the −887% for the\nweek comes from a negative plan figure in the sheet. Ads drive about half\nof Comb sales (₹75 K of ₹1.57 L) at a 24% discount, so the margin is thin.\nDual Tooth is the weak part: ₹28.8 K (84% of spend) at ROAS 1.9, against\n3.5 on Fine Tooth and 3.6 on Wide Tooth. Some of it can be pulled back, and\nthe plan is to keep trimming Dual Tooth. Weekly spend has already halved\nfrom ₹68 K to ₹34 K while revenue rose 20%, so further cuts should cost\nlittle in sales.\n\nQ4. Face Wash on Meesho ran a 22.4% discount against a 15.4% guideline\n(+7.0 pp). Why, and what is it buying us in volume?\n\nAnswer: The discount is unchanged from the week before (22.4%) and below\nthe 23.6% plan and November’s 23.4%, so it is not a new push. Meesho is\nreported on payout, not SP of product, so discount will always be above\nguideline.\n\nQ5. Face Wash on Flipkart ran a 18.3% discount against a 11.9% guideline\n(+6.5 pp). Why, and what is it buying us in volume?\n\nAnswer: The discount was price matching with the Nykaa sale in the first\nweek of December, and prices went back to BAU on 10 Dec. It bought volume:\n₹60.8 L against ₹38.6 L (157%), with units a day up 33% on the week before\n(3,247 against 2,439). After the revert the discount fell to 8.2% in 11–17\nDec and Face Wash still ran at 102% of plan (₹41.3 L), so only part of the\nlift was price.\n\nQ6. Ubtan Tikta Face Wash on Meesho has been flagged repeatedly in the\ndaily brief without improving. What is blocking it?\n\nAnswer: The flag is on discount: 22.7% against a 15.1% guideline. Meesho\nrevenue is reported on payout level after logistics is deducted per unit,\nnot on selling price, so the discount shown is higher than the real\ncustomer discount and the gap against guideline is overstated.\n\nFlipkart Target Estimated achievement\nPrimary (₹ L) 21,401,476 28,747,033\nSecondary (₹ L) 33,970,597 45,631,799\nDiscounting % 15.3 17.5\nSpend (₹ L) 334,832 323,771\nSLA (%) NA 3.4 (50% FBF yay)\nFlipkart Minutes Target Estimated achievement\nPrimary (₹ L) NA 1,721,245\nSecondary (₹ L) 783,512 909,214\nDiscounting % 3.2 3.7\nSpend (₹ L) NA 121,239\nAvailability (%) NA NA\nMeesho Target Estimated achievement\nPrimary (₹ L) 36,904,343 42,448,472\nSecondary (₹ L) 36,904,343 42,448,472\nDiscounting % 23.2 21.60%\nSpend (₹ L) NA 142,217\nSLA (%) NA NA\nMyntra Target Estimated achievement\nPrimary (₹ L) 5,341,498 5,700,000\nSecondary (₹ L) 7,028,287 7,500,000\nDiscounting % 22 % 23.00%\nSpend (₹ L) 355,635 355,635\nSLA (%) NA 3.2\nOthers Target Estimated achievement\nPrimary (₹ L) 1,100,000 1,100,000\nSecondary (₹ L) 1,100,000 1,100,000\nDiscounting % - -\nSpend (₹ L) - -\nSLA (%) - -",
+   "full": "Hi Sanjog, \nPFB\n Q1. Henna on Meesho did ₹2.4 L against a ₹3.5 L target (69.1%, gap −₹1.1 L), −26.2% vs the previous week. What is driving the gap? \n Answer: Units fell to 1,383 from 1,885 the week before (−27%), mostly on Pack of 1: ₹1.91 L against ₹2.77 L planned (−₹0.86 L), with Pack of 3 at −₹0.13 L. Ads are almost off (₹2.1 K, ROAS 25.5 against 33.6), as Henna ads were shut with the season wearing off, so this is the influencer-led traffic fading. We have added some spends on Henna to make it achieve the plan. Regarding the discount (26.2%, same as the week before), Meesho is reported on payout, not SP of product, so discount will always be above guideline. \n Q2. Skin Malai on Flipkart did ₹1.1 L against a ₹2.0 L target (58.4%, gap −₹81,416), +75.5% vs the previous week. What is driving the gap? \n Answer: Almost all of it is Double Cocoa 120 ml: ₹36 K against a ₹1.27 L plan (−₹92 K), at about 17 units a day against a plan of about 58 and about 20 a day in November. New campaigns for the Double Cocoa variants have been set up to push the category, and we expect them to show in the numbers a few days after going live. The campaigns were delayed due to the PO not being added as our account was blocked due to pending payments \n Q3. Comb on Flipkart is at 150.5% of target on ₹34,265 of ad spend (−887% of the ad plan; ads at 21.8% of sales vs 0.6% for Flipkart overall; ROAS 2.20 vs 2.22 the week before). Is this spend earning its keep, or can some of it be pulled back? \n Answer: ROAS is on plan (2.20 against 2.21 planned), but spend is far above plan: ₹83.6 K month to date against a ₹12.9 K plan, so the −887% for the week comes from a negative plan figure in the sheet. Ads drive about half of Comb sales (₹75 K of ₹1.57 L) at a 24% discount, so the margin is thin. Dual Tooth is the weak part: ₹28.8 K (84% of spend) at ROAS 1.9, against 3.5 on Fine Tooth and 3.6 on Wide Tooth. Some of it can be pulled back, and the plan is to keep trimming Dual Tooth. Weekly spend has already halved from ₹68 K to ₹34 K while revenue rose 20%, so further cuts should cost little in sales. \n Q4. Face Wash on Meesho ran a 22.4% discount against a 15.4% guideline (+7.0 pp). Why, and what is it buying us in volume? \n Answer: The discount is unchanged from the week before (22.4%) and below the 23.6% plan and November’s 23.4%, so it is not a new push. Meesho is reported on payout, not SP of product, so discount will always be above guideline. \n Q5. Face Wash on Flipkart ran a 18.3% discount against a 11.9% guideline (+6.5 pp). Why, and what is it buying us in volume? \n Answer: The discount was price matching with the Nykaa sale in the first week of December, and prices went back to BAU on 10 Dec. It bought volume: ₹60.8 L against ₹38.6 L (157%), with units a day up 33% on the week before (3,247 against 2,439). After the revert the discount fell to 8.2% in 11–17 Dec and Face Wash still ran at 102% of plan (₹41.3 L), so only part of the lift was price. \n Q6. Ubtan Tikta Face Wash on Meesho has been flagged repeatedly in the daily brief without improving. What is blocking it? \n Answer: The flag is on discount: 22.7% against a 15.1% guideline. Meesho revenue is reported on payout level after logistics is deducted per unit, not on selling price, so the discount shown is higher than the real customer discount and the gap against guideline is overstated. \n Flipkart | Target | Estimated achievement | \n Primary (₹ L) | 21,401,476 | 28,747,033 | \n Secondary (₹ L) | 33,970,597 | 45,631,799 | \n Discounting % | 15.3 | 17.5 | \n Spend (₹ L) | 334,832 | 323,771 | \n SLA (%) | NA | 3.4 (50% FBF yay) | \n | | | \n Flipkart Minutes | Target | Estimated achievement | \n Primary (₹ L) | NA | 1,721,245 | \n Secondary (₹ L) | 783,512 | 909,214 | \n Discounting % | 3.2 | 3.7 | \n Spend (₹ L) | NA | 121,239 | \n Availability (%) | NA | NA | \n | | | \n Meesho | Target | Estimated achievement | \n Primary (₹ L) | 36,904,343 | 42,448,472 | \n Secondary (₹ L) | 36,904,343 | 42,448,472 | \n Discounting % | 23.2 | 21.60% | \n Spend (₹ L) | NA | 142,217 | \n SLA (%) | NA | NA | \n | | | \n Myntra | Target | Estimated achievement | \n Primary (₹ L) | 5,341,498 | 5,700,000 | \n Secondary (₹ L) | 7,028,287 | 7,500,000 | \n Discounting % | 22 % | 23.00% | \n Spend (₹ L) | 355,635 | 355,635 | \n SLA (%) | NA | 3.2 | \n | | | \n Others | Target | Estimated achievement | \n Primary (₹ L) | 1,100,000 | 1,100,000 | \n Secondary (₹ L) | 1,100,000 | 1,100,000 | \n Discounting % | - | - | \n Spend (₹ L) | - | - | \n SLA (%) | - | - | \n On Mon, 21 Dec 2026 at 11:01, Sanjog < sanjog@nathabit.in > wrote:\n Hi Anika,\n A quick reminder on the WBR questions below, ahead of Tue 22 Dec at 12:15 pm. A short reply by Mon 21 Dec, 6 pm would really help me prepare.\n Thanks,\nSanjog\n -- \n Best,\nAnika\nSenior Growth Manager, E-Commerce"
+  }
+ ]
 }
