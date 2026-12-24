@@ -1,0 +1,232 @@
+{
+ "wbr": "2026-12-28",
+ "manager": "garima",
+ "sent_at": "2026-12-24T11:01:03.358703+05:30",
+ "message_id": "<179809026705.2193.6765204775695571319@nathabit.in>",
+ "subject": "WBR prep · Mon 28 Dec 3 pm · Garima [WBR-20261228-garima]",
+ "query_window": [
+  "2026-12-14",
+  "2026-12-23"
+ ],
+ "query_windows": {
+  "Big Basket": [
+   "2026-12-14",
+   "2026-12-20"
+  ],
+  "Blinkit": [
+   "2026-12-16",
+   "2026-12-22"
+  ],
+  "Zepto": [
+   "2026-12-17",
+   "2026-12-23"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Soap",
+   "platform": "Blinkit",
+   "facts": {
+    "week": "14 Dec – 23 Dec",
+    "week_revenue": "₹2.4 L",
+    "week_target": "₹5.6 L",
+    "attainment": "41.8%",
+    "gap": "−₹3.3 L",
+    "vs_previous_week": "+8.2%",
+    "ad_spend": "₹57,538",
+    "roas": "11.71",
+    "roas_previous_week": "7.47",
+    "discount": "8.6%",
+    "guideline": "17.6%",
+    "discount_vs_guideline": "−9.0 pp",
+    "sku_drivers": "Himalayan Lavender 125g - Pack of 2 - QC (−₹1.9 L); Tomato Basil Soap 125g Pack of 2 - QC (−₹1.5 L)",
+    "ad_plan_for_the_days": "−₹6.0 L",
+    "spend_vs_ad_plan": "-10%",
+    "ad_spend_as_pct_of_sales": "24.5%",
+    "platform_ad_spend_as_pct_of_sales": "4.7%"
+   },
+   "text": "Soap on Blinkit did ₹2.4 L against a ₹5.6 L target (41.8%, gap −₹3.3 L), +8.2% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Lepa",
+   "platform": "Blinkit",
+   "facts": {
+    "week": "14 Dec – 23 Dec",
+    "week_revenue": "₹2.8 L",
+    "week_target": "₹4.2 L",
+    "attainment": "67.4%",
+    "gap": "−₹1.4 L",
+    "vs_previous_week": "−3.3%",
+    "ad_spend": "₹55,534",
+    "roas": "12.02",
+    "roas_previous_week": "10.96",
+    "discount": "4.6%",
+    "guideline": "3.8%",
+    "discount_vs_guideline": "+0.8 pp",
+    "sku_drivers": "Chandan Nagakesar - QC (−₹88,952); Tamarind Kasturi - QC (−₹45,789)",
+    "ad_plan_for_the_days": "−₹1.4 L",
+    "spend_vs_ad_plan": "-38%",
+    "ad_spend_as_pct_of_sales": "19.7%",
+    "platform_ad_spend_as_pct_of_sales": "4.7%"
+   },
+   "text": "Lepa on Blinkit did ₹2.8 L against a ₹4.2 L target (67.4%, gap −₹1.4 L), −3.3% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Big Basket",
+   "facts": {
+    "week": "14 Dec – 23 Dec",
+    "week_revenue": "₹86,250",
+    "week_target": "₹1.5 L",
+    "attainment": "58.4%",
+    "gap": "−₹61,380",
+    "vs_previous_week": "−40.5%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "2.60",
+    "discount": "6.8%",
+    "guideline": "3.5%",
+    "discount_vs_guideline": "+3.3 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 - QC (−₹61,380)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.0%"
+   },
+   "text": "Henna on Big Basket did ₹86,250 against a ₹1.5 L target (58.4%, gap −₹61,380), −40.5% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Shampoo",
+   "platform": "Zepto",
+   "facts": {
+    "week": "14 Dec – 23 Dec",
+    "week_revenue": "₹4.7 L",
+    "week_target": "₹4.9 L",
+    "attainment": "96.0%",
+    "gap": "−₹19,610",
+    "vs_previous_week": "−4.9%",
+    "ad_spend": "₹1.6 L",
+    "roas": "1.29",
+    "roas_previous_week": "1.43",
+    "discount": "5.0%",
+    "guideline": "8.5%",
+    "discount_vs_guideline": "−3.5 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - QC (−₹47,423); Trileaf Rosemary Shampoo - QC (−₹24,252)",
+    "ad_plan_for_the_days": "−₹3.2 L",
+    "spend_vs_ad_plan": "-51%",
+    "ad_spend_as_pct_of_sales": "34.1%",
+    "platform_ad_spend_as_pct_of_sales": "32.3%",
+    "why_flagged": "over ad plan"
+   },
+   "text": "Shampoo on Zepto is at 96.0% of target on ₹1.6 L of ad spend (-51% of the ad plan; ads at 34.1% of sales vs 32.3% for Zepto overall; ROAS 1.29 vs 1.43 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "spend",
+   "category": "Soap",
+   "platform": "Zepto",
+   "facts": {
+    "week": "14 Dec – 23 Dec",
+    "week_revenue": "₹1.6 L",
+    "week_target": "₹1.8 L",
+    "attainment": "94.0%",
+    "gap": "−₹10,580",
+    "vs_previous_week": "−1.5%",
+    "ad_spend": "₹1.7 L",
+    "roas": "0.94",
+    "roas_previous_week": "1.01",
+    "discount": "4.5%",
+    "guideline": "10.4%",
+    "discount_vs_guideline": "−5.9 pp",
+    "sku_drivers": "Tomato Basil Soap 125g Pack of 2 - QC (−₹21,831); Healing Turmeric & Oats - QC (−₹5,833)",
+    "ad_plan_for_the_days": "−₹2.7 L",
+    "spend_vs_ad_plan": "-62%",
+    "ad_spend_as_pct_of_sales": "100.6%",
+    "platform_ad_spend_as_pct_of_sales": "32.3%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Soap on Zepto is at 94.0% of target on ₹1.7 L of ad spend (-62% of the ad plan; ads at 100.6% of sales vs 32.3% for Zepto overall; ROAS 0.94 vs 1.01 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q6",
+   "kind": "spend",
+   "category": "Face Wash",
+   "platform": "Zepto",
+   "facts": {
+    "week": "14 Dec – 23 Dec",
+    "week_revenue": "₹2.9 L",
+    "week_target": "₹3.1 L",
+    "attainment": "93.3%",
+    "gap": "−₹21,039",
+    "vs_previous_week": "−0.7%",
+    "ad_spend": "₹76,948",
+    "roas": "3.86",
+    "roas_previous_week": "1.85",
+    "discount": "3.2%",
+    "guideline": "2.2%",
+    "discount_vs_guideline": "+1.1 pp",
+    "sku_drivers": "Brightening Ubtan Face Wash - QC (−₹22,818); Bitter Neem Gel Face Wash - QC (₹1,779)",
+    "ad_plan_for_the_days": "−₹2.3 L",
+    "spend_vs_ad_plan": "-34%",
+    "ad_spend_as_pct_of_sales": "26.3%",
+    "platform_ad_spend_as_pct_of_sales": "32.3%",
+    "why_flagged": "over ad plan"
+   },
+   "text": "Face Wash on Zepto is at 93.3% of target on ₹76,948 of ad spend (-34% of the ad plan; ads at 26.3% of sales vs 32.3% for Zepto overall; ROAS 3.86 vs 1.85 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  }
+ ],
+ "own_ids": [
+  "<179809026705.2193.6765204775695571319@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Blinkit",
+   "plats": [
+    "Blinkit"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  },
+  {
+   "name": "Zepto",
+   "plats": [
+    "Zepto"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  },
+  {
+   "name": "Big Basket",
+   "plats": [
+    "Big Basket"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

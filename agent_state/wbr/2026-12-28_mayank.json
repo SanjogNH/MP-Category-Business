@@ -1,0 +1,198 @@
+{
+ "wbr": "2026-12-28",
+ "manager": "mayank",
+ "sent_at": "2026-12-24T11:01:03.358703+05:30",
+ "message_id": "<179809026980.2193.14900634436814024243@nathabit.in>",
+ "subject": "WBR prep · Mon 28 Dec 5 pm · Mayank [WBR-20261228-mayank]",
+ "query_window": [
+  "2026-12-17",
+  "2026-12-23"
+ ],
+ "query_windows": {
+  "Instamart": [
+   "2026-12-17",
+   "2026-12-23"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Instamart",
+   "facts": {
+    "week": "16 Dec – 23 Dec",
+    "week_revenue": "₹5.4 L",
+    "week_target": "₹6.8 L",
+    "attainment": "80.4%",
+    "gap": "−₹1.3 L",
+    "vs_previous_week": "+6.1%",
+    "ad_spend": "₹20,193",
+    "roas": "2.27",
+    "roas_previous_week": "2.54",
+    "discount": "5.7%",
+    "guideline": "3.5%",
+    "discount_vs_guideline": "+2.2 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 - QC (−₹1.3 L)",
+    "ad_plan_for_the_days": "−₹79,605",
+    "spend_vs_ad_plan": "-25%",
+    "ad_spend_as_pct_of_sales": "3.7%",
+    "platform_ad_spend_as_pct_of_sales": "19.9%"
+   },
+   "text": "Henna on Instamart did ₹5.4 L against a ₹6.8 L target (80.4%, gap −₹1.3 L), +6.1% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Lepa",
+   "platform": "Instamart",
+   "facts": {
+    "week": "16 Dec – 23 Dec",
+    "week_revenue": "₹88,418",
+    "week_target": "₹1.9 L",
+    "attainment": "46.7%",
+    "gap": "−₹1.0 L",
+    "vs_previous_week": "+10.6%",
+    "ad_spend": "₹5,907",
+    "roas": "2.82",
+    "roas_previous_week": "1.68",
+    "discount": "8.3%",
+    "guideline": "3.4%",
+    "discount_vs_guideline": "+4.9 pp",
+    "sku_drivers": "Chandan Nagakesar - QC (−₹69,065); Tamarind Kasturi - QC (−₹31,710)",
+    "ad_plan_for_the_days": "−₹66,244",
+    "spend_vs_ad_plan": "-9%",
+    "ad_spend_as_pct_of_sales": "6.7%",
+    "platform_ad_spend_as_pct_of_sales": "19.9%"
+   },
+   "text": "Lepa on Instamart did ₹88,418 against a ₹1.9 L target (46.7%, gap −₹1.0 L), +10.6% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "spend",
+   "category": "Shampoo",
+   "platform": "Instamart",
+   "facts": {
+    "week": "16 Dec – 23 Dec",
+    "week_revenue": "₹4.3 L",
+    "week_target": "₹4.8 L",
+    "attainment": "89.9%",
+    "gap": "−₹48,085",
+    "vs_previous_week": "+22.9%",
+    "ad_spend": "₹2.2 L",
+    "roas": "1.74",
+    "roas_previous_week": "2.03",
+    "discount": "9.8%",
+    "guideline": "8.4%",
+    "discount_vs_guideline": "+1.4 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - QC (−₹39,316); Trileaf Rosemary Shampoo - QC (−₹10,745)",
+    "ad_plan_for_the_days": "−₹2.6 L",
+    "spend_vs_ad_plan": "-84%",
+    "ad_spend_as_pct_of_sales": "50.1%",
+    "platform_ad_spend_as_pct_of_sales": "19.9%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Shampoo on Instamart is at 89.9% of target on ₹2.2 L of ad spend (-84% of the ad plan; ads at 50.1% of sales vs 19.9% for Instamart overall; ROAS 1.74 vs 2.03 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Soap",
+   "platform": "Instamart",
+   "facts": {
+    "week": "16 Dec – 23 Dec",
+    "week_revenue": "₹3.3 L",
+    "week_target": "₹3.3 L",
+    "attainment": "99.0%",
+    "gap": "−₹3,324",
+    "vs_previous_week": "+25.4%",
+    "ad_spend": "₹40,446",
+    "roas": "-1.20",
+    "roas_previous_week": "2.30",
+    "discount": "13.8%",
+    "guideline": "4.7%",
+    "discount_vs_guideline": "+9.0 pp",
+    "sku_drivers": "Soothing Sandalwood - QC (−₹22,102); Healing Turmeric & Oats - QC (−₹14,649)",
+    "ad_plan_for_the_days": "−₹1.6 L",
+    "spend_vs_ad_plan": "-25%",
+    "ad_spend_as_pct_of_sales": "12.4%",
+    "platform_ad_spend_as_pct_of_sales": "19.9%",
+    "why_flagged": "over ad plan, ROAS falling"
+   },
+   "text": "Soap on Instamart is at 99.0% of target on ₹40,446 of ad spend (-25% of the ad plan; ads at 12.4% of sales vs 19.9% for Instamart overall; ROAS -1.20 vs 2.30 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "spend",
+   "category": "Comb",
+   "platform": "Instamart",
+   "facts": {
+    "week": "16 Dec – 23 Dec",
+    "week_revenue": "₹1.6 L",
+    "week_target": "₹2.1 L",
+    "attainment": "77.8%",
+    "gap": "−₹45,556",
+    "vs_previous_week": "−14.7%",
+    "ad_spend": "₹44,894",
+    "roas": "1.97",
+    "roas_previous_week": "2.55",
+    "discount": "9.9%",
+    "guideline": "4.7%",
+    "discount_vs_guideline": "+5.2 pp",
+    "sku_drivers": "Neem Comb - Dual Tooth - QC (−₹19,560); Wide Tooth Gentle Detangling - QC (−₹14,889)",
+    "ad_plan_for_the_days": "−₹60,448",
+    "spend_vs_ad_plan": "-74%",
+    "ad_spend_as_pct_of_sales": "28.1%",
+    "platform_ad_spend_as_pct_of_sales": "19.9%",
+    "why_flagged": "over ad plan, ROAS falling"
+   },
+   "text": "Comb on Instamart is at 77.8% of target on ₹44,894 of ad spend (-74% of the ad plan; ads at 28.1% of sales vs 19.9% for Instamart overall; ROAS 1.97 vs 2.55 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Indigo Powder",
+   "platform": "Instamart",
+   "facts": {
+    "week": "16 Dec – 23 Dec",
+    "week_revenue": "₹1.3 L",
+    "week_target": "₹1.3 L",
+    "attainment": "103.4%",
+    "gap": "₹4,393",
+    "vs_previous_week": "+16.9%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "19.0%",
+    "guideline": "2.3%",
+    "discount_vs_guideline": "+16.7 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g - QC (₹4,393)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "19.9%"
+   },
+   "text": "Indigo Powder on Instamart ran a 19.0% discount against a 2.3% guideline (+16.7 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179809026980.2193.14900634436814024243@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Instamart",
+   "plats": [
+    "Instamart"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

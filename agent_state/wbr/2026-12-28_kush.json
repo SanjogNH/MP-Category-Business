@@ -1,0 +1,180 @@
+{
+ "wbr": "2026-12-28",
+ "manager": "kush",
+ "sent_at": "2026-12-24T11:01:03.358703+05:30",
+ "message_id": "<179809026844.2193.194620208394033217@nathabit.in>",
+ "subject": "WBR prep · Mon 28 Dec 4 pm · Kush [WBR-20261228-kush]",
+ "query_window": [
+  "2026-12-16",
+  "2026-12-22"
+ ],
+ "query_windows": {
+  "Nykaa": [
+   "2026-12-16",
+   "2026-12-22"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Skin Malai",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹1.1 L",
+    "week_target": "₹2.3 L",
+    "attainment": "49.9%",
+    "gap": "−₹1.1 L",
+    "vs_previous_week": "+24.9%",
+    "ad_spend": "₹7,249",
+    "roas": "1.91",
+    "roas_previous_week": "1.09",
+    "discount": "16.6%",
+    "guideline": "15.8%",
+    "discount_vs_guideline": "+0.8 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 200ml - Single Pack (−₹47,973); Double Cocoa Skin Malai - 120 ml - Single Pack (−₹46,670)",
+    "ad_plan_for_the_days": "−₹93,460",
+    "spend_vs_ad_plan": "-8%",
+    "ad_spend_as_pct_of_sales": "6.4%",
+    "platform_ad_spend_as_pct_of_sales": "6.1%"
+   },
+   "text": "Skin Malai on Nykaa did ₹1.1 L against a ₹2.3 L target (49.9%, gap −₹1.1 L), +24.9% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹2.6 L",
+    "week_target": "₹3.3 L",
+    "attainment": "78.6%",
+    "gap": "−₹69,595",
+    "vs_previous_week": "+8.4%",
+    "ad_spend": "₹16,188",
+    "roas": "2.93",
+    "roas_previous_week": "3.35",
+    "discount": "14.4%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "−0.9 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹44,371); Henna Paste - Pack of 3 (−₹26,312)",
+    "ad_plan_for_the_days": "−₹95,653",
+    "spend_vs_ad_plan": "-17%",
+    "ad_spend_as_pct_of_sales": "6.3%",
+    "platform_ad_spend_as_pct_of_sales": "6.1%"
+   },
+   "text": "Henna on Nykaa did ₹2.6 L against a ₹3.3 L target (78.6%, gap −₹69,595), +8.4% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Baby Pure Oils",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹79,599",
+    "week_target": "₹1.4 L",
+    "attainment": "57.9%",
+    "gap": "−₹57,875",
+    "vs_previous_week": "+21.9%",
+    "ad_spend": "₹9,898",
+    "roas": "2.27",
+    "roas_previous_week": "1.94",
+    "discount": "22.1%",
+    "guideline": "17.9%",
+    "discount_vs_guideline": "+4.2 pp",
+    "sku_drivers": "Pure Almond Baby Oil - 200 ml (−₹19,697); Pure Olive Baby Oil - 100 ml (−₹11,948)",
+    "ad_plan_for_the_days": "−₹25,753",
+    "spend_vs_ad_plan": "-38%",
+    "ad_spend_as_pct_of_sales": "12.4%",
+    "platform_ad_spend_as_pct_of_sales": "6.1%"
+   },
+   "text": "Baby Pure Oils on Nykaa did ₹79,599 against a ₹1.4 L target (57.9%, gap −₹57,875), +21.9% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "discount",
+   "category": "Nutrimask",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹1.2 L",
+    "week_target": "₹1.1 L",
+    "attainment": "106.3%",
+    "gap": "₹6,886",
+    "vs_previous_week": "+114.0%",
+    "ad_spend": "₹6,984",
+    "roas": "1.97",
+    "roas_previous_week": "1.48",
+    "discount": "19.6%",
+    "guideline": "13.6%",
+    "discount_vs_guideline": "+5.9 pp",
+    "sku_drivers": "Crushed Tri-Leaf NutriMask - Pack of 3 (−₹6,962); Curry Sesame NutriMask - Pack of 3 (−₹5,357)",
+    "ad_plan_for_the_days": "−₹28,018",
+    "spend_vs_ad_plan": "-25%",
+    "ad_spend_as_pct_of_sales": "6.0%",
+    "platform_ad_spend_as_pct_of_sales": "6.1%"
+   },
+   "text": "Nutrimask on Nykaa ran a 19.6% discount against a 13.6% guideline (+5.9 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q5",
+   "kind": "discount",
+   "category": "CP Hair Oil Combo",
+   "platform": "Nykaa",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "−₹565",
+    "week_target": "₹409",
+    "attainment": "-138.1%",
+    "gap": "−₹975",
+    "vs_previous_week": "−200.0%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "28.8%",
+    "guideline": "17.8%",
+    "discount_vs_guideline": "+11.0 pp",
+    "sku_drivers": "CP Castor oil 200 ml + Rosemary Essential Oil (−₹975)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "-0.0%",
+    "platform_ad_spend_as_pct_of_sales": "6.1%"
+   },
+   "text": "CP Hair Oil Combo on Nykaa ran a 28.8% discount against a 17.8% guideline (+11.0 pp). Why, and what is it buying us in volume?"
+  },
+  {
+   "id": "Q6",
+   "kind": "persistent",
+   "category": "revenue",
+   "platform": "Nykaa",
+   "facts": {
+    "item": "HUFA Pigment Indigo Powder - 85g",
+    "note": "raised 2+ times in the daily brief without improving"
+   },
+   "text": "HUFA Pigment Indigo Powder - 85g on Nykaa has been flagged repeatedly in the daily brief without improving. What is blocking it?"
+  }
+ ],
+ "own_ids": [
+  "<179809026844.2193.194620208394033217@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Nykaa",
+   "plats": [
+    "Nykaa"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}
