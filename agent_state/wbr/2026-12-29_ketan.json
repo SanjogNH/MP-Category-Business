@@ -1,0 +1,198 @@
+{
+ "wbr": "2026-12-29",
+ "manager": "ketan",
+ "sent_at": "2026-12-25T11:01:23.788561+05:30",
+ "message_id": "<179817668813.2942.17539103665103124627@nathabit.in>",
+ "subject": "WBR prep · Tue 29 Dec 3 pm · Ketan [WBR-20261229-ketan]",
+ "query_window": [
+  "2026-12-16",
+  "2026-12-22"
+ ],
+ "query_windows": {
+  "Amazon": [
+   "2026-12-16",
+   "2026-12-22"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Amazon",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹9.3 L",
+    "week_target": "₹13.2 L",
+    "attainment": "70.4%",
+    "gap": "−₹3.9 L",
+    "vs_previous_week": "−25.2%",
+    "ad_spend": "₹53,893",
+    "roas": "6.00",
+    "roas_previous_week": "4.83",
+    "discount": "19.2%",
+    "guideline": "16.7%",
+    "discount_vs_guideline": "+2.5 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹5.7 L); Henna Touch-Up Paste  - Pack of 2 (₹6,477)",
+    "ad_plan_for_the_days": "−₹1.3 L",
+    "spend_vs_ad_plan": "-40%",
+    "ad_spend_as_pct_of_sales": "5.8%",
+    "platform_ad_spend_as_pct_of_sales": "13.0%"
+   },
+   "text": "Henna on Amazon did ₹9.3 L against a ₹13.2 L target (70.4%, gap −₹3.9 L), −25.2% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Face Wash",
+   "platform": "Amazon",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹7.0 L",
+    "week_target": "₹8.6 L",
+    "attainment": "82.2%",
+    "gap": "−₹1.5 L",
+    "vs_previous_week": "+19.1%",
+    "ad_spend": "₹1.2 L",
+    "roas": "5.55",
+    "roas_previous_week": "5.75",
+    "discount": "17.3%",
+    "guideline": "15.4%",
+    "discount_vs_guideline": "+1.9 pp",
+    "sku_drivers": "Ubtan Tikta Face Wash (−₹2.8 L); Bitter Neem Tikta Gel Face Wash (−₹14,698)",
+    "ad_plan_for_the_days": "−₹1.2 L",
+    "spend_vs_ad_plan": "-100%",
+    "ad_spend_as_pct_of_sales": "16.4%",
+    "platform_ad_spend_as_pct_of_sales": "13.0%"
+   },
+   "text": "Face Wash on Amazon did ₹7.0 L against a ₹8.6 L target (82.2%, gap −₹1.5 L), +19.1% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Baby Scalp Oil",
+   "platform": "Amazon",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹1.9 L",
+    "week_target": "₹2.8 L",
+    "attainment": "68.0%",
+    "gap": "−₹90,616",
+    "vs_previous_week": "−5.6%",
+    "ad_spend": "₹7,354",
+    "roas": "10.77",
+    "roas_previous_week": "7.81",
+    "discount": "14.8%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "−0.4 pp",
+    "sku_drivers": "Brahmi Winter Baby Scalp Oil - 110 ml (−₹65,531); Brahmi Summer Baby Scalp Oil - 110 ml (−₹25,085)",
+    "ad_plan_for_the_days": "−₹23,219",
+    "spend_vs_ad_plan": "-32%",
+    "ad_spend_as_pct_of_sales": "3.8%",
+    "platform_ad_spend_as_pct_of_sales": "13.0%"
+   },
+   "text": "Baby Scalp Oil on Amazon did ₹1.9 L against a ₹2.8 L target (68.0%, gap −₹90,616), −5.6% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "CP Hair Oil",
+   "platform": "Amazon",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹3.6 L",
+    "week_target": "₹3.5 L",
+    "attainment": "102.5%",
+    "gap": "₹8,778",
+    "vs_previous_week": "−1.6%",
+    "ad_spend": "₹72,420",
+    "roas": "2.21",
+    "roas_previous_week": "1.88",
+    "discount": "18.8%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+3.6 pp",
+    "sku_drivers": "Castor Oil - 200 ml (−₹10,991); Neem Oil - 200 ml (−₹1,937)",
+    "ad_plan_for_the_days": "−₹2.1 L",
+    "spend_vs_ad_plan": "-35%",
+    "ad_spend_as_pct_of_sales": "20.0%",
+    "platform_ad_spend_as_pct_of_sales": "13.0%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "CP Hair Oil on Amazon is at 102.5% of target on ₹72,420 of ad spend (-35% of the ad plan; ads at 20.0% of sales vs 13.0% for Amazon overall; ROAS 2.21 vs 1.88 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "spend",
+   "category": "Comb",
+   "platform": "Amazon",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹4.5 L",
+    "week_target": "₹5.2 L",
+    "attainment": "86.7%",
+    "gap": "−₹69,322",
+    "vs_previous_week": "−1.4%",
+    "ad_spend": "₹1.0 L",
+    "roas": "2.42",
+    "roas_previous_week": "2.74",
+    "discount": "22.6%",
+    "guideline": "16.2%",
+    "discount_vs_guideline": "+6.4 pp",
+    "sku_drivers": "Neem Comb - Dual Tooth (−₹62,525); Neem Comb - Wide Tooth (−₹18,352)",
+    "ad_plan_for_the_days": "−₹1.6 L",
+    "spend_vs_ad_plan": "-64%",
+    "ad_spend_as_pct_of_sales": "22.4%",
+    "platform_ad_spend_as_pct_of_sales": "13.0%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Comb on Amazon is at 86.7% of target on ₹1.0 L of ad spend (-64% of the ad plan; ads at 22.4% of sales vs 13.0% for Amazon overall; ROAS 2.42 vs 2.74 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q6",
+   "kind": "spend",
+   "category": "Henna Combo",
+   "platform": "Amazon",
+   "facts": {
+    "week": "16 Dec – 22 Dec",
+    "week_revenue": "₹4.0 L",
+    "week_target": "₹3.8 L",
+    "attainment": "103.8%",
+    "gap": "₹14,402",
+    "vs_previous_week": "+2.5%",
+    "ad_spend": "₹92,137",
+    "roas": "3.01",
+    "roas_previous_week": "3.05",
+    "discount": "17.7%",
+    "guideline": "17.8%",
+    "discount_vs_guideline": "−0.1 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g + Henna Paste - Pack of 2 (−₹35,216); Five Oil Hibiscus Shampoo + Henna Paste - Pack of 2 (₹1,069)",
+    "ad_plan_for_the_days": "−₹1.5 L",
+    "spend_vs_ad_plan": "-63%",
+    "ad_spend_as_pct_of_sales": "23.2%",
+    "platform_ad_spend_as_pct_of_sales": "13.0%",
+    "why_flagged": "over ad plan, high spend for the sales"
+   },
+   "text": "Henna Combo on Amazon is at 103.8% of target on ₹92,137 of ad spend (-63% of the ad plan; ads at 23.2% of sales vs 13.0% for Amazon overall; ROAS 3.01 vs 3.05 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  }
+ ],
+ "own_ids": [
+  "<179817668813.2942.17539103665103124627@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Amazon",
+   "plats": [
+    "Amazon"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}

@@ -1,0 +1,312 @@
+{
+ "wbr": "2026-12-29",
+ "manager": "anika",
+ "sent_at": "2026-12-25T11:01:23.788561+05:30",
+ "message_id": "<179817668682.2942.15519146189432549016@nathabit.in>",
+ "subject": "WBR prep · Tue 29 Dec 12:15 pm · Anika [WBR-20261229-anika]",
+ "query_window": [
+  "2026-12-04",
+  "2026-12-23"
+ ],
+ "query_windows": {
+  "Amala Earth": [
+   "2026-12-16",
+   "2026-12-22"
+  ],
+  "First Club": [
+   "2026-12-14",
+   "2026-12-20"
+  ],
+  "Flipkart": [
+   "2026-12-16",
+   "2026-12-22"
+  ],
+  "Flipkart Minutes": [
+   "2026-12-16",
+   "2026-12-22"
+  ],
+  "Jio Mart": [
+   "2026-12-17",
+   "2026-12-23"
+  ],
+  "Kindlife": [
+   "2026-12-15",
+   "2026-12-21"
+  ],
+  "Maccaron": [
+   "2026-12-04",
+   "2026-12-10"
+  ],
+  "Meesho": [
+   "2026-12-17",
+   "2026-12-23"
+  ],
+  "Myntra": [
+   "2026-12-17",
+   "2026-12-23"
+  ],
+  "Pharmeasy": [
+   "2026-12-17",
+   "2026-12-23"
+  ],
+  "Pop Club": [
+   "2026-12-17",
+   "2026-12-23"
+  ],
+  "Purplle": [
+   "2026-12-17",
+   "2026-12-23"
+  ],
+  "Snapdeal": [
+   "2026-12-17",
+   "2026-12-23"
+  ],
+  "Tata Cliq": [
+   "2026-12-09",
+   "2026-12-15"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Face Wash",
+   "platform": "Meesho",
+   "facts": {
+    "week": "4 Dec – 23 Dec",
+    "week_revenue": "₹53.5 L",
+    "week_target": "₹58.9 L",
+    "attainment": "90.7%",
+    "gap": "−₹5.5 L",
+    "vs_previous_week": "−8.2%",
+    "ad_spend": "₹9,136",
+    "roas": "27.21",
+    "roas_previous_week": "30.15",
+    "discount": "22.6%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "+7.3 pp",
+    "sku_drivers": "Ubtan Tikta Face Wash (−₹4.5 L); Ubtan Face Wash - 150g (−₹75,543)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.2%",
+    "platform_ad_spend_as_pct_of_sales": "0.5%"
+   },
+   "text": "Face Wash on Meesho did ₹53.5 L against a ₹58.9 L target (90.7%, gap −₹5.5 L), −8.2% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Face Wash",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "11 Dec – 22 Dec",
+    "week_revenue": "₹65.2 L",
+    "week_target": "₹69.2 L",
+    "attainment": "94.2%",
+    "gap": "−₹4.0 L",
+    "vs_previous_week": "−25.7%",
+    "ad_spend": "no ads",
+    "roas": "–",
+    "roas_previous_week": "–",
+    "discount": "6.8%",
+    "guideline": "12.6%",
+    "discount_vs_guideline": "−5.7 pp",
+    "sku_drivers": "Brightening Ubtan Face Wash - QC (−₹3.7 L); Ubtan Tikta Face Wash (−₹3.4 L)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "0.0%",
+    "platform_ad_spend_as_pct_of_sales": "0.6%"
+   },
+   "text": "Face Wash on Flipkart did ₹65.2 L against a ₹69.2 L target (94.2%, gap −₹4.0 L), −25.7% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Skin Malai",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "11 Dec – 22 Dec",
+    "week_revenue": "₹1.2 L",
+    "week_target": "₹3.9 L",
+    "attainment": "31.6%",
+    "gap": "−₹2.7 L",
+    "vs_previous_week": "−28.6%",
+    "ad_spend": "₹11,978",
+    "roas": "1.22",
+    "roas_previous_week": "–",
+    "discount": "11.7%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "−3.6 pp",
+    "sku_drivers": "Double Cocoa Skin Malai - 120 ml - Single Pack (−₹2.0 L); Multi-Nut Malai - 120 ml - Single Pack (−₹17,897)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "9.6%",
+    "platform_ad_spend_as_pct_of_sales": "0.6%"
+   },
+   "text": "Skin Malai on Flipkart did ₹1.2 L against a ₹3.9 L target (31.6%, gap −₹2.7 L), −28.6% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Shampoo",
+   "platform": "Flipkart Minutes",
+   "facts": {
+    "week": "4 Dec – 23 Dec",
+    "week_revenue": "₹83,585",
+    "week_target": "₹35,687",
+    "attainment": "234.2%",
+    "gap": "₹47,898",
+    "vs_previous_week": "+36.3%",
+    "ad_spend": "₹1.3 L",
+    "roas": "0.23",
+    "roas_previous_week": "4.66",
+    "discount": "3.9%",
+    "guideline": "9.2%",
+    "discount_vs_guideline": "−5.3 pp",
+    "sku_drivers": "Five Oil Hibiscus Shampoo - QC (₹47,898)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "159.8%",
+    "platform_ad_spend_as_pct_of_sales": "86.2%",
+    "why_flagged": "high spend for the sales, ROAS falling"
+   },
+   "text": "Shampoo on Flipkart Minutes is at 234.2% of target on ₹1.3 L of ad spend (– of the ad plan; ads at 159.8% of sales vs 86.2% for Flipkart Minutes overall; ROAS 0.23 vs 4.66 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "spend",
+   "category": "Face Wash",
+   "platform": "Flipkart Minutes",
+   "facts": {
+    "week": "4 Dec – 23 Dec",
+    "week_revenue": "₹1.0 L",
+    "week_target": "₹76,355",
+    "attainment": "136.0%",
+    "gap": "₹27,479",
+    "vs_previous_week": "+9.7%",
+    "ad_spend": "₹66,294",
+    "roas": "0.67",
+    "roas_previous_week": "3.36",
+    "discount": "1.8%",
+    "guideline": "1.8%",
+    "discount_vs_guideline": "0.0 pp",
+    "sku_drivers": "Brightening Ubtan Face Wash - QC (₹27,479)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "63.8%",
+    "platform_ad_spend_as_pct_of_sales": "86.2%",
+    "why_flagged": "ROAS falling"
+   },
+   "text": "Face Wash on Flipkart Minutes is at 136.0% of target on ₹66,294 of ad spend (– of the ad plan; ads at 63.8% of sales vs 86.2% for Flipkart Minutes overall; ROAS 0.67 vs 3.36 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q6",
+   "kind": "spend",
+   "category": "Comb",
+   "platform": "Flipkart",
+   "facts": {
+    "week": "11 Dec – 22 Dec",
+    "week_revenue": "₹1.9 L",
+    "week_target": "₹2.0 L",
+    "attainment": "98.3%",
+    "gap": "−₹3,365",
+    "vs_previous_week": "−16.7%",
+    "ad_spend": "₹52,888",
+    "roas": "2.09",
+    "roas_previous_week": "2.37",
+    "discount": "10.3%",
+    "guideline": "15.3%",
+    "discount_vs_guideline": "−5.0 pp",
+    "sku_drivers": "Neem Comb - Bounce (−₹3,897); Neem Comb Combo Dual + Fine (−₹2,940)",
+    "ad_plan_for_the_days": "no ad plan",
+    "spend_vs_ad_plan": "–",
+    "ad_spend_as_pct_of_sales": "27.5%",
+    "platform_ad_spend_as_pct_of_sales": "0.6%",
+    "why_flagged": "high spend for the sales"
+   },
+   "text": "Comb on Flipkart is at 98.3% of target on ₹52,888 of ad spend (– of the ad plan; ads at 27.5% of sales vs 0.6% for Flipkart overall; ROAS 2.09 vs 2.37 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  }
+ ],
+ "own_ids": [
+  "<179817668682.2942.15519146189432549016@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Flipkart",
+   "plats": [
+    "Flipkart"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Flipkart Minutes",
+   "plats": [
+    "Flipkart Minutes"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "Availability"
+   ]
+  },
+  {
+   "name": "Meesho",
+   "plats": [
+    "Meesho"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Myntra",
+   "plats": [
+    "Myntra"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  },
+  {
+   "name": "Other accounts",
+   "plats": [
+    "Amala Earth",
+    "First Club",
+    "Jio Mart",
+    "Kindlife",
+    "Maccaron",
+    "Pharmeasy",
+    "Pop Club",
+    "Purplle",
+    "Snapdeal",
+    "Tata 1mg",
+    "Tata Cliq"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}
