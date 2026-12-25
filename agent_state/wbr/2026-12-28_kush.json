@@ -158,6 +158,7 @@
   }
  ],
  "own_ids": [
+  "<179819468267.2201.17208060738157640407@nathabit.in>",
   "<179809026844.2193.194620208394033217@nathabit.in>"
  ],
  "snapshot_accounts": [
@@ -175,6 +176,6 @@
    ]
   }
  ],
- "reminder_sent": false,
+ "reminder_sent": "2026-12-25T16:01:16.817262+05:30",
  "pack_sent": false
 }
