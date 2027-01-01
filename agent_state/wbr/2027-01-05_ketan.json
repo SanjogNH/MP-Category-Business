@@ -1,0 +1,197 @@
+{
+ "wbr": "2027-01-05",
+ "manager": "ketan",
+ "sent_at": "2027-01-01T11:01:52.267443+05:30",
+ "message_id": "<179878151530.2383.9164170454715257622@nathabit.in>",
+ "subject": "WBR prep · Tue 5 Jan 3 pm · Ketan [WBR-20270105-ketan]",
+ "query_window": [
+  "2026-12-23",
+  "2026-12-29"
+ ],
+ "query_windows": {
+  "Amazon": [
+   "2026-12-23",
+   "2026-12-29"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "revenue",
+   "category": "Henna",
+   "platform": "Amazon",
+   "facts": {
+    "week": "23 Dec – 29 Dec",
+    "week_revenue": "₹8.8 L",
+    "week_target": "₹13.2 L",
+    "attainment": "66.7%",
+    "gap": "−₹4.4 L",
+    "vs_previous_week": "−5.2%",
+    "ad_spend": "₹53,600",
+    "roas": "5.89",
+    "roas_previous_week": "6.00",
+    "discount": "17.8%",
+    "guideline": "16.0%",
+    "discount_vs_guideline": "+1.9 pp",
+    "sku_drivers": "Henna Paste - Pack of 2 (−₹4.1 L); Henna Paste - Pack of 4 (−₹18,205)",
+    "ad_plan_for_the_days": "₹2.6 L",
+    "spend_vs_ad_plan": "21%",
+    "ad_spend_as_pct_of_sales": "6.1%",
+    "platform_ad_spend_as_pct_of_sales": "8.9%"
+   },
+   "text": "Henna on Amazon did ₹8.8 L against a ₹13.2 L target (66.7%, gap −₹4.4 L), −5.2% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q2",
+   "kind": "revenue",
+   "category": "Soap",
+   "platform": "Amazon",
+   "facts": {
+    "week": "23 Dec – 29 Dec",
+    "week_revenue": "₹3.8 L",
+    "week_target": "₹5.2 L",
+    "attainment": "73.4%",
+    "gap": "−₹1.4 L",
+    "vs_previous_week": "−11.3%",
+    "ad_spend": "₹25,308",
+    "roas": "5.29",
+    "roas_previous_week": "4.56",
+    "discount": "18.7%",
+    "guideline": "18.2%",
+    "discount_vs_guideline": "+0.5 pp",
+    "sku_drivers": "Tomato Basil Soap 125g - Pack of 2 (−₹1.1 L); Tomato Basil Soap - Single Pack (−₹10,884)",
+    "ad_plan_for_the_days": "₹1.1 L",
+    "spend_vs_ad_plan": "24%",
+    "ad_spend_as_pct_of_sales": "6.6%",
+    "platform_ad_spend_as_pct_of_sales": "8.9%"
+   },
+   "text": "Soap on Amazon did ₹3.8 L against a ₹5.2 L target (73.4%, gap −₹1.4 L), −11.3% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q3",
+   "kind": "revenue",
+   "category": "Baby Scalp Oil",
+   "platform": "Amazon",
+   "facts": {
+    "week": "23 Dec – 29 Dec",
+    "week_revenue": "₹1.6 L",
+    "week_target": "₹2.8 L",
+    "attainment": "57.2%",
+    "gap": "−₹1.2 L",
+    "vs_previous_week": "−15.9%",
+    "ad_spend": "₹5,954",
+    "roas": "9.05",
+    "roas_previous_week": "10.77",
+    "discount": "16.1%",
+    "guideline": "15.2%",
+    "discount_vs_guideline": "+0.9 pp",
+    "sku_drivers": "Brahmi Winter Baby Scalp Oil - 110 ml (−₹95,296); Brahmi Summer Baby Scalp Oil - 110 ml (−₹25,940)",
+    "ad_plan_for_the_days": "₹44,891",
+    "spend_vs_ad_plan": "13%",
+    "ad_spend_as_pct_of_sales": "3.7%",
+    "platform_ad_spend_as_pct_of_sales": "8.9%"
+   },
+   "text": "Baby Scalp Oil on Amazon did ₹1.6 L against a ₹2.8 L target (57.2%, gap −₹1.2 L), −15.9% vs the previous week. What is driving the gap?"
+  },
+  {
+   "id": "Q4",
+   "kind": "spend",
+   "category": "Comb",
+   "platform": "Amazon",
+   "facts": {
+    "week": "23 Dec – 29 Dec",
+    "week_revenue": "₹4.7 L",
+    "week_target": "₹5.2 L",
+    "attainment": "89.3%",
+    "gap": "−₹55,609",
+    "vs_previous_week": "+3.0%",
+    "ad_spend": "₹83,903",
+    "roas": "2.74",
+    "roas_previous_week": "2.42",
+    "discount": "23.2%",
+    "guideline": "16.1%",
+    "discount_vs_guideline": "+7.1 pp",
+    "sku_drivers": "Neem Comb - Dual Tooth (−₹51,301); Neem Comb - Fine Tooth (−₹18,008)",
+    "ad_plan_for_the_days": "₹3.1 L",
+    "spend_vs_ad_plan": "27%",
+    "ad_spend_as_pct_of_sales": "18.0%",
+    "platform_ad_spend_as_pct_of_sales": "8.9%",
+    "why_flagged": "high spend for the sales"
+   },
+   "text": "Comb on Amazon is at 89.3% of target on ₹83,903 of ad spend (27% of the ad plan; ads at 18.0% of sales vs 8.9% for Amazon overall; ROAS 2.74 vs 2.42 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q5",
+   "kind": "spend",
+   "category": "Henna Combo",
+   "platform": "Amazon",
+   "facts": {
+    "week": "23 Dec – 29 Dec",
+    "week_revenue": "₹3.1 L",
+    "week_target": "₹3.8 L",
+    "attainment": "80.5%",
+    "gap": "−₹74,709",
+    "vs_previous_week": "−22.4%",
+    "ad_spend": "₹57,689",
+    "roas": "3.65",
+    "roas_previous_week": "3.01",
+    "discount": "17.0%",
+    "guideline": "18.0%",
+    "discount_vs_guideline": "−1.0 pp",
+    "sku_drivers": "HUFA Pigment Indigo Powder - 85g + Henna Paste - Pack of 2 (−₹61,719); Henna Paste x 2 + Post-Henna Oil (−₹13,807)",
+    "ad_plan_for_the_days": "₹2.8 L",
+    "spend_vs_ad_plan": "20%",
+    "ad_spend_as_pct_of_sales": "18.7%",
+    "platform_ad_spend_as_pct_of_sales": "8.9%",
+    "why_flagged": "high spend for the sales"
+   },
+   "text": "Henna Combo on Amazon is at 80.5% of target on ₹57,689 of ad spend (20% of the ad plan; ads at 18.7% of sales vs 8.9% for Amazon overall; ROAS 3.65 vs 3.01 the week before). Is this spend earning its keep, or can some of it be pulled back?"
+  },
+  {
+   "id": "Q6",
+   "kind": "discount",
+   "category": "Lip Butter",
+   "platform": "Amazon",
+   "facts": {
+    "week": "23 Dec – 29 Dec",
+    "week_revenue": "₹1.4 L",
+    "week_target": "₹1.5 L",
+    "attainment": "93.8%",
+    "gap": "−₹9,176",
+    "vs_previous_week": "−7.4%",
+    "ad_spend": "₹18,294",
+    "roas": "3.28",
+    "roas_previous_week": "2.91",
+    "discount": "29.7%",
+    "guideline": "15.4%",
+    "discount_vs_guideline": "+14.2 pp",
+    "sku_drivers": "Beetroot Crush Lip Butter (−₹40,138); Beetroot Crush Lip Butter - Pack of 2 (−₹5,129)",
+    "ad_plan_for_the_days": "₹59,527",
+    "spend_vs_ad_plan": "31%",
+    "ad_spend_as_pct_of_sales": "13.1%",
+    "platform_ad_spend_as_pct_of_sales": "8.9%"
+   },
+   "text": "Lip Butter on Amazon ran a 29.7% discount against a 15.4% guideline (+14.2 pp). Why, and what is it buying us in volume?"
+  }
+ ],
+ "own_ids": [
+  "<179878151530.2383.9164170454715257622@nathabit.in>"
+ ],
+ "snapshot_accounts": [
+  {
+   "name": "Amazon",
+   "plats": [
+    "Amazon"
+   ],
+   "metrics": [
+    "Primary",
+    "Secondary",
+    "Discounting %",
+    "Spend",
+    "SLA"
+   ]
+  }
+ ],
+ "reminder_sent": false,
+ "pack_sent": false
+}
